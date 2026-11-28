@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <podcast:guid>09fa3693-e2ac-527c-9d1c-f68df149b888</podcast:guid>
     <item>
+      <title>OHCA sex gap fades after adjustment · 29 Nov</title>
+      <link>https://paramedicpapers.com/episodes/2026-11-29/</link>
+      <description>4 papers: OHCA sex gap fades after adjustment; Witnessing without CPR linked to spouse depression; No-ROSC arrests show worse coronary disease; Why paramedic documentation goes wrong</description>
+      <content:encoded><![CDATA[<p>4 papers: OHCA sex gap fades after adjustment; Witnessing without CPR linked to spouse depression; No-ROSC arrests show worse coronary disease; Why paramedic documentation goes wrong</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1016/j.resuscitation.2026.111420">OHCA sex gap fades after adjustment <em>(Resuscitation)</em></a></li><li><a href="https://doi.org/10.1016/j.resuscitation.2026.111419">Witnessing without CPR linked to spouse depression <em>(Resuscitation)</em></a></li><li><a href="https://doi.org/10.1016/j.resuscitation.2026.111417">No-ROSC arrests show worse coronary disease <em>(Resuscitation)</em></a></li><li><a href="https://doi.org/10.4103/jehp.jehp_1574_25">Why paramedic documentation goes wrong <em>(Journal of Education and Health Promotion)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-11-29/">Show notes and transcript</a></p>]]></content:encoded>
+      <pubDate>Sun, 29 Nov 2026 05:33:33 +1100</pubDate>
+      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-11-29.mp3</guid>
+      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-11-29.mp3" length="1066988" type="audio/mpeg"/>
+      <itunes:duration>266</itunes:duration>
+      <itunes:summary>4 papers: OHCA sex gap fades after adjustment; Witnessing without CPR linked to spouse depression; No-ROSC arrests show worse coronary disease; Why paramedic documentation goes wrong</itunes:summary>
+      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-29.txt" type="text/plain" language="en-au"/>
+    </item>
+    <item>
       <title>Reversed airflow common during OHCA mechanical ventilation · 28 Nov</title>
       <link>https://paramedicpapers.com/episodes/2026-11-28/</link>
       <description>4 papers: reversed airflow in OHCA ventilation; coagulopathy after prehospital transfusion; electronic records beat paper; non-transport vehicles match stroke times</description>
@@ -429,20 +443,6 @@
       <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-10-31.txt" type="text/plain" language="en-au"/>
-    </item>
-    <item>
-      <title>Paramedic Papers Daily — 30 October 2026</title>
-      <link>https://paramedicpapers.com/episodes/2026-10-30/</link>
-      <description>4 papers: Resuscitative thoracotomy no survivors past 10 min; ultrasound tube confirmation evidence thin; ML predicts good recovery after OHCA; teen drinking falls, alcohol call-outs don't</description>
-      <content:encoded><![CDATA[<p>4 papers: Resuscitative thoracotomy no survivors past 10 min; ultrasound tube confirmation evidence thin; ML predicts good recovery after OHCA; teen drinking falls, alcohol call-outs don't</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1016/j.resuscitation.2026.111371">Resuscitative thoracotomy: no survivors past 10 minutes <em>(Resuscitation)</em></a></li><li><a href="https://doi.org/10.1007/s11739-026-04545-1">Ultrasound tube confirmation: thin evidence on the road <em>(Internal and Emergency Medicine)</em></a></li><li><a href="https://doi.org/10.1016/j.resplu.2026.101544">Machine learning predicts good recovery after OHCA <em>(Resuscitation Plus)</em></a></li><li><a href="https://doi.org/10.1093/pubmed/fdag080">Teen drinking falls, alcohol ambulance call-outs don't <em>(Journal of Public Health)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-10-30/">Show notes and transcript</a></p>]]></content:encoded>
-      <pubDate>Fri, 30 Oct 2026 07:33:27 +1100</pubDate>
-      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-10-30.mp3</guid>
-      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-10-30.mp3" length="1079948" type="audio/mpeg"/>
-      <itunes:duration>269</itunes:duration>
-      <itunes:summary>4 papers: Resuscitative thoracotomy no survivors past 10 min; ultrasound tube confirmation evidence thin; ML predicts good recovery after OHCA; teen drinking falls, alcohol call-outs don't</itunes:summary>
-      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-10-30.txt" type="text/plain" language="en-au"/>
     </item>
   </channel>
 </rss>
