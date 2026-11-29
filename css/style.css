@@ -616,6 +616,8 @@ a.act { color: var(--accent); }
 }
 .about-modal-callout strong { color: var(--warm); }
 .about-modal-btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 20px; }
+.about-modal .support-modal-note { font-size: .8125rem; color: var(--muted); margin-top: 10px; }
+#support-modal .about-modal-btns:first-of-type { margin-top: 16px; }
 /* Sign-up popup: same box, the head sits above a full-height frame. */
 .join-modal[open] { display: flex; flex-direction: column; height: min(86vh, 760px); height: min(86dvh, 760px); overflow: hidden; }
 .join-modal .about-modal-head { position: static; margin: 0; align-items: center; }
