@@ -2144,21 +2144,36 @@
     });
   }
 
-  /* closedby="any" gives tap-outside close natively. Safari doesn't have it
-     yet, so there: close when a press both starts and ends outside the
-     dialog's box (a text-selection drag onto the backdrop doesn't count). */
+  /* closedby="any" gives tap-outside close natively where supported. */
   function lightDismissFallback() {
-    if ('closedBy' in HTMLDialogElement.prototype) return;
-    function outside(e, dlg) {
+    /* Runs everywhere, not only where closedby is missing: iOS Safari's
+       native light dismiss doesn't reliably close on a tap of the dimmed
+       area. Closing an already-closed dialog is a no-op, so doubling up
+       with the native behaviour is harmless. Taps count on click (iOS
+       may cancel the pointer events of a tap on the backdrop) and on a
+       pointer press that both starts and ends outside, so a
+       text-selection drag onto the backdrop doesn't close it. */
+    function outside(x, y, dlg) {
       var r = dlg.getBoundingClientRect();
-      return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
+      return x < r.left || x > r.right || y < r.top || y > r.bottom;
     }
     document.querySelectorAll('dialog[closedby="any"]').forEach(function (dlg) {
       var pressedOutside = false;
-      dlg.addEventListener('pointerdown', function (e) { pressedOutside = outside(e, dlg); });
-      dlg.addEventListener('pointerup', function (e) { if (pressedOutside && outside(e, dlg)) dlg.close(); });
+      function shut() { if (dlg.open) dlg.close(); }
+      dlg.addEventListener('pointerdown', function (e) { pressedOutside = outside(e.clientX, e.clientY, dlg); });
+      dlg.addEventListener('pointerup', function (e) {
+        if (pressedOutside && outside(e.clientX, e.clientY, dlg)) shut();
+      });
+      dlg.addEventListener('click', function (e) {
+        if (e.target === dlg && outside(e.clientX, e.clientY, dlg)) shut();
+      });
+      dlg.addEventListener('touchend', function (e) {
+        var t = e.changedTouches && e.changedTouches[0];
+        if (t && e.target === dlg && outside(t.clientX, t.clientY, dlg)) shut();
+      });
     });
   }
+
 
   function showSignupResult() {
     var q = new URLSearchParams(location.search);
