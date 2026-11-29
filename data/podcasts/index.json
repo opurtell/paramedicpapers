@@ -1,5 +1,29 @@
 [
  {
+  "id": "emcrit",
+  "name": "EMCrit",
+  "publisher": "Dr Scott Weingart",
+  "focus": "Resuscitation and emergency critical care",
+  "region": "US",
+  "site": "https://emcrit.org",
+  "art": "data/podcasts/art/emcrit.jpg",
+  "episodes": 168,
+  "latest": "2026-11-28",
+  "updated": "2026-11-29"
+ },
+ {
+  "id": "sgem",
+  "name": "The Skeptics' Guide to EM",
+  "publisher": "Dr Ken Milne",
+  "focus": "Critical appraisal of recent emergency medicine papers",
+  "region": "Canada",
+  "site": "https://thesgem.com",
+  "art": "data/podcasts/art/sgem.jpg",
+  "episodes": 115,
+  "latest": "2026-11-28",
+  "updated": "2026-11-29"
+ },
+ {
   "id": "prehospital-care-podcast",
   "name": "Pre-Hospital Care Podcast",
   "publisher": "Eoin Walker",
@@ -48,18 +72,6 @@
   "updated": "2026-11-25"
  },
  {
-  "id": "sgem",
-  "name": "The Skeptics' Guide to EM",
-  "publisher": "Dr Ken Milne",
-  "focus": "Critical appraisal of recent emergency medicine papers",
-  "region": "Canada",
-  "site": "https://thesgem.com",
-  "art": "data/podcasts/art/sgem.jpg",
-  "episodes": 114,
-  "latest": "2026-11-21",
-  "updated": "2026-11-23"
- },
- {
   "id": "resus-room",
   "name": "The Resus Room",
   "publisher": "Simon, Rob & James",
@@ -70,18 +82,6 @@
   "episodes": 292,
   "latest": "2026-11-17",
   "updated": "2026-11-17"
- },
- {
-  "id": "emcrit",
-  "name": "EMCrit",
-  "publisher": "Dr Scott Weingart",
-  "focus": "Resuscitation and emergency critical care",
-  "region": "US",
-  "site": "https://emcrit.org",
-  "art": "data/podcasts/art/emcrit.jpg",
-  "episodes": 167,
-  "latest": "2026-11-14",
-  "updated": "2026-11-15"
  },
  {
   "id": "sydney-hems",
