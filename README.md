@@ -214,7 +214,7 @@ Tabs always open the app's views (`/`, `/#feed`, `/#weekly`, `/#podcast`,
   `js/shell.js` (back = previous page if it was on this site, else Today;
   theme toggle as in the app). Icons: `/icons.svg` (copied from the sprite
   in `index.html`).
-- Hand-written pages (about, support, privacy, 404, stats): markup sits
+- Hand-written pages (about, support, privacy, 404, stats): frame and footer sit
   between `PP-FRAME` markers and comes from `tools/frame.py`. Edit the
   frame there, then run `python3 tools/frame.py` (`--check` to verify).
 - greg's `build_static_pages.py` `page_shell()` outputs the same markup for

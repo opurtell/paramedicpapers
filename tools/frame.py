@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """App frame for the hand-written static pages.
 
-Writes the dashboard's masthead, phone tab bar and desktop sidebar into
+Writes the dashboard's masthead, phone tab bar, desktop sidebar and footer into
 about.html, support.html, privacy.html, 404.html and stats.html, between
 the PP-FRAME markers. Styles: css/static.css "app frame"; behaviour:
 js/shell.js; icons: /icons.svg.
@@ -77,15 +77,47 @@ def tabs(current=None):
 <script defer src="/js/shell.js?v=1"></script>"""
 
 
+FOOT_LINKS = [
+    ("/topics/", "Papers by topic"),
+    ("/daily/", "Daily scans"),
+    ("/episodes/", "Podcast episodes"),
+    ("/about.html", "About"),
+    ("/support.html", "Support"),
+    ("/privacy.html", "Privacy"),
+    ("/feed.xml", "Podcast RSS"),
+]
+NOTE = ("Summaries are written with AI assistance from each paper's abstract. "
+        "Not clinical advice: follow your service's guidelines and check the original paper.")
+
+
+def foot(page):
+    """Footer. Same links as greg's page_shell() and the app's footer."""
+    cur = ' aria-current="page"'
+    links = "\n".join(
+        f'    <a href="{href}"{cur if href == "/" + page else ""}>{label}</a>'
+        for href, label in FOOT_LINKS
+    )
+    return f"""<footer class="sp-foot">
+  <div class="sp-foot-in">
+{links}
+    <a href="https://www.instagram.com/paramedicpapers/" rel="noopener">Instagram</a>
+    <p class="note">{NOTE}</p>
+  </div>
+</footer>"""
+
+
 def block(name, html):
     return f"<!-- PP-FRAME:{name}:START -->\n{html}\n<!-- PP-FRAME:{name}:END -->"
 
 
-def apply(text, label, current, support):
-    for name, html in (("TOP", top(label, current, support)), ("TABS", tabs(current))):
+def apply(page, text, label, current, support):
+    blocks = [("TOP", top(label, current, support)), ("TABS", tabs(current))]
+    if page != "stats.html":  # owner-only page keeps its own data note
+        blocks.append(("FOOT", foot(page)))
+    for name, html in blocks:
         pat = re.compile(rf"<!-- PP-FRAME:{name}:START -->.*?<!-- PP-FRAME:{name}:END -->", re.S)
         if not pat.search(text):
-            raise SystemExit(f"missing PP-FRAME:{name} markers")
+            raise SystemExit(f"{page}: missing PP-FRAME:{name} markers")
         text = pat.sub(lambda m: block(name, html), text, count=1)
     return text
 
@@ -96,7 +128,7 @@ def main():
     for page, args in PAGES.items():
         path = ROOT / page
         old = path.read_text()
-        new = apply(old, *args)
+        new = apply(page, old, *args)
         if new != old:
             stale.append(page)
             if not check:
