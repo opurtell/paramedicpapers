@@ -203,6 +203,26 @@ Used as a fallback for the Weekly tab's "Editor's picks" when `weeklyTldr.topPic
 |-------------------|----------|-------------|
 | `featuredReason`  | No       | Why this paper is highlighted |
 
+## App frame on non-app pages
+
+Every page outside the app shows the app's own frame: masthead with a back
+button, heart and theme toggle, the phone tab bar and the desktop sidebar.
+Tabs always open the app's views (`/`, `/#feed`, `/#weekly`, `/#podcast`,
+`/#saved`).
+
+- Styles: `css/static.css` "app frame" (`body.pp-shell`). Behaviour:
+  `js/shell.js` (back = previous page if it was on this site, else Today;
+  theme toggle as in the app). Icons: `/icons.svg` (copied from the sprite
+  in `index.html`).
+- Hand-written pages (about, support, privacy, 404, stats): markup sits
+  between `PP-FRAME` markers and comes from `tools/frame.py`. Edit the
+  frame there, then run `python3 tools/frame.py` (`--check` to verify).
+- greg's `build_static_pages.py` `page_shell()` outputs the same markup for
+  paper, topic, daily and episode pages. Change both together.
+- `links.html` carries its own copy of the masthead only (no tab bar).
+- In the app, every `/support.html` link opens the Support popup
+  (`js/app.js` bindSupportModal); keep it in step with `support.html`.
+
 ## Static pages (generated — don't hand-edit)
 
 `papers/`, `topics/`, `daily/`, `episodes/` and `sitemap.xml` are written by

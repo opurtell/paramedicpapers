@@ -32,7 +32,7 @@
   <link rel="preload" href="/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/css/fonts.css?v=1">
-  <link rel="stylesheet" href="/css/static.css?v=6">
+  <link rel="stylesheet" href="/css/static.css?v=7">
   <!-- Theme follows the device unless the reader chose Light or Dark
        (pp:theme). Applied before first paint so there's no flash. -->
   <script>
@@ -54,20 +54,29 @@
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "767370751000434aad7703e82270a359"}'></script>
   <script defer src="/js/track.js?v=2"></script>
 </head>
-<body>
+<body class="pp-shell">
 <a class="skip-link" href="#main">Skip to content</a>
-<header class="sp-top">
-  <div class="sp-top-in">
-    <a class="sp-brand" href="/"><img src="/icon-32.png" alt="" width="24" height="24">Paramedic Papers</a>
-    <nav class="sp-nav" aria-label="Site">
-      <a href="/">Today</a>
-      <a href="/topics/">Papers</a>
-      <a href="/#weekly">PD</a>
-      <a href="/episodes/">Podcast</a>
-      <a href="/about.html">About</a>
-    </nav>
+<!-- PP-FRAME:TOP:START -->
+<aside class="pp-side" aria-label="Paramedic Papers">
+  <a class="pp-side-head" href="/"><span class="pp-word">Paramedic Papers</span><span class="pp-kick">Prehospital research scan</span></a>
+  <nav class="pp-side-nav" aria-label="App">
+    <a href="/"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-home"/></svg>Today</a>
+    <a href="/#feed"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-feed"/></svg>Papers</a>
+    <a href="/#weekly"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-weekly"/></svg>PD</a>
+    <a href="/#podcast"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-podcast"/></svg>Podcast</a>
+    <a href="/#saved"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-saved"/></svg>Saved</a>
+  </nav>
+  <a class="pp-side-support" href="/support.html" aria-current="page"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-heart"/></svg>Support the site</a>
+</aside>
+<header class="pp-mast">
+  <a class="pp-ib" href="/" data-pp-back aria-label="Back" title="Back"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-chev-left"/></svg></a>
+  <div class="pp-mast-t"><p class="pp-word">Paramedic Papers</p><p class="pp-kick">Support</p></div>
+  <div class="pp-mast-act">
+    <a class="pp-ib pp-heart" href="/support.html" aria-current="page" aria-label="Support Paramedic Papers" title="Support Paramedic Papers"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-heart"/></svg></a>
+    <button class="pp-ib" type="button" data-pp-theme aria-label="Switch to dark mode" title="Switch to dark mode" hidden><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-moon"/></svg></button>
   </div>
 </header>
+<!-- PP-FRAME:TOP:END -->
 
 <!-- The app shows a condensed copy of this page as a popup (index.html
      #support-modal). Keep the two in step. -->
@@ -126,5 +135,15 @@
     <a href="https://www.instagram.com/paramedicpapers/" rel="noopener">Instagram</a>
   </div>
 </footer>
+<!-- PP-FRAME:TABS:START -->
+<nav class="pp-tabs" aria-label="App">
+  <a href="/"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-home"/></svg>Today</a>
+  <a href="/#feed"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-feed"/></svg>Papers</a>
+  <a href="/#weekly"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-weekly"/></svg>PD</a>
+  <a href="/#podcast"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-podcast"/></svg>Podcast</a>
+  <a href="/#saved"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-saved"/></svg>Saved</a>
+</nav>
+<script defer src="/js/shell.js?v=1"></script>
+<!-- PP-FRAME:TABS:END -->
 </body>
 </html>
