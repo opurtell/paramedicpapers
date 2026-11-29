@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-28T18:20:58Z",
-  "lastUpdatedSydney": "2026-11-29 05:20 AEDT",
-  "lastUpdatedDate": "2026-11-29",
+  "lastUpdated": "2026-11-29T18:20:58Z",
+  "lastUpdatedSydney": "2026-11-30 05:20 AEDT",
+  "lastUpdatedDate": "2026-11-30",
   "featuredPapers": [
     {
       "id": "43076208",
@@ -1020,86 +1020,13 @@
   ],
   "funFact": {
     "category": "weird",
-    "fact": "Bee venom (melittin) is being studied as a potential treatment for arthritis and even some cancers. It punches holes in cell membranes — which sounds bad, but if you point it at cancer cells, it's actually useful. The ancients who used bee stings therapeutically weren't entirely wrong."
+    "fact": "In 1999, a Swedish radiologist named Anna Bågenholm fell into a frozen stream and was trapped under ice for 80 minutes. Her core temperature dropped to 13.7 degrees Celsius. She survived with no lasting brain damage. The coldest surviving human on record."
   },
   "tldr": {
-    "date": "2026-11-29",
-    "paperCount": 9,
-    "summary": "A cardiac-arrest-heavy day: a 65,000-patient Japanese registry shows the sex gap in OHCA outcomes fades once case mix is adjusted, Danish data links witnessing an arrest without performing CPR to spouse depression, and a scoping review maps why paramedic handover documentation keeps failing.",
-    "highlights": [
-      {
-        "id": "43103573",
-        "pmid": "43103573",
-        "doi": "10.1016/j.resuscitation.2026.111420",
-        "title": "OHCA sex gap fades after adjustment",
-        "journal": "Resuscitation",
-        "note": "Crude odds of 1-month favourable neurological outcome in women vs men OR 0.44 (0.40–0.48); fully adjusted OR 1.00 (0.89–1.12); women aged 18–64 with public-access AED use had better outcomes (66.7% vs 49.0%)"
-      },
-      {
-        "id": "43103574",
-        "pmid": "43103574",
-        "doi": "10.1016/j.resuscitation.2026.111419",
-        "title": "Witnessing without CPR linked to spouse depression",
-        "journal": "Resuscitation",
-        "note": "32% anxiety symptoms, 10% depression, 25% caregiver strain; witnessing OHCA without performing CPR associated with higher odds of depression (OR 3.18, 95% CI 1.38–7.35); no significant association for anxiety or caregiver strain"
-      },
-      {
-        "id": "43103577",
-        "pmid": "43103577",
-        "doi": "10.1016/j.resuscitation.2026.111417",
-        "title": "No-ROSC arrests show worse coronary disease",
-        "journal": "Resuscitation",
-        "note": "No-ROSC vs ROSC: obstructive CAD 84% vs 66% (p=0.037), at least one acute culprit lesion 52% vs 21% (p=0.009), mean SYNTAX score 17±11 vs 10±9 (p=0.002); lesions predominantly left-sided"
-      },
-      {
-        "id": "43105586",
-        "pmid": "43105586",
-        "doi": "10.4103/jehp.jehp_1574_25",
-        "title": "Why paramedic documentation goes wrong",
-        "journal": "Journal of Education and Health Promotion",
-        "note": "Five factor categories identified — professional competencies, technical constraints, policy issues, dynamic and conflicting priorities, and human elements; difficulties persist despite technological advances"
-      },
-      {
-        "id": "43104679",
-        "pmid": "43104679",
-        "doi": "10.1002/ajim.70158",
-        "title": "Paramedics' blood pressure risk stands out",
-        "journal": "American Journal of Industrial Medicine",
-        "note": "Paramedics had higher hypertension risk than firefighters (HR 1.17, 1.02–1.33) and police (HR 1.19, 1.07–1.32); IHD incidence slightly elevated vs the general population (SIR 1.12, 0.98–1.26)"
-      },
-      {
-        "id": "43106161",
-        "pmid": "43106161",
-        "doi": "10.1177/00031348261513502",
-        "title": "Most US agencies lack penetrating trauma protocols",
-        "journal": "The American Surgeon",
-        "note": "37% had separate penetrating-trauma protocols; 30% reported blood availability and 83% TXA; directors prioritised load-and-go transport, tourniquet placement and IV/IO access over emergent airway access"
-      },
-      {
-        "id": "43104739",
-        "pmid": "43104739",
-        "doi": "10.1142/S2424835526300094",
-        "title": "Telemedicine triage for hand injuries from the scene",
-        "journal": "The Journal of Hand Surgery Asian-Pacific Volume",
-        "note": "Photographic triage showed useful agreement with face-to-face assessment; median time to transport-destination decision 22 min (video) vs 29 min (still images, p=0.169); after-hours specialist availability was the major implementation barrier"
-      },
-      {
-        "id": "43104427",
-        "pmid": "43104427",
-        "doi": "10.1186/s12889-026-29366-x",
-        "title": "Heat, humidity and congestion strain EMS response",
-        "journal": "BMC Public Health",
-        "note": "Extreme relative humidity (p=0.003) and extreme temperatures (p=0.028) nonlinearly associated with demand surges; severe traffic congestion (CI > 2.0) associated with unfavourable on-scene symptom response (aOR 1.19, 95% CI 1.08–1.32)"
-      },
-      {
-        "id": "10.1186/s12873-026-01872-6",
-        "pmid": "",
-        "doi": "10.1186/s12873-026-01872-6",
-        "title": "DNR attitudes don't track moral sensitivity",
-        "journal": "BMC Emergency Medicine",
-        "note": "Moral sensitivity moderate (0.64±0.08) and not significantly associated with DNR attitudes (ρ=0.078, p=0.078); older age, marriage, longer experience and permanent employment associated with more favourable DNR attitude scores"
-      }
-    ]
+    "date": "2026-11-30",
+    "paperCount": 0,
+    "summary": "No new papers today.",
+    "highlights": []
   },
   "dailyUpdates": [
     {
@@ -5352,7 +5279,7 @@
   },
   "archive": {
     "url": "data/papers-archive.json",
-    "version": "2026-11-28T18:20:58Z",
+    "version": "2026-11-29T18:20:58Z",
     "days": 107,
     "papers": 577,
     "from": "2026-04-21",
