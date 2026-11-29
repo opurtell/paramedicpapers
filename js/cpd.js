@@ -540,6 +540,11 @@
               '<span class="menu-text"><span class="menu-title">Install app</span>' +
               '<span class="menu-sub">Open it from your home screen, like any app</span></span></button>'
           : '') +
+        '<a class="menu-item menu-support" href="/support.html">' +
+          '<span class="menu-ico">' + ico('heart') + '</span>' +
+          '<span class="menu-text"><span class="menu-title">Support the site</span>' +
+          '<span class="menu-sub">Chip in towards the running costs</span></span>' +
+          ico('chev-right', 'menu-chev') + '</a>' +
       '</nav>' +
       '<a class="menu-foot" href="privacy.html">Privacy</a>');
     el.querySelectorAll('[data-go]').forEach(function (b) {
