@@ -85,6 +85,7 @@
 
   async function init() {
     enableMoreTab();
+    openMoreFromHash();
     showSignupResult();
     countVisit();
     renderIntro();
@@ -393,6 +394,15 @@
     var p = paperById(id);
     if (!p) return location.origin + location.pathname + '#paper=' + encodeURIComponent(id);
     return location.origin + '/papers/' + paperKey(p) + '/';
+  }
+
+  /* The static pages' phone tab bar links its 5th tab, More, to "/#more":
+     open Today with the More menu up. js/cpd.js registers the menu after
+     this init starts, so wait a tick. */
+  function openMoreFromHash() {
+    if (location.hash !== '#more') return;
+    try { history.replaceState(null, '', location.pathname + location.search); } catch (e) {}
+    setTimeout(function () { setTab('more'); }, 0);
   }
 
   /* "#account?login=failed&reason=…" → "account", "#quiz=2026-10-14" →
