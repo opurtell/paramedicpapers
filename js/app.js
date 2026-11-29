@@ -86,6 +86,7 @@
   async function init() {
     enableMoreTab();
     showSignupResult();
+    countVisit();
     renderIntro();
     bindSkipLink();
     lightDismissFallback();
@@ -2003,6 +2004,44 @@
   /* First-visit intro on Home (review QW3). Stays until dismissed, or until
      the reader comes back through a PD brief confirm link. */
   var INTRO_KEY = 'pp:intro-closed';
+  /* Returning readers see a support card in the intro's place (Support
+     page, Nov 2026). pp:visits counts distinct days this device opened
+     the app: {first, last, days}. "Returning" = 4+ days, first visit a
+     week or more ago. Dismissing, "Maybe later" or tapping through sets
+     pp:support-snooze to a date 60 days out. The pre-paint script in
+     index.html makes the same call, so keep the two in step. */
+  var VISITS_KEY = 'pp:visits';
+  var SUPPORT_SNOOZE_KEY = 'pp:support-snooze';
+  var SUPPORT_SNOOZE_DAYS = 60;
+  function isoDay(d) { return d.toISOString().slice(0, 10); }
+  function countVisit() {
+    try {
+      var v = JSON.parse(localStorage.getItem(VISITS_KEY) || '{}') || {};
+      var today = isoDay(new Date());
+      if (v.last === today) return;
+      v.first = v.first || today;
+      v.last = today;
+      v.days = (Number(v.days) || 0) + 1;
+      localStorage.setItem(VISITS_KEY, JSON.stringify(v));
+    } catch (e) {}
+  }
+  function showSupportCard() {
+    try {
+      var v = JSON.parse(localStorage.getItem(VISITS_KEY) || '{}') || {};
+      var snooze = localStorage.getItem(SUPPORT_SNOOZE_KEY) || '';
+      var today = isoDay(new Date());
+      var back = v.days >= 4 && v.first && (Date.parse(today) - Date.parse(v.first)) >= 7 * 864e5;
+      return !!back && !(snooze > today);
+    } catch (e) { return false; }
+  }
+  /* A regular has seen the intro enough, so snoozing also retires it. */
+  function setSupportSnooze() {
+    try {
+      localStorage.setItem(SUPPORT_SNOOZE_KEY, isoDay(new Date(Date.now() + SUPPORT_SNOOZE_DAYS * 864e5)));
+      localStorage.setItem(INTRO_KEY, '1');
+    } catch (e) {}
+  }
+  function snoozeSupport() { setSupportSnooze(); renderIntro(); }
   function closeIntro() {
     try { localStorage.setItem(INTRO_KEY, '1'); } catch (e) {}
     renderIntro();
@@ -2010,13 +2049,24 @@
   function renderIntro() {
     var el = $('home-intro');
     if (!el) return;
+    var sup = $('home-support');
+    var support = !!sup && showSupportCard();
     var closed = false;
     try { closed = localStorage.getItem(INTRO_KEY) === '1'; } catch (e) {}
-    el.hidden = closed;
-    $('page-home').classList.toggle('has-intro', !closed);
+    var intro = !support && !closed;
+    el.hidden = !intro;
+    if (sup) sup.hidden = !support;
+    $('page-home').classList.toggle('has-intro', intro || support);
     if (!el.dataset.bound) {
       el.dataset.bound = '1';
       $('home-intro-close').addEventListener('click', closeIntro);
+      if (sup) {
+        $('home-support-close').addEventListener('click', snoozeSupport);
+        $('home-support-later').addEventListener('click', snoozeSupport);
+        /* Snooze without re-rendering, so the card doesn't vanish under
+           the tap before the browser follows the link. */
+        $('home-support-go').addEventListener('click', setSupportSnooze);
+      }
       bindAboutModal();
     }
   }
