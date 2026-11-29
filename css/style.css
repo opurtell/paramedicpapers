@@ -927,6 +927,13 @@ a.act { color: var(--accent); }
   .home-rail {
     grid-column: 2; grid-row: 1; display: flex; flex-direction: column; gap: 16px;
     min-width: 0; position: sticky; top: 108px;
+    /* Own scroll from the start: cap to the viewport below the header so a
+       tall rail scrolls under the cursor instead of the page. No
+       overscroll-behavior: contain, as on a short rail it swallows page
+       scrolling. */
+    max-height: calc(100dvh - 124px); overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-gutter: stable;
   }
   .panel { padding: 18px 20px; }
   .section-head { margin-top: 0; }
