@@ -29,51 +29,40 @@
       })(localStorage.getItem('pp:theme'));
     } catch (e) {}
   </script>
+  <link rel="preload" href="/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/css/static.css?v=7">
   <style>
-    /* Tokens copied from css/style.css; this page stands alone. */
-    :root {
-      --bg: #FBFAF8; --surface: #FFFFFF; --ink: #14171A; --ink-2: #2A2E33; --ink-3: #5A6067;
-      --muted: #646A71; --line: #EAE8E3; --accent: #2F5FA8; --warm: #B34E2A; --warm-tint: #FAF0EA;
-      --sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
-      --serif: Newsreader, Georgia, serif;
-    }
-    :root[data-theme="dark"] {
-      --bg: #121417; --surface: #1A1D21; --ink: #ECEDEE; --ink-2: #D3D6D9; --ink-3: #A3A9B0;
-      --muted: #9097A0; --line: #2A2E33; --accent: #7DA2E3; --warm: #E07A52; --warm-tint: #2C1F18;
-      color-scheme: dark;
-    }
-    @media (prefers-color-scheme: dark) {
-      :root:not([data-theme="light"]) {
-        --bg: #121417; --surface: #1A1D21; --ink: #ECEDEE; --ink-2: #D3D6D9; --ink-3: #A3A9B0;
-        --muted: #9097A0; --line: #2A2E33; --accent: #7DA2E3; --warm: #E07A52; --warm-tint: #2C1F18;
-        color-scheme: dark;
-      }
-    }
-    * { box-sizing: border-box; }
-    html, body { margin: 0; background: var(--bg); color: var(--ink); }
-    body { font: 1rem/1.6 var(--sans); -webkit-font-smoothing: antialiased; overflow-wrap: break-word; }
-    main { max-width: 42.5rem; margin: 0 auto; padding: 32px 16px 64px; }
-    .back { font-size: .875rem; color: var(--accent); text-decoration: none; }
-    .back:hover { text-decoration: underline; }
-    h1 { font: 500 2.25rem/1.15 var(--serif); margin: 20px 0 6px; letter-spacing: -0.01em; }
-    .updated { color: var(--muted); font-size: .875rem; margin: 0 0 28px; }
-    h2 { font: 500 1.375rem/1.3 var(--serif); margin: 36px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
-    p, li { color: var(--ink-2); }
-    ul { padding-left: 20px; }
-    li { margin: 6px 0; }
-    a { color: var(--accent); }
-    .callout { background: var(--warm-tint); border-left: 3px solid var(--warm); padding: 14px 16px; margin: 24px 0; border-radius: 0 6px 6px 0; }
-    .callout strong { color: var(--warm); }
-    footer { margin-top: 48px; color: var(--muted); font-size: .875rem; }
     .link-btn { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
+    main.sp > footer { margin-top: 48px; color: var(--muted); font-size: .875rem; }
   </style>
   <!-- Cloudflare Web Analytics: cookie-free visit counts -->
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "767370751000434aad7703e82270a359"}'></script>
   <script defer src="/js/track.js?v=2"></script>
 </head>
-<body>
-<main>
-  <a class="back" href="./">← Paramedic Papers</a>
+<body class="pp-shell">
+<a class="skip-link" href="#main">Skip to content</a>
+<!-- PP-FRAME:TOP:START -->
+<aside class="pp-side" aria-label="Paramedic Papers">
+  <a class="pp-side-head" href="/"><span class="pp-word">Paramedic Papers</span><span class="pp-kick">Prehospital research scan</span></a>
+  <nav class="pp-side-nav" aria-label="App">
+    <a href="/"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-home"/></svg>Today</a>
+    <a href="/#feed"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-feed"/></svg>Papers</a>
+    <a href="/#weekly"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-weekly"/></svg>PD</a>
+    <a href="/#podcast"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-podcast"/></svg>Podcast</a>
+    <a href="/#saved"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-saved"/></svg>Saved</a>
+  </nav>
+  <a class="pp-side-support" href="/support.html"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-heart"/></svg>Support the site</a>
+</aside>
+<header class="pp-mast">
+  <a class="pp-ib" href="/" data-pp-back aria-label="Back" title="Back"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-chev-left"/></svg></a>
+  <div class="pp-mast-t"><p class="pp-word">Paramedic Papers</p><p class="pp-kick">Privacy</p></div>
+  <div class="pp-mast-act">
+    <a class="pp-ib pp-heart" href="/support.html" aria-label="Support Paramedic Papers" title="Support Paramedic Papers"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-heart"/></svg></a>
+    <button class="pp-ib" type="button" data-pp-theme aria-label="Switch to dark mode" title="Switch to dark mode" hidden><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-moon"/></svg></button>
+  </div>
+</header>
+<!-- PP-FRAME:TOP:END -->
+<main class="sp" id="main">
   <h1>Privacy</h1>
   <p class="updated">Last updated 29 November 2026</p>
 
@@ -213,5 +202,15 @@
   addEventListener('DOMContentLoaded', draw);
 })();
 </script>
+<!-- PP-FRAME:TABS:START -->
+<nav class="pp-tabs" aria-label="App">
+  <a href="/"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-home"/></svg>Today</a>
+  <a href="/#feed"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-feed"/></svg>Papers</a>
+  <a href="/#weekly"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-weekly"/></svg>PD</a>
+  <a href="/#podcast"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-podcast"/></svg>Podcast</a>
+  <a href="/#saved"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-saved"/></svg>Saved</a>
+</nav>
+<script defer src="/js/shell.js?v=1"></script>
+<!-- PP-FRAME:TABS:END -->
 </body>
 </html>

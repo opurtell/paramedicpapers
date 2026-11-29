@@ -5,7 +5,7 @@
      first. A ?v= file never changes, so a kept copy is served at once with
      no network wait. ALWAYS bump ?v= when a file changes, or readers keep
      the old one. Files that greg's built pages also load (static.css,
-     fonts.css, track.js) stay network first: those pages can lag behind a
+     fonts.css, track.js, shell.js) stay network first: those pages can lag behind a
      ?v= bump until the template is patched.
    - Everything else same-origin (pages, data): network first, so a reader
      with signal always gets the latest papers. Each good response is also
@@ -22,7 +22,7 @@ var CACHE = 'pp-offline-v3';
 var SLOW_MS = 6000;  /* past this, a kept copy beats waiting on bad signal */
 var PAGE_CAP = 60;
 var PAGE_DIRS = /^\/(papers|topics|daily|episodes)\//;
-var SHARED_WITH_BUILT_PAGES = ['/css/static.css', '/css/fonts.css', '/js/track.js'];
+var SHARED_WITH_BUILT_PAGES = ['/css/static.css', '/css/fonts.css', '/js/track.js', '/js/shell.js'];
 var SHELL = [
   '/', '/css/style.css', '/css/fonts.css',
   '/js/safe-html.js', '/js/app.js', '/js/cpd.js', '/js/podcasts.js', '/js/track.js',

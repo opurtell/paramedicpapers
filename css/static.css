@@ -11,6 +11,7 @@
   --muted: #646A71; --line: #EAE8E3; --hair: #F0EEE9; --hover: #F4F2ED;
   --accent: #2F5FA8; --accent-lo: #EDF2FB; --accent-hi: #26508F;
   --warm: #B34E2A; --warm-tint: #FAF0EA; --good: #2E7350; --good-lo: #EAF3EE;
+  --line-2: #E2E0DB; --warm-lo: #FAF6F2; --warm-rule: #E8DCD3; --bg-glass: rgba(251,250,248,.92);
   --fill-accent: var(--accent); --fill-accent-hi: var(--accent-hi);
   color-scheme: light;
   accent-color: var(--accent);
@@ -29,6 +30,7 @@
   --muted: #9097A0; --line: #2A2E33; --hair: #22262A; --hover: #22262B;
   --accent: #7DA2E3; --accent-lo: #1C2638; --accent-hi: #9BB4E0;
   --warm: #E07A52; --warm-tint: #2C1F18; --good: #5DB585; --good-lo: #17271F;
+  --line-2: #33383E; --warm-lo: #231B17; --warm-rule: #3A2C25; --bg-glass: rgba(18,20,23,.9);
   --fill-accent: #3D6BB8; --fill-accent-hi: #4A79C6;
   color-scheme: dark;
   scrollbar-color: #7A8088 var(--bg);
@@ -39,6 +41,7 @@
     --muted: #9097A0; --line: #2A2E33; --hair: #22262A; --hover: #22262B;
     --accent: #7DA2E3; --accent-lo: #1C2638; --accent-hi: #9BB4E0;
     --warm: #E07A52; --warm-tint: #2C1F18; --good: #5DB585; --good-lo: #17271F;
+    --line-2: #33383E; --warm-lo: #231B17; --warm-rule: #3A2C25; --bg-glass: rgba(18,20,23,.9);
     --fill-accent: #3D6BB8; --fill-accent-hi: #4A79C6;
     color-scheme: dark;
     scrollbar-color: #7A8088 var(--bg);
@@ -78,6 +81,99 @@ img { max-width: 100%; }
 .sp-nav a:hover, .sp-nav a[aria-current="page"] { color: var(--accent); }
 /* Current page: underlined too, not colour alone. */
 .sp-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 4px; }
+
+/* ── app frame (body.pp-shell) ───────────────────────── */
+/* The same masthead, phone tab bar and desktop sidebar as the dashboard
+   (css/style.css .masthead / .tabbar / .sidebar), so every page reads as
+   part of one app. Markup: about.html is the reference copy; greg's
+   build_static_pages.py page_shell() outputs the same. js/shell.js wires
+   the back button and theme toggle. Pages without body.pp-shell keep the
+   older .sp-top bar above. Keep sizes in step with css/style.css. */
+.hi {
+  width: 1em; height: 1em; flex: none; display: inline-block; vertical-align: middle;
+  fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round;
+}
+.pp-side, .pp-tabs, .pp-mast { display: none; }
+.pp-shell .pp-mast {
+  position: sticky; top: 0; z-index: 20;
+  display: flex; align-items: center; gap: 12px;
+  background: var(--bg-glass); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--line);
+  padding: max(12px, env(safe-area-inset-top)) 16px 12px;
+}
+.pp-mast-t { flex: 1; min-width: 0; }
+.pp-word { font: 600 1.4375rem/1 var(--serif); letter-spacing: -.01em; color: var(--ink); margin: 0; }
+.pp-kick {
+  font: .6875rem/1.2 var(--mono); letter-spacing: .09em; text-transform: uppercase;
+  color: var(--muted); margin: 6px 0 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.pp-mast-act { display: flex; align-items: center; gap: 10px; }
+.pp-ib {
+  display: grid; place-items: center; width: 32px; height: 32px; min-width: 32px;
+  border: 1px solid var(--line-2); border-radius: 9px;
+  background: var(--surface); color: var(--ink-3); cursor: pointer; padding: 0;
+}
+.pp-ib:hover { color: var(--accent); }
+.pp-ib .hi { width: 19px; height: 19px; stroke-width: 1.8; }
+.pp-ib[hidden] { display: none; }
+.pp-heart { border-color: var(--warm-rule); background: var(--warm-tint); color: var(--warm); }
+.pp-heart:hover { background: var(--warm-lo); color: var(--warm); }
+.pp-heart .hi { width: 17px; height: 17px; }
+
+/* Phone tab bar: same five places as the dashboard's. */
+.pp-shell { padding-bottom: calc(49px + env(safe-area-inset-bottom)); }
+.pp-shell .pp-tabs {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+  display: grid; grid-template-columns: repeat(5, 1fr);
+  background: var(--surface); border-top: 1px solid var(--line);
+  height: calc(49px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom);
+}
+.pp-tabs a {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  font: min(.6875rem, 3.6vw)/1.2 var(--mono); letter-spacing: .01em;
+  color: var(--muted); text-decoration: none;
+}
+.pp-tabs .hi { width: 24px; height: 24px; }
+.pp-tabs a[aria-current="page"] { color: var(--accent); font-weight: 600; }
+.pp-tabs a[aria-current="page"] .hi, .pp-side-nav a[aria-current="page"] .hi { stroke-width: 2; }
+@media (min-width: 38.75em) {
+  .pp-shell .pp-tabs { max-width: 35rem; margin-inline: auto; border-inline: 1px solid var(--line); }
+}
+
+/* Desktop: the dashboard's sidebar replaces the tab bar. */
+@media (min-width: 60em) {
+  body.pp-shell { padding-bottom: 0; display: grid; grid-template-columns: 244px minmax(0, 1fr); align-items: start; }
+  .pp-shell > * { grid-column: 2; }
+  .pp-shell .pp-tabs { display: none; }
+  .pp-shell .pp-side {
+    grid-column: 1; grid-row: 1 / span 20;
+    display: flex; flex-direction: column; gap: 26px;
+    position: sticky; top: 0; height: 100vh; padding: 26px 20px 22px;
+    border-right: 1px solid var(--line);
+  }
+  .pp-side-head { display: flex; flex-direction: column; gap: 7px; text-decoration: none; }
+  .pp-side-head .pp-word { font-size: 1.25rem; }
+  .pp-side-head .pp-kick { margin: 0; }
+  .pp-side-nav { display: flex; flex-direction: column; gap: 2px; }
+  .pp-side-nav a, .pp-side-support {
+    display: flex; align-items: center; gap: 11px; padding: 9px 11px; border-radius: 10px;
+    color: var(--ink-3); font-size: .875rem; letter-spacing: .01em; text-decoration: none;
+  }
+  .pp-side-nav a:hover { background: var(--hover); color: var(--ink-3); }
+  .pp-side-nav a[aria-current="page"] { background: var(--accent-lo); color: var(--accent); font-weight: 500; }
+  .pp-side-nav .hi, .pp-side-support .hi { width: 20px; height: 20px; }
+  .pp-side-support { color: var(--warm); margin-top: -10px; }
+  .pp-side-support:hover, .pp-side-support[aria-current="page"] { background: var(--warm-tint); color: var(--warm); }
+  /* The sidebar carries the wordmark, so the header names the page. */
+  .pp-shell .pp-mast { padding: 20px 40px 18px; }
+  .pp-mast .pp-word { display: none; }
+  .pp-mast .pp-kick {
+    font: 500 1.5625rem/1 var(--serif); letter-spacing: -.01em; text-transform: none; color: var(--ink); margin: 0;
+  }
+  .pp-mast .pp-heart { display: none; }
+  .pp-shell main.sp { margin-inline: 40px auto; padding-top: 28px; }
+  .pp-shell .sp-foot-in { margin-inline: 40px auto; padding-inline: 16px; }
+}
 
 /* ── page body ───────────────────────────────────────── */
 main.sp { max-width: 47.5rem; margin: 0 auto; padding: 20px 16px 64px; }
