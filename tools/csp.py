@@ -55,6 +55,7 @@ PAGES = {
     "about.html": {},
     "links.html": {},
     "privacy.html": {},
+    "support.html": {},
     "404.html": {},
     # Owner-only stats: also reads the podcast download counts from OP3, and
     # the API on localhost when run locally.
