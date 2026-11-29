@@ -126,11 +126,11 @@ img { max-width: 100%; }
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
   display: grid; grid-template-columns: repeat(5, 1fr);
   background: var(--surface); border-top: 1px solid var(--line);
-  height: calc(49px + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom);
+  height: calc(49px + env(safe-area-inset-bottom));
 }
 .pp-tabs a {
   display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
-  font: min(.6875rem, 3.6vw)/1.2 var(--mono); letter-spacing: .01em;
+  font: min(.6875rem, 3.6vw)/normal var(--mono); letter-spacing: .01em;
   color: var(--muted); text-decoration: none;
 }
 .pp-tabs .hi { width: 24px; height: 24px; }

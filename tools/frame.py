@@ -26,6 +26,8 @@ TABS = [
     ("podcast", "/#podcast", "Podcast", "podcast"),
     ("saved", "/#saved", "Saved", "saved"),
 ]
+# Phone tab bar: as in the app, the 5th tab is More (opens the app's menu).
+PHONE_TABS = TABS[:4] + [("more", "/#more", "More", "menu")]
 
 # page -> (masthead label, current tab key or None, support page?)
 PAGES = {
@@ -41,11 +43,11 @@ def icon(name):
     return f'<svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-{name}"/></svg>'
 
 
-def tab_links(current, indent):
+def tab_links(current, indent, tabs=TABS):
     cur = ' aria-current="page"'
     return "\n".join(
         f'{indent}<a href="{href}"{cur if key == current else ""}>{icon(ic)}{label}</a>'
-        for key, href, label, ic in TABS
+        for key, href, label, ic in tabs
     )
 
 
@@ -72,7 +74,7 @@ def top(label, current=None, support=False):
 def tabs(current=None):
     """Phone tab bar. Goes just before </body>, followed by js/shell.js."""
     return f"""<nav class="pp-tabs" aria-label="App">
-{tab_links(current, "  ")}
+{tab_links(current, "  ", PHONE_TABS)}
 </nav>
 <script defer src="/js/shell.js?v=1"></script>"""
 

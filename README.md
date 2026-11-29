@@ -208,7 +208,7 @@ Used as a fallback for the Weekly tab's "Editor's picks" when `weeklyTldr.topPic
 Every page outside the app shows the app's own frame: masthead with a back
 button, heart and theme toggle, the phone tab bar and the desktop sidebar.
 Tabs always open the app's views (`/`, `/#feed`, `/#weekly`, `/#podcast`,
-`/#saved`).
+`/#saved` in the sidebar; the phone tab bar ends with More, `/#more`, which opens the app's menu).
 
 - Styles: `css/static.css` "app frame" (`body.pp-shell`). Behaviour:
   `js/shell.js` (back = previous page if it was on this site, else Today;
