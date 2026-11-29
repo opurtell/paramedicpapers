@@ -279,6 +279,9 @@ main { padding-bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); }
   font-size: .8125rem; color: var(--muted);
 }
 .site-tagline { margin: 0 0 8px; line-height: 1.5; color: var(--ink-3); }
+.feed-browse { margin: 18px 0 4px; text-align: center; font-size: .8125rem; color: var(--muted); }
+.feed-browse a { color: var(--ink-3); }
+.feed-browse a:hover { color: var(--accent); }
 .site-foot-links { display: flex; flex-wrap: wrap; gap: 6px 16px; }
 .site-foot-links a { color: var(--ink-3); text-decoration: none; }
 .site-foot-links a:hover { color: var(--accent); text-decoration: underline; }
