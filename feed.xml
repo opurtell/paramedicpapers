@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <podcast:guid>09fa3693-e2ac-527c-9d1c-f68df149b888</podcast:guid>
     <item>
+      <title>From the archive: A multifaceted intervention to increase bystander CPR rates after out-of-hospital cardiac… · 30 Nov</title>
+      <link>https://paramedicpapers.com/episodes/2026-11-30/</link>
+      <description>From the archive: Dispatcher training + volunteer app — more CPR, no outcome gain (The Lancet Public Health, 2026)</description>
+      <content:encoded><![CDATA[<p>From the archive: Dispatcher training + volunteer app — more CPR, no outcome gain (The Lancet Public Health, 2026)</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1016/S2468-2667(26)00200-8">A multifaceted intervention to increase bystander CPR rates after out-of-hospital cardiac arrest in France: a stepped-wedge, cluster-randomised, controlled trial <em>(The Lancet. Public Health)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-11-30/">Show notes and transcript</a></p>]]></content:encoded>
+      <pubDate>Mon, 30 Nov 2026 05:32:56 +1100</pubDate>
+      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-11-30.mp3</guid>
+      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-11-30.mp3" length="331532" type="audio/mpeg"/>
+      <itunes:duration>82</itunes:duration>
+      <itunes:summary>From the archive: Dispatcher training + volunteer app — more CPR, no outcome gain (The Lancet Public Health, 2026)</itunes:summary>
+      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
+      <itunes:episodeType>bonus</itunes:episodeType>
+      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-30.txt" type="text/plain" language="en-au"/>
+    </item>
+    <item>
       <title>OHCA sex gap fades after adjustment · 29 Nov</title>
       <link>https://paramedicpapers.com/episodes/2026-11-29/</link>
       <description>4 papers: OHCA sex gap fades after adjustment; Witnessing without CPR linked to spouse depression; No-ROSC arrests show worse coronary disease; Why paramedic documentation goes wrong</description>
@@ -429,20 +443,6 @@
       <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-01.txt" type="text/plain" language="en-au"/>
-    </item>
-    <item>
-      <title>Paramedic Papers Daily — 31 October 2026</title>
-      <link>https://paramedicpapers.com/episodes/2026-10-31/</link>
-      <description>4 papers: Real-time BVM feedback linked to better arrest ventilation; Women still get less bystander CPR in public; Adrenaline timing not tied to paediatric OHCA survival; ECG signs appear minutes before post-ROSC rearrest</description>
-      <content:encoded><![CDATA[<p>4 papers: Real-time BVM feedback linked to better arrest ventilation; Women still get less bystander CPR in public; Adrenaline timing not tied to paediatric OHCA survival; ECG signs appear minutes before post-ROSC rearrest</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1016/j.resuscitation.2026.111372">Real-time BVM feedback linked to better arrest ventilation <em>(Resuscitation)</em></a></li><li><a href="https://doi.org/10.1016/j.resplu.2026.101545">Women still get less bystander CPR in public <em>(Resuscitation Plus)</em></a></li><li><a href="https://doi.org/10.1097/PCC.0000000000004094">Adrenaline timing not tied to paediatric OHCA survival <em>(Pediatric Critical Care Medicine)</em></a></li><li><a href="https://doi.org/10.1016/j.resuscitation.2026.111370">ECG signs appear minutes before post-ROSC rearrest <em>(Resuscitation)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-10-31/">Show notes and transcript</a></p>]]></content:encoded>
-      <pubDate>Sat, 31 Oct 2026 07:34:32 +1100</pubDate>
-      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-10-31.mp3</guid>
-      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-10-31.mp3" length="1092332" type="audio/mpeg"/>
-      <itunes:duration>272</itunes:duration>
-      <itunes:summary>4 papers: Real-time BVM feedback linked to better arrest ventilation; Women still get less bystander CPR in public; Adrenaline timing not tied to paediatric OHCA survival; ECG signs appear minutes before post-ROSC rearrest</itunes:summary>
-      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-10-31.txt" type="text/plain" language="en-au"/>
     </item>
   </channel>
 </rss>
