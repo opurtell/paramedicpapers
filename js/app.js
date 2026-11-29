@@ -90,6 +90,7 @@
     renderIntro();
     bindSkipLink();
     lightDismissFallback();
+    bindSupportModal();
     bindFoldSync();
     bindTabs();
     bindHome();
@@ -2079,7 +2080,7 @@
   function bindAboutModal() {
     bindPopup(['home-intro-about'], 'about-modal', 'about-modal-close');
     /* The PD tab's sign-up line opens the same popup. */
-    bindPopup(['home-intro-join', 'pd-join'], 'join-modal', 'join-modal-close', function () {
+    bindPopup(['home-intro-join', 'pd-join', 'support-join'], 'join-modal', 'join-modal-close', function () {
       /* The sign-up page can't see this app's theme toggle, so pass it
          (join.paramedicpapers.com reads ?theme=light|dark). Reload the
          frame only if the theme changed since it was last opened. */
@@ -2106,6 +2107,31 @@
     });
     $(closeId).addEventListener('click', close);
     dlg.querySelectorAll('[data-about-close]').forEach(function (b) { b.addEventListener('click', close); });
+  }
+
+  /* Every link to /support.html in the app (masthead heart, sidebar, More
+     menu, Home support card, footer, About popup) opens the Support popup
+     instead of leaving the app. Delegated, so the More menu's row (drawn
+     later by js/cpd.js) is covered too. Ctrl/cmd-click, and the popup's
+     own "Full support page" button, still open the page. */
+  function bindSupportModal() {
+    var dlg = $('support-modal');
+    if (!dlg) return;
+    document.addEventListener('click', function (e) {
+      if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return;
+      var link = e.target.closest && e.target.closest('a[href="/support.html"]');
+      if (!link || link.hasAttribute('data-support-page')) return;
+      e.preventDefault();
+      /* Close whatever popup or sheet the link sat in first. */
+      var host = link.closest('dialog');
+      if (host && host.open) host.close();
+      dlg.showModal();
+      dlg.scrollTop = 0;
+    });
+    $('support-modal-close').addEventListener('click', function () { dlg.close(); });
+    dlg.querySelectorAll('[data-about-close]').forEach(function (b) {
+      b.addEventListener('click', function () { dlg.close(); });
+    });
   }
 
   /* closedby="any" gives tap-outside close natively. Safari doesn't have it

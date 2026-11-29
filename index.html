@@ -28,7 +28,7 @@
   <link rel="preload" href="/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/fonts/ibm-plex-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/fonts.css?v=1">
-  <link rel="stylesheet" href="css/style.css?v=43">
+  <link rel="stylesheet" href="css/style.css?v=44">
   <!-- Theme follows the device unless the reader chose Light or Dark
        (pp:theme). Applied before first paint so there's no flash. -->
   <script>
@@ -171,7 +171,7 @@
 
     <!-- Desktop: always-visible link to the Support page. Phones get the
          heart button in the masthead and a row in the More menu. -->
-    <a class="nav-support" href="/support.html"><svg class="hi ico" aria-hidden="true"><use href="#hi-heart"/></svg>Support the site</a>
+    <a class="nav-support" href="/support.html" aria-haspopup="dialog"><svg class="hi ico" aria-hidden="true"><use href="#hi-heart"/></svg>Support the site</a>
 
     <div class="scan-window">
       <span class="scan-label">Scan window</span>
@@ -205,7 +205,7 @@
       </div>
       <div class="masthead-actions">
         <span class="updated" id="last-updated"></span>
-        <a class="support-btn" href="/support.html" title="Support Paramedic Papers" aria-label="Support Paramedic Papers"><svg class="hi" aria-hidden="true"><use href="#hi-heart"/></svg></a>
+        <a class="support-btn" href="/support.html" aria-haspopup="dialog" title="Support Paramedic Papers" aria-label="Support Paramedic Papers"><svg class="hi" aria-hidden="true"><use href="#hi-heart"/></svg></a>
         <button class="icon-btn" id="btn-install" type="button" title="Install app" aria-label="Install app" hidden>
           <svg class="hi" aria-hidden="true"><use href="#hi-download"/></svg>
         </button>
@@ -247,7 +247,7 @@
         <h2 class="home-intro-head">Thanks for coming back. Paramedic Papers is free and ad free.</h2>
         <p class="home-intro-text">If the daily papers, podcast or PD brief help your practice, you can chip in towards the running costs. Any amount helps, and the site stays free either way.</p>
         <div class="home-intro-btns">
-          <a class="btn btn-warm" href="/support.html" id="home-support-go"><svg class="hi" aria-hidden="true"><use href="#hi-heart"/></svg>Support the site</a>
+          <a class="btn btn-warm" href="/support.html" id="home-support-go" aria-haspopup="dialog"><svg class="hi" aria-hidden="true"><use href="#hi-heart"/></svg>Support the site</a>
           <button class="btn" type="button" id="home-support-later">Maybe later</button>
         </div>
       </aside>
@@ -495,7 +495,7 @@
         <a href="/daily/">Daily scans</a>
         <a href="/episodes/">Podcast episodes</a>
         <a href="/about.html">About</a>
-        <a href="/support.html">Support</a>
+        <a href="/support.html" aria-haspopup="dialog">Support</a>
         <a href="/privacy.html">Privacy</a>
         <a href="/feed.xml">RSS</a>
         <a href="https://www.instagram.com/paramedicpapers/" rel="noopener">Instagram @paramedicpapers</a>
@@ -564,6 +564,47 @@
     </div>
   </dialog>
 
+  <!-- Support popup: every "Support" link in the app opens this instead of
+       leaving it (js/app.js bindSupportModal). Condensed from support.html;
+       keep the two in step. Without JS, or on ctrl/cmd-click, the links
+       still go to support.html. -->
+  <dialog class="about-modal" id="support-modal" closedby="any" aria-labelledby="support-modal-title">
+    <div class="about-modal-in">
+      <div class="about-modal-head">
+        <h2 id="support-modal-title">Support Paramedic Papers</h2>
+        <button class="about-modal-close" id="support-modal-close" type="button" aria-label="Close" autofocus><svg class="hi" aria-hidden="true"><use href="#hi-x"/></svg></button>
+      </div>
+      <p class="about-modal-lead">Paramedic Papers is free to use and completely ad free. If the daily papers, podcast or PD brief help your practice, you can chip in towards the running costs.</p>
+      <div class="about-modal-btns">
+        <a class="btn btn-warm" href="https://ko-fi.com/paramedicpapers" target="_blank" rel="noopener"><svg class="hi" aria-hidden="true"><use href="#hi-heart"/></svg>Contribute on Ko-fi</a>
+      </div>
+      <p class="support-modal-note">Any amount helps, and a one-off contribution is all that’s needed. You can pay by card or PayPal, and you don’t need a Ko-fi account. Ko-fi opens in a new tab.</p>
+      <h3>What it pays for</h3>
+      <ul>
+        <li>The server that finds, screens and summarises new papers every morning.</li>
+        <li>The AI and text-to-speech services behind the summaries and the daily podcast.</li>
+        <li>Audio hosting, email sending for the PD brief, and the domain.</li>
+      </ul>
+      <h3>Good to know</h3>
+      <ul>
+        <li>Everything on the site stays free whether or not you contribute. There are no supporter-only features.</li>
+        <li>Contributions don’t buy influence. Papers are picked and summarised the same way for everyone, and nothing is paid placement.</li>
+        <li>Paramedic Papers isn’t a registered charity, so contributions aren’t tax deductible.</li>
+        <li>Payments are handled by Ko-fi and its payment providers (Stripe or PayPal). This site never sees your card details. See the <a href="/privacy.html#contributions">privacy page</a> for what’s shared.</li>
+      </ul>
+      <h3>Other ways to help</h3>
+      <ul>
+        <li>Tell a colleague, or share an episode or paper with your station.</li>
+        <li>Sign up for <a href="https://join.paramedicpapers.com" id="support-join" aria-haspopup="dialog">the PD brief</a>.</li>
+        <li>Spotted an error? Email <a href="mailto:newsletter@paramedicpapers.com">newsletter@paramedicpapers.com</a>.</li>
+      </ul>
+      <div class="about-modal-btns">
+        <button class="btn btn-primary" type="button" data-about-close>Back to today’s papers</button>
+        <a class="btn" href="/support.html" data-support-page>Full support page</a>
+      </div>
+    </div>
+  </dialog>
+
   <!-- PD brief sign-up popup: the Home intro's "Get the PD brief" shows
        join.paramedicpapers.com in a frame so the reader stays on Home
        (js/app.js bindJoinModal). The frame loads on first open. -->
@@ -597,8 +638,8 @@
   <!-- defer keeps the order (cpd.js and podcasts.js rely on app.js's
        window.PP); all three start from DOMContentLoaded as before. -->
   <script defer src="js/safe-html.js?v=1"></script>
-  <script defer src="js/app.js?v=48"></script>
-  <script defer src="js/cpd.js?v=25"></script>
+  <script defer src="js/app.js?v=49"></script>
+  <script defer src="js/cpd.js?v=26"></script>
   <script defer src="js/podcasts.js?v=5"></script>
 </body>
 </html>
