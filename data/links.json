@@ -1,34 +1,16 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "latest": [
   {
-   "key": "43105586",
-   "title": "Why paramedic documentation goes wrong",
-   "topic": "Operations & systems",
-   "finding": "Five factor categories identified — professional competencies, technical constraints, policy issues, dynamic and conflicting priorities, and human elements; difficulties persist despite technological advances"
-  },
-  {
-   "key": "43103573",
-   "title": "OHCA sex gap fades after adjustment",
+   "key": "42901186",
+   "title": "Dispatcher training + volunteer app: more CPR, no outcome gain",
    "topic": "Cardiac arrest",
-   "finding": "Crude odds of 1-month favourable neurological outcome in women vs men OR 0.44 (0.40–0.48); fully adjusted OR 1.00 (0.89–1.12); women aged 18–64 with public-access AED use had better outcomes (66.7% vs 49.0%)"
-  },
-  {
-   "key": "43103574",
-   "title": "Witnessing without CPR linked to spouse depression",
-   "topic": "Cardiac arrest",
-   "finding": "32% anxiety symptoms, 10% depression, 25% caregiver strain; witnessing OHCA without performing CPR associated with higher odds of depression (OR 3.18, 95% CI 1.38–7.35); no significant association for anxiety or caregiver strain"
-  },
-  {
-   "key": "43103577",
-   "title": "No-ROSC arrests show worse coronary disease",
-   "topic": "Cardiac arrest",
-   "finding": "No-ROSC vs ROSC: obstructive CAD 84% vs 66% (p=0.037), at least one acute culprit lesion 52% vs 21% (p=0.009), mean SYNTAX score 17±11 vs 10±9 (p=0.002); lesions predominantly left-sided"
+   "finding": "Bystander CPR before EMS arrival rose from 61.4% to 70.9% (adjusted OR 1.54, 95% CI 1.09–2.19), but not significantly after adjusting for secular trends; clinical outcomes did not improve"
   }
  ],
  "episode": {
-  "date": "2026-11-29",
-  "title": "OHCA sex gap fades after adjustment · 29 Nov",
-  "page": "/episodes/2026-11-29/"
+  "date": "2026-11-30",
+  "title": "From the archive: A multifaceted intervention to increase bystander CPR rates after out-of-hospital cardiac… · 30 Nov",
+  "page": "/episodes/2026-11-30/"
  }
 }
