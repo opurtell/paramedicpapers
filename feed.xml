@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <podcast:guid>09fa3693-e2ac-527c-9d1c-f68df149b888</podcast:guid>
     <item>
+      <title>Paramedics' shifting role in end-of-life care · 1 Dec</title>
+      <link>https://paramedicpapers.com/episodes/2026-12-01/</link>
+      <description>1 paper: Paramedics' shifting role in end-of-life care</description>
+      <content:encoded><![CDATA[<p>1 paper: Paramedics' shifting role in end-of-life care</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1177/02692163261504913">Paramedics' shifting role in end-of-life care <em>(Palliative Medicine)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-12-01/">Show notes and transcript</a></p>]]></content:encoded>
+      <pubDate>Tue, 01 Dec 2026 05:32:11 +1100</pubDate>
+      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-12-01.mp3</guid>
+      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-12-01.mp3" length="389900" type="audio/mpeg"/>
+      <itunes:duration>97</itunes:duration>
+      <itunes:summary>1 paper: Paramedics' shifting role in end-of-life care</itunes:summary>
+      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-12-01.txt" type="text/plain" language="en-au"/>
+    </item>
+    <item>
       <title>From the archive: A multifaceted intervention to increase bystander CPR rates after out-of-hospital cardiac… · 30 Nov</title>
       <link>https://paramedicpapers.com/episodes/2026-11-30/</link>
       <description>From the archive: Dispatcher training + volunteer app — more CPR, no outcome gain (The Lancet Public Health, 2026)</description>
@@ -429,20 +443,6 @@
       <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-02.txt" type="text/plain" language="en-au"/>
-    </item>
-    <item>
-      <title>Paramedic Papers Daily — 1 November 2026</title>
-      <link>https://paramedicpapers.com/episodes/2026-11-01/</link>
-      <description>4 papers: Nursing-home arrests more often shockable, linked to early AED; Bystanders describe heavy emotional toll of doing CPR; NZ paramedics breached patient rights more often than nurses; Drone triage feasible but unproven in real MCIs</description>
-      <content:encoded><![CDATA[<p>4 papers: Nursing-home arrests more often shockable, linked to early AED; Bystanders describe heavy emotional toll of doing CPR; NZ paramedics breached patient rights more often than nurses; Drone triage feasible but unproven in real MCIs</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1016/j.resplu.2026.101542">Nursing-home arrests more often shockable, linked to early AED <em>(Resuscitation Plus)</em></a></li><li><a href="https://doi.org/10.1016/j.resplu.2026.101546">Bystanders describe heavy emotional toll of doing CPR <em>(Resuscitation Plus)</em></a></li><li><a href="https://doi.org/10.34074/whit.3303">NZ paramedics breached patient rights more often than nurses <em>(Whitireia Journal of Nursing, Health and Social Services)</em></a></li><li><a href="https://doi.org/10.1186/s13049-026-01719-w">Drone triage feasible but unproven in real MCIs <em>(Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-11-01/">Show notes and transcript</a></p>]]></content:encoded>
-      <pubDate>Sun, 01 Nov 2026 07:32:55 +1100</pubDate>
-      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-11-01.mp3</guid>
-      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-11-01.mp3" length="1207820" type="audio/mpeg"/>
-      <itunes:duration>301</itunes:duration>
-      <itunes:summary>4 papers: Nursing-home arrests more often shockable, linked to early AED; Bystanders describe heavy emotional toll of doing CPR; NZ paramedics breached patient rights more often than nurses; Drone triage feasible but unproven in real MCIs</itunes:summary>
-      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-01.txt" type="text/plain" language="en-au"/>
     </item>
   </channel>
 </rss>
