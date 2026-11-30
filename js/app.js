@@ -328,33 +328,37 @@
   /* Instagram post links from the link page: #post=YYYY-MM-DD opens the
      feed with that day's carousel papers pinned at the top. The ids come
      from the post's `papers` in data/instagram.json, else from that date's
-     episode (the carousel is built from its papers[]). */
+     episode (the carousel is built from its papers[]). Reels use
+     #post=YYYY-MM-DD-reel (the entry's `key`), so a reel and a carousel on
+     the same day stay separate; a reel never falls back to the episode. */
   function postFromHash() {
-    var m = /^#post=(\d{4}-\d{2}-\d{2})$/.exec(location.hash || '');
+    var m = /^#post=(\d{4}-\d{2}-\d{2}(?:-reel)?)$/.exec(location.hash || '');
     return m ? m[1] : '';
   }
 
-  async function postPaperIds(date) {
+  async function postPaperIds(key) {
+    var date = key.slice(0, 10), isReel = key.length > 10;
     try {
       var resp = await fetch('data/instagram.json', { cache: 'no-cache' });
-      var post = resp.ok ? ((await resp.json()).posts || []).filter(function (p) { return p.date === date; })[0] : null;
+      var post = resp.ok ? ((await resp.json()).posts || []).filter(function (p) { return (p.key || p.date) === key; })[0] : null;
       if (post && post.papers && post.papers.length) return post.papers;
     } catch (e) { /* fall back to the episode */ }
+    if (isReel) return [];
     var eps = state.episodes.length ? state.episodes : await loadEpisodes().catch(function () { return []; });
     var ep = eps.filter(function (e) { return e.date === date; })[0];
     return ep && ep.papers ? ep.papers.map(function (p) { return p.id; }) : [];
   }
 
   async function openPostLink() {
-    var date = postFromHash();
-    var all = await postPaperIds(date);
+    var key = postFromHash();
+    var all = await postPaperIds(key);
     if (all.some(function (id) { return !paperById(id); })) await ensureArchive();
     var ids = all.filter(paperById);
-    if (date !== postFromHash()) return;  /* hash moved on while loading */
+    if (key !== postFromHash()) return;  /* hash moved on while loading */
     if (!ids.length) { setTab('feed', true); return; }
     state.pinned = ids;
-    state.pinnedFrom = 'post';
-    state.pinnedDate = date;
+    state.pinnedFrom = key.length > 10 ? 'reel' : 'post';
+    state.pinnedDate = key.slice(0, 10);
     state.query = '';
     $('search-input').value = '';
     resetFeed();
@@ -853,6 +857,7 @@
     var pins = state.pinned.map(paperById).filter(Boolean);
     var pinLabel = state.pinnedFrom === 'link' ? 'Shared paper'
       : state.pinnedFrom === 'post' ? 'From Instagram · ' + dayLabel(state.pinnedDate)
+      : state.pinnedFrom === 'reel' ? 'From our Instagram reel · ' + dayLabel(state.pinnedDate)
       : 'From the TLDR';
     setHTML($('pinned-slot'), pins.length ? (
       '<div class="pin-head"><span class="label">' + esc(pinLabel) +
