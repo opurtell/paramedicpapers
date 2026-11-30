@@ -1,5 +1,17 @@
 [
  {
+  "id": "broomedocs",
+  "name": "Broomedocs",
+  "publisher": "Dr Casey Parker",
+  "focus": "Remote and rural emergency medicine, evidence-based care",
+  "region": "AU",
+  "site": "https://broomedocs.com",
+  "art": "data/podcasts/art/broomedocs.jpg",
+  "episodes": 101,
+  "latest": "2026-11-30",
+  "updated": "2026-11-30"
+ },
+ {
   "id": "emcrit",
   "name": "EMCrit",
   "publisher": "Dr Scott Weingart",
@@ -249,18 +261,6 @@
   "art": "data/podcasts/art/critical-clinician.jpg",
   "episodes": 35,
   "latest": "2026-07-29",
-  "updated": "2026-10-08"
- },
- {
-  "id": "broomedocs",
-  "name": "Broomedocs",
-  "publisher": "Dr Casey Parker",
-  "focus": "Remote and rural emergency medicine, evidence-based care",
-  "region": "AU",
-  "site": "https://broomedocs.com",
-  "art": "data/podcasts/art/broomedocs.jpg",
-  "episodes": 100,
-  "latest": "2026-06-17",
   "updated": "2026-10-08"
  },
  {
