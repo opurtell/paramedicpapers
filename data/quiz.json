@@ -1,120 +1,120 @@
 {
- "id": "2026-11-26",
- "span": "19 – 26 Nov 2026",
- "created": "2026-11-26T00:02:59Z",
+ "id": "2026-11-30",
+ "span": "23 – 30 Nov 2026",
+ "created": "2026-11-30T00:01:21Z",
  "est_minutes": 10,
  "questions": [
   {
-   "paper_id": "43044725",
-   "short_title": "Digital support pathway for OHCA bystanders feasible",
+   "paper_id": "10.3390/medicina62122290",
+   "short_title": "Bystander CPR defines the prehospital OHCA profile",
    "topic": "Cardiac arrest",
-   "question": "In the RescQ evaluation of a digital support pathway for bystanders of out-of-hospital cardiac arrest, what proportion of registered adult bystanders actually used the digital resources at least once?",
+   "question": "In this nationwide cardiac arrest registry analysis, which prehospital indicator failed to distinguish patient profiles beyond bystander CPR status?",
    "options": [
-    "About 10%",
-    "96.2%",
-    "About two thirds",
-    "About half"
+    "Bystander CPR itself",
+    "Call-to-ED time of 20 minutes or less",
+    "Witnessed arrest",
+    "Ambulance response interval"
    ],
    "answer": 1,
-   "explanation": "Registered adults engaged with the pathway at very high rates, which supports its feasibility. But this came from a single-region evaluation where only about half of eligible incidents were captured, so it is context rather than proof of a standard model."
+   "explanation": "Latent class analysis produced two classes that simply matched bystander CPR status, and call-to-ED time of 20 minutes or less had almost identical probability in both classes. It was an association from registry data, with no CPR quality measured and no proof the interval causes outcomes."
   },
   {
-   "paper_id": "10.1186/s13049-026-01731-0",
-   "short_title": "Extrication after road collisions: an evidence map",
-   "topic": "Trauma",
-   "question": "What was the main reason this scoping review couldn't draw firm conclusions about extrication effectiveness?",
+   "paper_id": "43072274",
+   "short_title": "Shockable rhythms decay fast in untreated arrest",
+   "topic": "Cardiac arrest",
+   "question": "According to this systematic review, what happens to shockable rhythms as time-to-defibrillation increases in adult OHCA?",
    "options": [
-    "Most studies excluded the most severely injured patients",
-    "Entrapment was too rare to measure any outcome",
-    "Only volunteer data were available for clinical outcomes",
-    "Definitions and outcomes were reported inconsistently across studies"
-   ],
-   "answer": 3,
-   "explanation": "The review found fragmented definitions of entrapment, extrication method and time, plus heterogeneous outcome reporting, which blocked pooled analysis and system-level learning. It's a scoping review, so it maps the evidence rather than testing whether any approach works."
-  },
-  {
-   "paper_id": "43055685",
-   "short_title": "Updated paediatric traumatic arrest position statement",
-   "topic": "Trauma",
-   "question": "How does the position statement view compressions and ventilations in paediatric traumatic out-of-hospital circulatory arrest compared with adults?",
-   "options": [
-    "They are of no value unless bystander CPR was given",
-    "They have a smaller role, as haemorrhage dominates paediatric arrest",
-    "They have a larger role, since causes like hypoxia and head injury are more common",
-    "They should only be started after bilateral chest decompression"
+    "They decline only in arrests that are unwitnessed or not bystander-CPR cases",
+    "They remain stable until CPR is started, then deteriorate rapidly",
+    "They convert to non-shockable rhythms, with lower defibrillation success and worse survival",
+    "They become more shockable again if adrenaline is given early"
    ],
    "answer": 2,
-   "explanation": "The statement says compressions and ventilations have a larger role in paediatric than adult traumatic arrest, with children often arresting from head injury, hypoxia and other non-haemorrhagic causes. As US consensus guidance, withholding and termination decisions still follow your local CPGs."
+   "explanation": "Across 38 studies, increasing time-to-defibrillation was consistently linked to progressive deterioration of VF/pVT into non-shockable rhythms, with lower defibrillation success, less ROSC and worse survival. Most included studies were observational, so the timing associations may be affected by confounding from response intervals and case mix."
   },
   {
-   "paper_id": "10.1016/j.resuscitation.2026.111401",
-   "short_title": "Choking arrests: ROSC common, survival still poor",
-   "topic": "Cardiac arrest",
-   "question": "Compared with presumed cardiac arrests, choking-related out-of-hospital cardiac arrests were notable for what pattern?",
+   "paper_id": "43105586",
+   "short_title": "Why paramedic documentation goes wrong",
+   "topic": "Operations & systems",
+   "question": "According to the scoping review, how have technological advances affected the difficulties paramedics face with handover documentation?",
    "options": [
-    "Better survival to discharge as well as more prehospital ROSC",
-    "Higher rates of prehospital ROSC, but similar survival to discharge",
-    "No difference in prehospital ROSC or survival",
-    "Lower rates of prehospital ROSC but comparable survival"
+    "Technology has shifted the problems to handwritten records only",
+    "Technology has largely solved the problem of incomplete or erroneous documentation",
+    "Difficulties persist despite technological advances",
+    "Advances have helped, but only for electronic patient care records"
    ],
-   "answer": 1,
-   "explanation": "Prehospital ROSC was much more common in FBAO arrests (62.7% vs 37.8%), yet survival to discharge was similar (10.6% vs 9.0%). The registry coding of 'obviously FBAO-related' wasn't independently verified, so treat this as exploratory."
+   "answer": 2,
+   "explanation": "The review found paramedics still struggle with incomplete, delayed or erroneous documentation even as technology has improved. As a scoping review, it maps the literature without appraising study quality or pooling effects."
   },
   {
-   "paper_id": "43076208",
-   "short_title": "Liberal ambulance fluids did not reduce sepsis mortality",
-   "topic": "Sepsis & infection",
-   "question": "In the PITSTOP-Fluids trial, liberal prehospital fluids (median 1500 mL) versus usual care (median 500 mL) for suspected sepsis had what effect on hospital mortality?",
+   "paper_id": "43104679",
+   "short_title": "Paramedics' blood pressure risk stands out",
+   "topic": "Workforce & wellbeing",
+   "question": "In this occupational surveillance cohort, which cardiovascular finding stood out for paramedics compared with the other emergency service workers?",
    "options": [
-    "Mortality was essentially identical between the two groups",
-    "Usual care had higher mortality from undertreated hypotension",
-    "Liberal fluids reduced mortality by about 20%",
-    "The benefit only appeared in patients over 76 years"
+    "Higher hypertension risk than both firefighters and police",
+    "Higher mortality from acute myocardial infarction than both firefighters and police",
+    "Higher stroke risk than both firefighters and police",
+    "Higher COPD risk than both firefighters and police"
    ],
    "answer": 0,
-   "explanation": "Hospital mortality was 18.0% with liberal fluids versus 18.3% with usual care, with all secondary outcomes similar. The trial excluded the sickest patients and even usual care gave most a bolus, so it supports current practice rather than mandating more fluid."
+   "explanation": "Paramedics had an elevated hypertension risk compared with firefighters (HR 1.17) and police (HR 1.19). Most other differences were modest or absent, and many confidence intervals crossed 1, so these are small differences that could partly be chance."
   },
   {
-   "paper_id": "43038405",
-   "short_title": "Clinician smartphones linked to tripled interpreter use",
-   "topic": "Operations & systems",
-   "question": "What change was linked to the tripling of virtual interpreter use in this study?",
+   "paper_id": "10.1371/journal.pone.0361811",
+   "short_title": "Hands-on CPR training beats video for teens",
+   "topic": "Education & training",
+   "question": "In this trial of teen CPR training, how did CPR skills change over the month in the two groups?",
    "options": [
-    "Offering interpreters in a wider range of languages",
-    "Switching from audio-only to video interpreter services",
-    "Replacing heavy laptops with lightweight agency-issued smartphones",
-    "Introducing a mandatory interpreter checklist on every job"
+    "A significant decline in the simulation group only",
+    "A significant decline in both groups",
+    "A significant decline in the video group only",
+    "No significant decline in either group"
    ],
    "answer": 2,
-   "explanation": "Requests per 100 encounters rose from 0.19 to 0.57 after clinicians were issued lightweight smartphones instead of laptops. It was a pre-post design, so other workflow changes could have contributed and there were no patient outcome data."
+   "explanation": "Skills dropped significantly in the video group, while the simulation group's decline was not statistically significant. The sample was small, single-sex and school-based with no patient outcomes, so treat this as hypothesis-generating."
   },
   {
-   "paper_id": "43044608",
-   "short_title": "A US systems approach to MCI triage",
+   "paper_id": "43075951",
+   "short_title": "Paragliding festival injuries cluster at landing",
    "topic": "Operations & systems",
-   "question": "In the systems approach to mass-casualty triage described in this review, why is ongoing retriage emphasised?",
+   "question": "At a mountain paragliding festival, most injuries occurred during which flight phase?",
    "options": [
-    "To identify which ambulance service each casualty belongs to",
-    "To move patients away from the incident command post",
-    "To confirm which patients need a transport officer",
-    "To reduce overtriage as casualty conditions change"
-   ],
-   "answer": 3,
-   "explanation": "The review describes dynamic primary, secondary and tertiary triage with repeated retriage so patients are reassessed as conditions change, minimising overtriage. It's a narrative US review, so treat it as context rather than evidence."
-  },
-  {
-   "paper_id": "10.1177/27536386261509154",
-   "short_title": "Paramedic students learn safety from unsafe events",
-   "topic": "Education & training",
-   "question": "In this qualitative study of paramedic students, what role did unsafe or difficult clinical situations play in learning about patient safety?",
-   "options": [
-    "They improved learning only when formally debriefed by clinical supervisors",
-    "They acted as learning triggers, shaped by role modelling, feedback and emotional processing",
-    "They were mainly avoided, as students felt unprepared to process them",
-    "They had no lasting impact on students' future professional practice"
+    "Ground handling of the wing",
+    "Landing",
+    "Takeoff",
+    "Sustained flight"
    ],
    "answer": 1,
-   "explanation": "Unsafe situations served as triggers for learning, but that learning depended on supervisory responses, feedback and reflection on the emotional impact. Keep in mind this was self-reported student narratives with no follow-up on actual outcomes."
+   "explanation": "10 of 13 injuries (76.9%) happened during landing, with lower-limb trauma predominating. Keep in mind this comes from a single 2-day event with small numbers and retrospective records, so treat it as context for terrain-aware planning rather than firm evidence."
+  },
+  {
+   "paper_id": "43083469",
+   "short_title": "Recorded burn cooling varied by family citizenship",
+   "topic": "Paediatrics",
+   "question": "Compared with Italian records, how often was running-water cooling recorded for hospitalised non-Italian children with burns?",
+   "options": [
+    "61.2% vs 19.0%, a difference of 42.2 percentage points",
+    "79.1% vs 61.2%, a difference of 17.8 percentage points",
+    "79.1% vs 19.8%, a difference of 59.3 percentage points",
+    "61.2% vs 12.3%, a difference of 48.9 percentage points"
+   ],
+   "answer": 1,
+   "explanation": "Cooling was recorded for 79.1% of Italian versus 61.2% of non-Italian records, a gap of 17.8 percentage points. This is a difference in recorded categories only, since cooling hidden inside 'remedy' records means a true difference in any cooling was not established."
+  },
+  {
+   "paper_id": "43076927",
+   "short_title": "Where transfer delay hits paediatric testicular torsion",
+   "topic": "Paediatrics",
+   "question": "In the modelling study of paediatric testicular torsion, where did most of the extra prehospital delay in transferred boys occur?",
+   "options": [
+    "After arrival at the surgical centre, before surgery",
+    "During the interfacility transfer itself",
+    "In the period before arriving at the first hospital",
+    "In delays arranging imaging before transfer"
+   ],
+   "answer": 1,
+   "explanation": "The excess prehospital time was concentrated in the transfer leg itself — arrival-to-surgery times were nearly identical (4.0 vs 3.8 hours). The estimates are modelled counterfactuals from a single centre, so they generate hypotheses rather than prove an intervention works."
   }
  ]
 }
