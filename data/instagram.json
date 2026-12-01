@@ -3,6 +3,15 @@
  "posts": [
   {
    "date": "2026-12-01",
+   "hook": "Paramedics' shifting role in end-of-life care",
+   "permalink": "https://www.instagram.com/p/DgZcnJQE09P/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-01.jpg",
+   "papers": [
+    "43108879"
+   ]
+  },
+  {
+   "date": "2026-12-01",
    "type": "reel",
    "key": "2026-12-01-reel",
    "hook": "No ROSC on a choking arrest? 0.8% make it home.",
@@ -309,16 +318,6 @@
     "42945928",
     "42945810",
     "42946235"
-   ]
-  },
-  {
-   "date": "2026-10-27",
-   "hook": "Your shift comes home with you. Who supports your family?",
-   "permalink": "https://www.instagram.com/p/DfBG-JQEymj/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-10-27.jpg",
-   "papers": [
-    "10.1177/27536386261498217",
-    "10.1177/27536386261502572"
    ]
   }
  ]
