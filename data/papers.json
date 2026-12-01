@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-11-30T18:20:58Z",
-  "lastUpdatedSydney": "2026-12-01 05:20 AEDT",
-  "lastUpdatedDate": "2026-12-01",
+  "lastUpdated": "2026-12-01T18:20:58Z",
+  "lastUpdatedSydney": "2026-12-02 05:20 AEDT",
+  "lastUpdatedDate": "2026-12-02",
   "featuredPapers": [
     {
       "id": "43076208",
@@ -23,6 +23,27 @@
       "bottomLine": "Supports current practice",
       "shortTitle": "Liberal ambulance fluids did not reduce sepsis mortality",
       "learningGoal": "Weigh the benefits and harms of liberal prehospital fluid boluses for suspected sepsis before intravenous access and antibiotics."
+    },
+    {
+      "id": "10.1016/j.resplu.2026.101574",
+      "title": "Foot-Based Chest Compressions as a Fatigue-Sparing Switch During Simulated Cardiopulmonary Resuscitation: A Randomized Trial",
+      "journal": "Resuscitation Plus",
+      "date": "2026-12-02",
+      "pmid": "",
+      "doi": "10.1016/j.resplu.2026.101574",
+      "summary": "A Polish simulation randomised trial, abstract not yet available, tested foot-based chest compressions as a fatigue-sparing switch during prolonged CPR — no results available yet.",
+      "relevance": "🟡 Medium — CPR fatigue and provider switching are standard Australian resuscitation practice concerns, but this is a manikin study and the results are not yet visible.",
+      "featuredReason": "CPR fatigue and provider switching are standard Australian resuscitation practice concerns, but this is a manikin study and the results are not yet visible.",
+      "pubDate": "2026-12",
+      "topic": "Cardiac arrest",
+      "studyType": "Simulation",
+      "design": "Randomised simulation trial (abstract not yet available)",
+      "n": "Not reported",
+      "finding": "Abstract not yet available",
+      "caveat": "Title-only at triage; simulation setting and results unknown",
+      "bottomLine": "Context only",
+      "shortTitle": "Foot-based compressions trialled as fatigue-sparing CPR switch",
+      "learningGoal": "Weigh whether foot-based chest compressions are a credible fatigue-sparing switch during prolonged resuscitation."
     },
     {
       "id": "43076168",
@@ -85,27 +106,6 @@
       "bottomLine": "Context only",
       "shortTitle": "DSED use rising but still low after DOSE VF",
       "learningGoal": "Weigh the emerging evidence for double sequential defibrillation in refractory ventricular fibrillation cardiac arrest."
-    },
-    {
-      "id": "43103573",
-      "title": "Sex Differences in Neurological Outcomes After Out-of-Hospital Cardiac Arrest: Sequential Adjusted Analysis from the JAAM Registry",
-      "journal": "Resuscitation",
-      "date": "2026-11-29",
-      "pmid": "43103573",
-      "doi": "10.1016/j.resuscitation.2026.111420",
-      "summary": "A Japanese national registry cohort of 65,346 non-traumatic OHCA patients found women's poorer crude neurological outcomes at one month (2.4% vs 5.4%) fully attenuated after adjusting for age, arrest characteristics and bystander interventions.",
-      "relevance": "🟡 Medium — Japan runs a mixed physician-involved system, but the levers in this paper — bystander CPR and public-access defibrillation — are the same ones Australian services work on.",
-      "featuredReason": "Japan runs a mixed physician-involved system, but the levers in this paper — bystander CPR and public-access defibrillation — are the same ones Australian services work on.",
-      "pubDate": "2026-11",
-      "topic": "Cardiac arrest",
-      "studyType": "Registry",
-      "design": "Retrospective national registry cohort with sequential adjusted analysis",
-      "n": "65,346 adults with non-traumatic OHCA (39,576 men, 25,770 women)",
-      "finding": "Crude odds of 1-month favourable neurological outcome in women vs men OR 0.44 (0.40–0.48); fully adjusted OR 1.00 (0.89–1.12); women aged 18–64 with public-access AED use had better outcomes (66.7% vs 49.0%)",
-      "caveat": "Exploratory sequential analysis — the causal contribution of any single factor can't be determined",
-      "bottomLine": "Hypothesis-generating",
-      "shortTitle": "OHCA sex gap fades after adjustment",
-      "learningGoal": "Recognise how patient factors and bystander intervention shape sex differences in out-of-hospital cardiac arrest outcomes."
     }
   ],
   "funFacts": [
@@ -1020,24 +1020,105 @@
   ],
   "funFact": {
     "category": "weird",
-    "fact": "The average person produces enough saliva in a lifetime to fill two swimming pools. Saliva contains histatins — antimicrobial peptides that can kill fungi and bacteria. Your spit is genuinely medicinal."
+    "fact": "Ancient Egyptians used honey on wounds — and it actually works. Honey is hyperosmolar, produces small amounts of hydrogen peroxide, and has a low pH that inhibits bacterial growth. Medical-grade honey dressings are still used in wound care today."
   },
   "tldr": {
-    "date": "2026-12-01",
-    "paperCount": 1,
-    "summary": "Quiet day: the standout is an Australian qualitative study finding paramedics see palliative and end-of-life care as a growing part of the role, with confidence hinging on education and after-hours support. A post-ROSC mechanical circulatory support trial protocol and an Iranian paediatric burn transport registry were logged but not featured.",
+    "date": "2026-12-02",
+    "paperCount": 3,
+    "summary": "A quiet day, led by occupational health: two in five first responders in PTSD treatment met a high self-stigma cutoff, with shame and low self-compassion the strongest ties. Also a conceptual HEMS effectiveness framework and a title-only simulation RCT of foot-based CPR.",
     "highlights": [
       {
-        "id": "43108879",
-        "pmid": "43108879",
-        "doi": "10.1177/02692163261504913",
-        "title": "Paramedics' shifting role in end-of-life care",
-        "journal": "Palliative Medicine",
-        "note": "Four themes: negotiating a changing professional identity, navigating care pathways and multidisciplinary relationships, developing confidence through education and experience, and managing systemic and organisational constraints including legal uncertainty and limited after-hours support."
+        "id": "43115170",
+        "pmid": "43115170",
+        "doi": "10.3389/fpsyt.2026.2010901",
+        "title": "Self-stigma common in first responders seeking PTSD care",
+        "journal": "Frontiers in Psychiatry",
+        "note": "12 of 29 participants with data (41.4%, 95% CI 25.5–59.3%) met the high self-stigma cutoff; self-stigma correlated with trauma-related shame (r = 0.75) and inversely with self-compassion (r = -0.67); both shame and low self-compassion were associated with greater PTSD severity"
+      },
+      {
+        "id": "43114097",
+        "pmid": "43114097",
+        "doi": "10.1186/s12245-026-01447-z",
+        "title": "HEMS effectiveness framed as policy–operations–capability triad",
+        "journal": "International Journal of Emergency Medicine",
+        "note": "No empirical results — the Triad positions staffing within governance, operational and mission context, and the authors state it is not yet validated and is not a predictive model"
+      },
+      {
+        "id": "10.1016/j.resplu.2026.101574",
+        "pmid": "",
+        "doi": "10.1016/j.resplu.2026.101574",
+        "title": "Foot-based compressions trialled as fatigue-sparing CPR switch",
+        "journal": "Resuscitation Plus",
+        "note": "Abstract not yet available"
       }
     ]
   },
   "dailyUpdates": [
+    {
+      "date": "2026-12-02",
+      "papers": [
+        {
+          "id": "43115170",
+          "title": "Exploring self-stigma, trauma-related shame, and self-compassion among treatment-seeking first responders with work-related PTSD",
+          "journal": "Frontiers in Psychiatry",
+          "date": "2026-12-02",
+          "pmid": "43115170",
+          "doi": "10.3389/fpsyt.2026.2010901",
+          "summary": "A Dutch cross-sectional study of 30 treatment-seeking first responders with work-related PTSD found 41% met the cutoff for high self-stigma, which was strongly associated with trauma-related shame (r = 0.75) and lower self-compassion (r = -0.67).",
+          "relevance": "🟡 Medium — Small Dutch sample drawn mostly from police, not ambulances, but shame and self-stigma around seeking help for PTSD are the same barriers paramedics face here.",
+          "pubDate": "2026-11-16",
+          "topic": "Workforce & wellbeing",
+          "studyType": "Cross-sectional",
+          "design": "Cross-sectional survey with correlation analysis and qualitative content analysis of open-ended prompts",
+          "n": "30 treatment-seeking first responders with work-related PTSD (mostly police officers)",
+          "finding": "12 of 29 participants with data (41.4%, 95% CI 25.5–59.3%) met the high self-stigma cutoff; self-stigma correlated with trauma-related shame (r = 0.75) and inversely with self-compassion (r = -0.67); both shame and low self-compassion were associated with greater PTSD severity",
+          "caveat": "Very small cross-sectional sample, predominantly police officers, so the numbers may not generalise to paramedics",
+          "bottomLine": "Hypothesis-generating",
+          "shortTitle": "Self-stigma common in first responders seeking PTSD care",
+          "learningGoal": "Recognise how self-stigma and trauma-related shame may affect paramedics seeking support for work-related PTSD."
+        },
+        {
+          "id": "43114097",
+          "title": "The HEMS effectiveness triad: a conceptual framework integrating policy, operations, and clinical capability",
+          "journal": "International Journal of Emergency Medicine",
+          "date": "2026-12-02",
+          "pmid": "43114097",
+          "doi": "10.1186/s12245-026-01447-z",
+          "summary": "A multinational conceptual paper proposes the HEMS Effectiveness Triad, arguing helicopter EMS performance should be analysed through interacting policy, operations and clinical capability domains rather than physician-versus-paramedic staffing alone.",
+          "relevance": "🟡 Medium — Speaks to the same physician-vs-paramedic crewing debate running through Australian HEMS, but it is an unvalidated framework with no data behind it.",
+          "pubDate": "2026-11-27",
+          "topic": "Operations & systems",
+          "studyType": "Other",
+          "design": "Conceptual systems-analysis framework (expert discussion paper, physician-staffed and mixed HEMS contexts)",
+          "n": "Not reported",
+          "finding": "No empirical results — the Triad positions staffing within governance, operational and mission context, and the authors state it is not yet validated and is not a predictive model",
+          "caveat": "Purely conceptual and unvalidated; the authors themselves warn against treating it as evidence",
+          "bottomLine": "Context only",
+          "shortTitle": "HEMS effectiveness framed as policy–operations–capability triad",
+          "learningGoal": "Understand how governance, operational context and crew capability interact to shape effective helicopter EMS delivery."
+        },
+        {
+          "id": "10.1016/j.resplu.2026.101574",
+          "title": "Foot-Based Chest Compressions as a Fatigue-Sparing Switch During Simulated Cardiopulmonary Resuscitation: A Randomized Trial",
+          "journal": "Resuscitation Plus",
+          "date": "2026-12-02",
+          "pmid": "",
+          "doi": "10.1016/j.resplu.2026.101574",
+          "summary": "A Polish simulation randomised trial, abstract not yet available, tested foot-based chest compressions as a fatigue-sparing switch during prolonged CPR — no results available yet.",
+          "relevance": "🟡 Medium — CPR fatigue and provider switching are standard Australian resuscitation practice concerns, but this is a manikin study and the results are not yet visible.",
+          "pubDate": "2026-12",
+          "topic": "Cardiac arrest",
+          "studyType": "Simulation",
+          "design": "Randomised simulation trial (abstract not yet available)",
+          "n": "Not reported",
+          "finding": "Abstract not yet available",
+          "caveat": "Title-only at triage; simulation setting and results unknown",
+          "bottomLine": "Context only",
+          "shortTitle": "Foot-based compressions trialled as fatigue-sparing CPR switch",
+          "learningGoal": "Weigh whether foot-based chest compressions are a credible fatigue-sparing switch during prolonged resuscitation."
+        }
+      ]
+    },
     {
       "date": "2026-12-01",
       "papers": [
@@ -1060,6 +1141,106 @@
           "bottomLine": "Context only",
           "shortTitle": "Paramedics' shifting role in end-of-life care",
           "learningGoal": "Build my confidence in providing palliative and end-of-life care within uncertain legal and after-hours support constraints."
+        },
+        {
+          "id": "10.3390/healthcare14234104",
+          "title": "Prehospital Blood Transfusion in Central and Eastern Europe: A Structured Narrative Review and Regulatory Gap Analysis of the Polish Legal Framework",
+          "journal": "Healthcare",
+          "date": "2026-12-01",
+          "pmid": "",
+          "doi": "10.3390/healthcare14234104",
+          "summary": "A Polish-led structured narrative review and legal analysis found most randomised evidence on prehospital blood is neutral — the two largest 2026 trials compared whole blood with components, with point estimates on the unfavourable side of unity — and that Polish law leaves no lawful pathway for prehospital transfusion.",
+          "relevance": "🟡 Medium — Prehospital blood is carried by a minority of Australian services, so the trial-evidence debate it maps is live here; the legal analysis itself is Poland-specific.",
+          "pubDate": "2026-11-27",
+          "topic": "Trauma",
+          "studyType": "Systematic review",
+          "design": "Structured narrative review with 12-country regulatory gap analysis",
+          "n": "PubMed/MEDLINE and grey literature to 22 Aug 2026; 12 Central-Eastern European countries screened",
+          "finding": "Five of six full-scale randomised trials since 2018 were neutral in primary analyses; the two largest (2026) compared whole blood with components, with point estimates on the unfavourable side of unity; 11 of 12 countries had no indexed publication on prehospital transfusion; Polish law confines transfusion to physicians in inpatient providers",
+          "caveat": "Narrative review without pooled effects, and absence of indexed publications does not prove programmes don't exist",
+          "bottomLine": "Context only",
+          "shortTitle": "Prehospital blood evidence mostly neutral, access uneven",
+          "learningGoal": "Weigh the benefits and harms of prehospital blood products compared with components when supporting major haemorrhage care."
+        },
+        {
+          "id": "10.12968/jpar.2025.0105",
+          "title": "Sex and ethnicity differences in prehospital analgesia",
+          "journal": "Journal of Paramedic Practice",
+          "date": "2026-12-01",
+          "pmid": "",
+          "doi": "10.12968/jpar.2025.0105",
+          "summary": "A UK systematic review of 14 papers found women less likely to receive a prehospital opioid, and racial and ethnic minority patients less likely to receive analgesia or an opioid than white patients, though the evidence base is heterogenous.",
+          "relevance": "🟢 High — Analgesia is core practice in every Australian ambulance service, and sex and ethnicity differences are auditable from the ePCR data each service already holds.",
+          "pubDate": "2026-12-02",
+          "topic": "Pain & sedation",
+          "studyType": "Systematic review",
+          "design": "Systematic review (PRISMA, protocol registered on Open Science Framework)",
+          "n": "14 studies",
+          "finding": "Results ranged from no sex difference to context-specific differences, with women less likely to receive an opioid; racial and ethnic minority patients were less likely to receive analgesia and less likely to receive an opioid, though based on a small number of studies",
+          "caveat": "Heterogeneity between studies and recurring design limitations, which the authors note weakens the findings",
+          "bottomLine": "Hypothesis-generating",
+          "shortTitle": "Prehospital analgesia gaps by sex and ethnicity",
+          "learningGoal": "Recognise how unconscious bias may shape my analgesia decisions for female and culturally diverse patients."
+        },
+        {
+          "id": "10.1155/ane/9135736",
+          "title": "Prehospital Triage, Hospital Selection and the Decision to Withhold Recanalization Therapy in Acute Ischaemic Stroke",
+          "journal": "Acta Neurologica Scandinavica",
+          "date": "2026-12-01",
+          "pmid": "",
+          "doi": "10.1155/ane/9135736",
+          "summary": "A Finnish retrospective review of 415 EMS-identified ischaemic stroke patients in Uusimaa found the main barriers to recanalization were patient-related — delayed presentation, mild symptoms, contraindications — with no clearly identifiable missed treatment opportunities attributable to EMS transport decisions.",
+          "relevance": "🟡 Medium — Stroke transport triage is the same decision Australian crews make, and the finding supports it — but this is one Finnish region over four months judged from retrospective records.",
+          "pubDate": "2026-01",
+          "topic": "Stroke & neuro",
+          "studyType": "Cohort",
+          "design": "Retrospective review of linked EMS and hospital records, single region",
+          "n": "415 confirmed ischaemic stroke patients, Uusimaa region, Finland, 4 months",
+          "finding": "318 of 415 (76.6%) received no recanalization therapy, mainly for delayed presentation, mild symptoms or contraindications; 91 of 195 transported as recanalization candidates were treated; six patients treated despite non-high-priority transport; no clear EMS-attributable missed opportunities",
+          "caveat": "Short retrospective window in a single region, with triage quality assessed from records rather than against a control standard",
+          "bottomLine": "Supports current practice",
+          "shortTitle": "Stroke treatment gaps traced to patients, not EMS triage",
+          "learningGoal": "Recognise the patient-related factors that limit access to recanalization therapy after prehospital stroke triage."
+        },
+        {
+          "id": "10.1016/j.ecns.2026.102130",
+          "title": "Simulation in pediatric prehospital emergency care: A systematic review of education, performance assessment, and device and system evaluation",
+          "journal": "Clinical Simulation in Nursing",
+          "date": "2026-12-01",
+          "pmid": "",
+          "doi": "10.1016/j.ecns.2026.102130",
+          "summary": "Abstract not yet available — a systematic review of simulation in paediatric prehospital emergency care spanning education, performance assessment and device and system evaluation.",
+          "relevance": "🟡 Medium — Paediatric simulation is standard in Australian ambulance education, so a structured map of what simulation can demonstrate applies directly once the details land.",
+          "pubDate": "2026-12",
+          "topic": "Education & training",
+          "studyType": "Systematic review",
+          "design": "Systematic review",
+          "n": "Not reported (abstract not yet available)",
+          "finding": "Not yet available — the title indicates a review of simulation for education, performance assessment, and device and system evaluation in paediatric prehospital care",
+          "caveat": "Abstract not yet available, so scope and quality appraisal are unconfirmed",
+          "bottomLine": "Context only",
+          "shortTitle": "Simulation in paediatric prehospital care reviewed",
+          "learningGoal": "Strengthen my use of simulation-based training to improve paediatric prehospital skills and performance assessment."
+        },
+        {
+          "id": "10.12968/jpar.2025.0136",
+          "title": "Diverse skin tones: inclusive physical assessment education",
+          "journal": "Journal of Paramedic Practice",
+          "date": "2026-12-01",
+          "pmid": "",
+          "doi": "10.12968/jpar.2025.0136",
+          "summary": "A UK mixed-methods educational quality-improvement project embedded skin-tone-inclusive assessment techniques — directed lighting, mucosal and palmar inspection, tactile cues — into nursing and paramedicine curricula, with skin-tone considerations recorded on 27.6% of 297 assessor forms.",
+          "relevance": "🟡 Medium — Colour-based cues appear in Australian ambulance assessment too and the techniques cost nothing to teach, though this is one university project with engagement-level outcomes.",
+          "pubDate": "2026-12-02",
+          "topic": "Education & training",
+          "studyType": "Cross-sectional",
+          "design": "Mixed-methods educational quality-improvement project, single university",
+          "n": "297 objective structured clinical assessments plus a two-item student survey",
+          "finding": "27.6% of completed assessor forms reported skin-tone considerations; video engagement was higher among nursing than paramedicine students; student satisfaction was moderate with calls for deeper integration",
+          "caveat": "Single university with engagement-based outcomes — no patient assessment accuracy was measured",
+          "bottomLine": "Context only",
+          "shortTitle": "Skin-tone-inclusive assessment enters paramedic curricula",
+          "learningGoal": "Build my ability to assess patients across diverse skin tones using lighting, mucosal inspection and tactile cues."
         }
       ]
     },
@@ -4783,135 +4964,110 @@
           "learningGoal": "Understand how device choice affects remote physician interpretation of paramedic-acquired point-of-care ultrasound in Australian prehospital care."
         }
       ]
-    },
-    {
-      "date": "2026-11-02",
-      "papers": [
-        {
-          "id": "42964524",
-          "title": "Development of a quality metric to measure bystander cardiopulmonary resuscitation in out of hospital cardiac arrest: A modified Delphi study",
-          "journal": "International Journal of Nursing Studies Advances",
-          "date": "2026-11-02",
-          "pmid": "42964524",
-          "doi": "10.1016/j.ijnsa.2026.100714",
-          "summary": "A UK-led modified Delphi study with an international panel of doctors, paramedics, nurses and laypersons reached consensus on 11 dichotomous indicators — compression rate, depth and recoil plus dispatcher instruction, time from recognition to emergency call and AED use — to measure bystander CPR quality in OHCA.",
-          "relevance": "🟡 Medium — Bystander CPR measurement matters to every Australian system, but this is a provisional consensus metric from one UK-led process that still needs validation before it informs anything on the ground.",
-          "pubDate": "2026-10-17",
-          "topic": "Cardiac arrest",
-          "studyType": "Guideline / statement",
-          "design": "Modified Delphi consensus study (two survey rounds plus a virtual consensus meeting)",
-          "n": "104 panellists registered; 62, 48 and 18 completed rounds 1–3",
-          "finding": "Consensus (≥75% agreement) on 11 indicators covering chest compression rate, depth and recoil and contextual factors including dispatcher instruction, time from recognition to emergency call and AED use; two composite indicators were created and all criteria scored dichotomously.",
-          "caveat": "The metric is provisional and unvalidated, and panel attrition left only 18 participants in the final consensus round.",
-          "bottomLine": "Context only",
-          "shortTitle": "Defining quality in bystander CPR",
-          "learningGoal": "Understand how bystander CPR quality indicators can inform community responder and dispatcher practice in cardiac arrest care."
-        }
-      ]
     }
   ],
   "weeklyTldr": {
-    "dateRange": "18–24 Nov 2026",
-    "summary": "A 78,226-case South Korean registry found no prehospital chain-of-survival profile beyond bystander CPR status, which was associated with better survival (aOR 1.61) and good neurology (aOR 2.23); the proportion reaching hospital within 20 minutes fell from 28.8% to 5.6% over 12 years\nA Japanese registry of 26,785 paediatric arrests found rescue-breathing bystander CPR was associated with the best 30-day neurologically favourable survival (9.5%) as compression-only CPR rose from 14.6% to 55.1% of cases\nSwedish registry data from 9,413 arrests showed bystander-attached AEDs were associated with 28% 30-day survival versus 9.0% when the crew attached first (OR 2.25), rising to 62% in witnessed shockable arrests\nPooled randomised evidence found prehospital TXA was associated with lower 28–30-day mortality in trauma (RR 0.81, 95% CI 0.68–0.95) without a significant rise in thromboembolic events or seizures\nIn a Canadian registry of 105,178 arrests, foreign-body-airway-obstruction arrests achieved prehospital ROSC far more often than presumed cardiac arrests (62.7% vs 37.8%) but survival to discharge was similar (10.6% vs 9.0%)",
+    "dateRange": "25 Nov – 1 Dec 2026",
+    "summary": "Liberal prehospital fluids did not cut hospital mortality in suspected sepsis — 18.0% with a median 1500 mL versus 18.3% with usual care in a 1646-patient Canadian RCT\nAmbulance IM ceftriaxone gave no survival benefit in suspected sepsis — 18.0% versus 18.4% with placebo in the 2048-patient companion Canadian RCT\nA 38-study synthesis confirmed shockable rhythms decay progressively with time to defibrillation, with earlier shock linked to more defibrillation success, ROSC and survival\nAn Australian-led rapid review found Ten Second Triage 80.3% accurate at roughly 10 seconds per casualty, though no mass-casualty triage tool consistently outperformed the others\nA European review found most randomised evidence on prehospital blood neutral and prehospital transfusion legally unavailable in Polish EMS, mapping uneven access across Central-Eastern Europe",
     "highlights": [
       {
-        "text": "A 78,226-case South Korean registry found no prehospital chain-of-survival profile beyond bystander CPR status, which was associated with better survival (aOR 1.61) and good neurology (aOR 2.23); the proportion reaching hospital within 20 minutes fell from 28.8% to 5.6% over 12 years",
-        "id": "10.3390/medicina62122290"
+        "text": "Liberal prehospital fluids did not cut hospital mortality in suspected sepsis — 18.0% with a median 1500 mL versus 18.3% with usual care in a 1646-patient Canadian RCT",
+        "id": "43076208"
       },
       {
-        "text": "A Japanese registry of 26,785 paediatric arrests found rescue-breathing bystander CPR was associated with the best 30-day neurologically favourable survival (9.5%) as compression-only CPR rose from 14.6% to 55.1% of cases",
-        "id": "43056114"
+        "text": "Ambulance IM ceftriaxone gave no survival benefit in suspected sepsis — 18.0% versus 18.4% with placebo in the 2048-patient companion Canadian RCT",
+        "id": "43076168"
       },
       {
-        "text": "Swedish registry data from 9,413 arrests showed bystander-attached AEDs were associated with 28% 30-day survival versus 9.0% when the crew attached first (OR 2.25), rising to 62% in witnessed shockable arrests",
-        "id": "43044727"
+        "text": "A 38-study synthesis confirmed shockable rhythms decay progressively with time to defibrillation, with earlier shock linked to more defibrillation success, ROSC and survival",
+        "id": "43072274"
       },
       {
-        "text": "Pooled randomised evidence found prehospital TXA was associated with lower 28–30-day mortality in trauma (RR 0.81, 95% CI 0.68–0.95) without a significant rise in thromboembolic events or seizures",
-        "id": "43046131"
+        "text": "An Australian-led rapid review found Ten Second Triage 80.3% accurate at roughly 10 seconds per casualty, though no mass-casualty triage tool consistently outperformed the others",
+        "id": "43086026"
       },
       {
-        "text": "In a Canadian registry of 105,178 arrests, foreign-body-airway-obstruction arrests achieved prehospital ROSC far more often than presumed cardiac arrests (62.7% vs 37.8%) but survival to discharge was similar (10.6% vs 9.0%)",
-        "id": "10.1016/j.resuscitation.2026.111401"
+        "text": "A European review found most randomised evidence on prehospital blood neutral and prehospital transfusion legally unavailable in Polish EMS, mapping uneven access across Central-Eastern Europe",
+        "id": "10.3390/healthcare14234104"
       }
     ],
     "topPicks": [
       {
-        "id": "43056114",
-        "title": "Bystander CPR Type and Outcomes After Pediatric Out-of-Hospital Cardiac Arrest",
+        "id": "43076168",
+        "title": "Prehospital Antibiotics for Patients With Suspected Sepsis: The PITSTOP-Antibiotics Factorial Randomized Clinical Trial",
         "authors": "",
-        "journal": "JAMA Network Open",
-        "summary": "A 19-year Japanese national registry cohort of 26,785 children with OHCA found compression-only bystander CPR rose from 14.6% to 55.1% of cases as rescue-breathing CPR fell from 41.7% to 10.4%, and rescue-breathing CPR was associated with higher 30-day neurologically favourable survival than compression-only CPR (9.5%; 3.6% with no bystander CPR).",
-        "relevance": "🟢 High — Bystander CPR education and dispatcher instructions are core Australian practice, and paediatric arrest is exactly where guidelines have always emphasised rescue breaths — this questions how far compression-only messaging for laypeople should stretch to children.",
-        "pmid": "43056114",
-        "doi": "10.1001/jamanetworkopen.2026.44991",
-        "featuredReason": "Compression-only messaging for laypeople has swept adult CPR education, and this 26,785-child registry suggests children are paying for it — rescue-breathing CPR was associated with the best neurological survival. It lands squarely on Australian CPR education and dispatcher-assisted instructions for paediatric arrest.",
-        "pubDate": "2026-11-02",
-        "topic": "Paediatrics",
-        "studyType": "Registry",
-        "design": "Nationwide registry cohort (All-Japan Utstein Registry, 2005–2023)",
-        "n": "26,785 children aged ≤17 with OHCA and known bystander CPR",
-        "finding": "Adjusted CO-CPR probability rose 14.6% → 55.1% (2005–2023) while RB-CPR fell 41.7% → 10.4%; 30-day neurologically favourable survival was 9.5% with CO-CPR and 3.6% with no bystander CPR, with RB-CPR highest",
-        "caveat": "Registry associations — sicker or different children may receive different CPR types, and the abstract's RB-CPR survival figure was incomplete at the pipeline source",
-        "bottomLine": "Hypothesis-generating",
-        "shortTitle": "Rescue breaths linked to better paediatric arrest survival",
-        "learningGoal": "Weigh the benefits of rescue-breathing CPR against compression-only CPR in paediatric out-of-hospital cardiac arrest."
-      },
-      {
-        "id": "43044727",
-        "title": "Survival after out of hospital cardiac arrest in relation to AED usage in a multi response system including AED equipped drones",
-        "authors": "",
-        "journal": "Resuscitation",
-        "summary": "A Swedish registry cohort of 9,413 OHCAs in Västra Götaland found bystander-attached AEDs were associated with the highest 30-day survival (28% vs 9.0% when EMS attached first, OR 2.25), pointing to earlier defibrillation as the key lever.",
-        "relevance": "🟢 High — Bystander defibrillation is a universal weak point in the OHCA chain; the message that earlier community access beats crew arrival applies to every Australian response system.",
-        "pmid": "43044727",
-        "doi": "10.1016/j.resuscitation.2026.111402",
-        "featuredReason": "Bystander defibrillation is the weakest link in every Australian OHCA chain, and this registry quantifies the prize: 28% versus 9% 30-day survival. It makes the case for AED mapping and community access better than any single intervention the crew carries.",
-        "pubDate": "2026-11",
-        "topic": "Cardiac arrest",
-        "studyType": "Registry",
-        "design": "Registry-based cohort study (EMS, dispatch and registry linkage)",
-        "n": "9,413 OHCAs, 2015–2024",
-        "finding": "EMS attached the first AED in 72% of cases; 30-day survival was 28% with bystander attachment vs 9.0% EMS, 8.7% on-duty first responders and 8.6% community first responders; bystander attachment associated with higher 30-day survival (OR 2.25, 95% CI 1.77–2.85), rising to 62% in witnessed shockable arrests.",
-        "caveat": "Observational — bystander attachment likely flags arrests recognised and treated earlier, so attribution to the responder alone isn't possible.",
-        "bottomLine": "Hypothesis-generating",
-        "shortTitle": "Bystander-attached AEDs linked with best OHCA survival",
-        "learningGoal": "Understand how community AED access and drone-delivered defibrillation shape early bystander response in cardiac arrest."
-      },
-      {
-        "id": "43046131",
-        "title": "Prehospital tranexamic acid in trauma and traumatic brain injury: a systematic review with meta-analysis of randomized comparative evidence",
-        "authors": "",
-        "journal": "BMC Emergency Medicine",
-        "summary": "A systematic review of randomised evidence, authored in Saudi Arabia, pooled three trials of prehospital TXA in trauma and found lower 28–30-day mortality (RR 0.81, 95% CI 0.68–0.95) without a significant rise in thromboembolic events or seizures.",
-        "relevance": "🟢 High — TXA is part of standard Australian prehospital trauma care, so this pooled RCT evidence speaks directly to practice rather than a foreign model.",
-        "pmid": "43046131",
-        "doi": "10.1186/s12873-026-01735-0",
-        "featuredReason": "This is the pooled randomised evidence behind a drug Australian crews already draw up on every major trauma call — a mortality benefit without a clear thrombosis signal. Useful ammunition for anyone explaining why early TXA matters, and a check on the TBI question that PATCH raised.",
-        "pubDate": "2026-08-22",
-        "topic": "Trauma",
-        "studyType": "Systematic review",
-        "design": "Systematic review with meta-analysis restricted to randomised trials (Cochrane RoB2)",
-        "n": "21 reports; 3 randomised trials pooled for mortality (PATCH-Trauma, STAAMP, ROC-TXA)",
-        "finding": "Lower 28–30-day mortality with prehospital TXA (RR 0.81, 95% CI 0.68–0.95); TBI mortality (RR 0.87, 95% CI 0.64–1.20) and in-hospital mortality came from single trials; no statistically significant increase in thromboembolic events or seizures.",
-        "caveat": "The mortality pool rests on three trials, and the TBI and in-hospital estimates are single-study; thromboembolic point estimates need watching.",
+        "journal": "JAMA",
+        "summary": "A Canadian placebo-controlled RCT testing intramuscular ceftriaxone in the ambulance for suspected sepsis found early antibiotics did not reduce hospital mortality (18.0% versus 18.4% with placebo).",
+        "relevance": "🟢 High — Ceftriaxone is in nearly all Australian ambulance formularies, and whether antibiotics should start in the ambulance is an open question here.",
+        "pmid": "43076168",
+        "doi": "10.1001/jama.2026.25627",
+        "featuredReason": "The first solid randomised answer on starting sepsis antibiotics in the ambulance: IM ceftriaxone made no difference to mortality, and the companion fluid arm was equally null. With ceftriaxone in nearly every Australian formulary, this argues the first dose belongs on time in hospital rather than on scene at the cost of transport.",
+        "pubDate": "2026-11-24",
+        "topic": "Sepsis & infection",
+        "studyType": "RCT",
+        "design": "Multicentre 2×2 factorial randomised placebo-controlled trial (4 Ontario paramedic services)",
+        "n": "2048 adults with suspected sepsis (median age 75)",
+        "finding": "Hospital mortality 18.0% with ambulance IM ceftriaxone versus 18.4% with placebo, RR 0.97 (95% CI 0.81–1.17); all 17 secondary outcomes similar.",
+        "caveat": "Hospital antibiotics followed within about 4 hours of paramedic arrival for most patients, so prehospital dosing saved little time.",
         "bottomLine": "Supports current practice",
-        "shortTitle": "Prehospital TXA lowers mortality in bleeding trauma",
-        "learningGoal": "Weigh the benefits and thromboembolic risks of prehospital tranexamic acid for bleeding trauma and head injury in my practice."
+        "shortTitle": "Ambulance antibiotics gave no survival benefit in sepsis",
+        "learningGoal": "Weigh the value of prehospital antibiotics for suspected sepsis when timely hospital antibiotic administration is achievable."
+      },
+      {
+        "id": "43086026",
+        "title": "Evaluating the Role of Ten Second Triage in Mass‐Casualty Incidents: A Rapid Review of Early Major‐Incident Triage Tools",
+        "authors": "",
+        "journal": "Emergency Medicine Australasia",
+        "summary": "An Australian-led rapid review of 38 studies and 30 mass-casualty triage tools assessed whether Ten Second Triage works as an early screening tool — no tool consistently won, but TST showed 80.3% accuracy at roughly 10 seconds per casualty.",
+        "relevance": "🟡 Medium — MCI triage is core business for every Australian service, but this is a rapid review over heterogeneous evidence with no real-world MCI outcome data behind it.",
+        "pmid": "43086026",
+        "doi": "10.1111/1742-6723.70402",
+        "featuredReason": "Mass-casualty triage is core business for every Australian service, and this Australian-led review is the best current map of the tool landscape — Ten Second Triage looks fast and usable but has never been tested in a real incident.",
+        "pubDate": "2026-11-25",
+        "topic": "Operations & systems",
+        "studyType": "Systematic review",
+        "design": "Rapid review (Cochrane Rapid Review guidance, PRISMA 2020, PROSPERO-registered)",
+        "n": "38 studies evaluating 30 triage tools",
+        "finding": "No single triage system consistently outperformed others; reported accuracy ranged from 42.4% to 94.2%, with TST at 80.3% accuracy, ~10 seconds per casualty and less reliance on physiological measurements.",
+        "caveat": "Marked heterogeneity in study designs and outcome measures, and no evaluation of TST in real mass-casualty environments.",
+        "bottomLine": "Hypothesis-generating",
+        "shortTitle": "Ten Second Triage review: fast, promising, unproven",
+        "learningGoal": "Strengthen my judgement on selecting and applying rapid triage tools in Australian mass-casualty response."
+      },
+      {
+        "id": "43072274",
+        "title": "Early defibrillation in out-of-hospital cardiac arrest: A systematic synthesis of the time-dependent decline of shockable rhythms",
+        "authors": "",
+        "journal": "International Emergency Nursing",
+        "summary": "Italian-led systematic review of 38 studies (1990–2025, more than 262,700 adult OHCA cases) found shockable rhythms decline progressively with increasing time-to-defibrillation, with earlier shock linked to higher defibrillation success, more ROSC and better survival.",
+        "relevance": "🟢 High — Defibrillation timing is core practice for every Australian crew, and this synthesis spans observational cohorts, registries, waveform analyses and randomised trials across 35 years.",
+        "pmid": "43072274",
+        "doi": "10.1016/j.ienj.2026.101935",
+        "featuredReason": "A 35-year synthesis of more than 262,000 arrests putting hard numbers on what every crew is taught: shockable rhythm falls as minutes pass, so the clock to first shock is the biggest lever on the outcome.",
+        "pubDate": "2026-11-23",
+        "topic": "Cardiac arrest",
+        "studyType": "Systematic review",
+        "design": "Systematic review (PRISMA) of cohorts, registries, waveform analyses and RCTs",
+        "n": "38 studies, more than 262,700 adult OHCA cases",
+        "finding": "Median initial shockable rhythm prevalence 33.5% in unselected cohorts; increasing time-to-defibrillation was consistently associated with falling shockable-rhythm prevalence, lower defibrillation success, less ROSC and worse survival",
+        "caveat": "Observational designs dominate, so timing associations are open to confounding by response intervals and case mix",
+        "bottomLine": "Supports current practice",
+        "shortTitle": "Shockable rhythms decay fast in untreated arrest",
+        "learningGoal": "Strengthen my judgement on prioritising rapid defibrillation as shockable rhythms deteriorate during out-of-hospital cardiac arrest."
       }
     ]
   },
   "archive": {
     "url": "data/papers-archive.json",
-    "version": "2026-11-30T18:20:58Z",
-    "days": 109,
-    "papers": 597,
+    "version": "2026-12-01T18:20:58Z",
+    "days": 110,
+    "papers": 598,
     "from": "2026-04-21",
-    "to": "2026-11-01",
+    "to": "2026-11-02",
     "topics": {
       "Airway & ventilation": 27,
       "Cardiac (non-arrest)": 18,
-      "Cardiac arrest": 167,
+      "Cardiac arrest": 168,
       "Education & preparedness": 1,
       "Education & training": 33,
       "Mental health (patients)": 9,
