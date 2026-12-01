@@ -73,16 +73,23 @@
     (ig.posts || []).slice(0, MAX_POSTS).forEach(function (p) {
       // The dashboard with this post's studies pinned (app.js #post=), not the
       // post itself: visitors here have just come from Instagram.
-      var a = el('a');
-      a.href = '/?utm_source=instagram#post=' + p.date;
+      // Reels have type "reel" and key DATE-reel (a carousel can share the date).
+      var reel = p.type === 'reel';
+      var a = el('a', reel ? 'reel' : '');
+      a.href = '/?utm_source=instagram#post=' + (p.key || p.date);
       a.appendChild(el('span', 'ph', p.hook || p.date));
       if (p.cover) {
         var img = new Image();
-        img.alt = p.hook ? p.hook + ' (' + p.date + ')' : 'Post from ' + p.date;
+        img.alt = (reel ? 'Reel: ' : '') + (p.hook ? p.hook + ' (' + p.date + ')' : (reel ? '' : 'Post ') + 'from ' + p.date);
         img.loading = 'lazy';
         img.onerror = function () { img.remove(); };
         img.src = p.cover;
         a.appendChild(img);
+      }
+      if (reel) {
+        var b = el('span', 'badge');
+        b.setAttribute('aria-hidden', 'true');
+        a.appendChild(b);
       }
       box.appendChild(a);
     });

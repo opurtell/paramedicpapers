@@ -257,6 +257,10 @@ sections from small files. Plan: `_notes/paramedicpapers/instagram-plan.md` §3a
   the dashboard at `/#post=<date>` (not the Instagram post: visitors have just come
   from there), which pins that post's papers in the feed: `papers` (dashboard paper
   ids) when present, else the papers of that date's entry in `episodes.json`.
+  Reels (posted by greg's `reels/post-reel.py`) are entries with `"type": "reel"` and
+  `"key": "<date>-reel"`, plus `papers` (the reel's one paper). Their tile shows a play
+  mark and opens `/#post=<date>-reel`, so a reel and that day's carousel stay separate.
+  A reel without `papers` pins nothing (no episode fallback).
 - `<!-- LINKS:LATEST:START --><!-- LINKS:LATEST:END -->` in `links.html` is
   for `build_static_pages.py` to fill with the same `.study` links (no-JS latest
   studies); until then a "See today's studies" link shows. The checked-in JSON files

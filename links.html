@@ -75,6 +75,9 @@
     .grid a { display: block; aspect-ratio: 4 / 5; background: var(--line); border-radius: 6px; overflow: hidden; position: relative; }
     .grid img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
     .grid .ph { position: absolute; inset: 0; padding: 6px; font-size: .6875rem; line-height: 1.25; color: var(--ink-2); overflow: hidden; }
+    /* Reel tiles: a small play mark, top right (js/links.js). */
+    .grid .badge { position: absolute; top: 6px; right: 6px; width: 22px; height: 22px; border-radius: 50%; background: rgba(0,0,0,.55); }
+    .grid .badge::after { content: ''; position: absolute; left: 8px; top: 6px; border-style: solid; border-width: 5px 0 5px 8px; border-color: transparent transparent transparent #fff; }
     [hidden] { display: none !important; }
     .more { display: block; margin-top: 10px; font-size: .875rem; }
     .inapp { display: none; background: var(--warm-tint); border-left: 3px solid var(--warm); padding: 10px 12px; border-radius: 0 6px 6px 0; font-size: .875rem; color: var(--ink-2); margin: 8px 0 0; }
@@ -99,7 +102,7 @@
   <!-- Cloudflare Web Analytics: cookie-free visit counts -->
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "767370751000434aad7703e82270a359"}'></script>
   <script defer src="/js/track.js?v=2"></script>
-  <script defer src="/js/links.js?v=2"></script>
+  <script defer src="/js/links.js?v=3"></script>
 </head>
 <body>
 <header class="pp-mast">
