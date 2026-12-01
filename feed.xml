@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <podcast:guid>09fa3693-e2ac-527c-9d1c-f68df149b888</podcast:guid>
     <item>
+      <title>Self-stigma common in first responders seeking PTSD care · 2 Dec</title>
+      <link>https://paramedicpapers.com/episodes/2026-12-02/</link>
+      <description>3 papers: Self-stigma common in first responders seeking PTSD care; HEMS effectiveness framed as policy–operations–capability triad; Foot-based compressions trialled as fatigue-sparing CPR switch</description>
+      <content:encoded><![CDATA[<p>3 papers: Self-stigma common in first responders seeking PTSD care; HEMS effectiveness framed as policy–operations–capability triad; Foot-based compressions trialled as fatigue-sparing CPR switch</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.3389/fpsyt.2026.2010901">Self-stigma common in first responders seeking PTSD care <em>(Frontiers in Psychiatry)</em></a></li><li><a href="https://doi.org/10.1186/s12245-026-01447-z">HEMS effectiveness framed as policy–operations–capability triad <em>(International Journal of Emergency Medicine)</em></a></li><li><a href="https://doi.org/10.1016/j.resplu.2026.101574">Foot-based compressions trialled as fatigue-sparing CPR switch <em>(Resuscitation Plus)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-12-02/">Show notes and transcript</a></p>]]></content:encoded>
+      <pubDate>Wed, 02 Dec 2026 05:32:33 +1100</pubDate>
+      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-12-02.mp3</guid>
+      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-12-02.mp3" length="791948" type="audio/mpeg"/>
+      <itunes:duration>197</itunes:duration>
+      <itunes:summary>3 papers: Self-stigma common in first responders seeking PTSD care; HEMS effectiveness framed as policy–operations–capability triad; Foot-based compressions trialled as fatigue-sparing CPR switch</itunes:summary>
+      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-12-02.txt" type="text/plain" language="en-au"/>
+    </item>
+    <item>
       <title>Paramedics' shifting role in end-of-life care · 1 Dec</title>
       <link>https://paramedicpapers.com/episodes/2026-12-01/</link>
       <description>1 paper: Paramedics' shifting role in end-of-life care</description>
@@ -429,20 +443,6 @@
       <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-03.txt" type="text/plain" language="en-au"/>
-    </item>
-    <item>
-      <title>Paramedic Papers Daily — 2 November 2026</title>
-      <link>https://paramedicpapers.com/episodes/2026-11-02/</link>
-      <description>1 paper: Defining quality in bystander CPR</description>
-      <content:encoded><![CDATA[<p>1 paper: Defining quality in bystander CPR</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1016/j.ijnsa.2026.100714">Defining quality in bystander CPR <em>(International Journal of Nursing Studies Advances)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-11-02/">Show notes and transcript</a></p>]]></content:encoded>
-      <pubDate>Mon, 02 Nov 2026 07:32:05 +1100</pubDate>
-      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-11-02.mp3</guid>
-      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-11-02.mp3" length="450380" type="audio/mpeg"/>
-      <itunes:duration>112</itunes:duration>
-      <itunes:summary>1 paper: Defining quality in bystander CPR</itunes:summary>
-      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-02.txt" type="text/plain" language="en-au"/>
     </item>
   </channel>
 </rss>
