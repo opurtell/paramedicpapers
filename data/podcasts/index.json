@@ -1,5 +1,17 @@
 [
  {
+  "id": "resus-room",
+  "name": "The Resus Room",
+  "publisher": "Simon, Rob & James",
+  "focus": "UK emergency and prehospital evidence, papers of the month",
+  "region": "UK",
+  "site": "https://www.theresusroom.co.uk",
+  "art": "data/podcasts/art/resus-room.jpg",
+  "episodes": 293,
+  "latest": "2026-12-01",
+  "updated": "2026-12-01"
+ },
+ {
   "id": "broomedocs",
   "name": "Broomedocs",
   "publisher": "Dr Casey Parker",
@@ -19,9 +31,21 @@
   "region": "US",
   "site": "https://emcrit.org",
   "art": "data/podcasts/art/emcrit.jpg",
-  "episodes": 168,
-  "latest": "2026-11-28",
-  "updated": "2026-11-29"
+  "episodes": 169,
+  "latest": "2026-11-30",
+  "updated": "2026-12-01"
+ },
+ {
+  "id": "prehospital-care-podcast",
+  "name": "Pre-Hospital Care Podcast",
+  "publisher": "Eoin Walker",
+  "focus": "Prehospital clinical topics and recent evidence",
+  "region": "Ireland",
+  "site": "https://podcasters.spotify.com/pod/show/phcp",
+  "art": "data/podcasts/art/prehospital-care-podcast.jpg",
+  "episodes": 406,
+  "latest": "2026-11-30",
+  "updated": "2026-12-01"
  },
  {
   "id": "sgem",
@@ -34,18 +58,6 @@
   "episodes": 115,
   "latest": "2026-11-28",
   "updated": "2026-11-29"
- },
- {
-  "id": "prehospital-care-podcast",
-  "name": "Pre-Hospital Care Podcast",
-  "publisher": "Eoin Walker",
-  "focus": "Prehospital clinical topics and recent evidence",
-  "region": "Ireland",
-  "site": "https://podcasters.spotify.com/pod/show/phcp",
-  "art": "data/podcasts/art/prehospital-care-podcast.jpg",
-  "episodes": 405,
-  "latest": "2026-11-26",
-  "updated": "2026-11-27"
  },
  {
   "id": "ecritcare",
@@ -82,18 +94,6 @@
   "episodes": 102,
   "latest": "2026-11-24",
   "updated": "2026-11-25"
- },
- {
-  "id": "resus-room",
-  "name": "The Resus Room",
-  "publisher": "Simon, Rob & James",
-  "focus": "UK emergency and prehospital evidence, papers of the month",
-  "region": "UK",
-  "site": "https://www.theresusroom.co.uk",
-  "art": "data/podcasts/art/resus-room.jpg",
-  "episodes": 292,
-  "latest": "2026-11-17",
-  "updated": "2026-11-17"
  },
  {
   "id": "sydney-hems",
