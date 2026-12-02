@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "latest": [
   {
-   "key": "43108879",
-   "title": "Paramedics' shifting role in end-of-life care",
+   "key": "43115170",
+   "title": "Self-stigma common in first responders seeking PTSD care",
    "topic": "Workforce & wellbeing",
-   "finding": "Four themes: negotiating a changing professional identity, navigating care pathways and multidisciplinary relationships, developing confidence through education and experience, and managing systemic and organisational constraints including legal uncertainty and limited after-hours support."
+   "finding": "12 of 29 participants with data (41.4%, 95% CI 25.5–59.3%) met the high self-stigma cutoff; self-stigma correlated with trauma-related shame (r = 0.75) and inversely with self-compassion (r = -0.67); both shame and low self-compassion were associated with greater PTSD severity"
   }
  ],
  "episode": {
-  "date": "2026-12-01",
-  "title": "Paramedics' shifting role in end-of-life care · 1 Dec",
-  "page": "/episodes/2026-12-01/"
+  "date": "2026-12-02",
+  "title": "Self-stigma common in first responders seeking PTSD care · 2 Dec",
+  "page": "/episodes/2026-12-02/"
  }
 }
