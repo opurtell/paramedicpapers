@@ -12,6 +12,30 @@
   "updated": "2026-12-01"
  },
  {
+  "id": "em-cases",
+  "name": "Emergency Medicine Cases",
+  "publisher": "Dr Anton Helman",
+  "focus": "Case-based emergency medicine with expert panels",
+  "region": "Canada",
+  "site": "https://emergencymedicinecases.com",
+  "art": "data/podcasts/art/em-cases.jpg",
+  "episodes": 407,
+  "latest": "2026-12-01",
+  "updated": "2026-12-02"
+ },
+ {
+  "id": "core-em",
+  "name": "Core EM",
+  "publisher": "Core EM",
+  "focus": "Core emergency medicine topics, concise and practical",
+  "region": "US",
+  "site": "https://coreem.net",
+  "art": "data/podcasts/art/core-em.jpg",
+  "episodes": 236,
+  "latest": "2026-12-01",
+  "updated": "2026-12-02"
+ },
+ {
   "id": "broomedocs",
   "name": "Broomedocs",
   "publisher": "Dr Casey Parker",
@@ -108,18 +132,6 @@
   "updated": "2026-11-11"
  },
  {
-  "id": "em-cases",
-  "name": "Emergency Medicine Cases",
-  "publisher": "Dr Anton Helman",
-  "focus": "Case-based emergency medicine with expert panels",
-  "region": "Canada",
-  "site": "https://emergencymedicinecases.com",
-  "art": "data/podcasts/art/em-cases.jpg",
-  "episodes": 406,
-  "latest": "2026-11-10",
-  "updated": "2026-11-11"
- },
- {
   "id": "out-local",
   "name": "Out Local",
   "publisher": "Aaron McNeill & Michael Wann",
@@ -152,18 +164,6 @@
   "site": "https://www.rcemlearning.co.uk",
   "art": "data/podcasts/art/rcem-learning.jpg",
   "episodes": 296,
-  "latest": "2026-11-02",
-  "updated": "2026-11-03"
- },
- {
-  "id": "core-em",
-  "name": "Core EM",
-  "publisher": "Core EM",
-  "focus": "Core emergency medicine topics, concise and practical",
-  "region": "US",
-  "site": "https://coreem.net",
-  "art": "data/podcasts/art/core-em.jpg",
-  "episodes": 235,
   "latest": "2026-11-02",
   "updated": "2026-11-03"
  },
