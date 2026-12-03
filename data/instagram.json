@@ -3,6 +3,18 @@
  "posts": [
   {
    "date": "2026-12-03",
+   "hook": "Nearly half of confirmed STEMIs miss the full prehospital drug bundle",
+   "permalink": "https://www.instagram.com/p/DgemOqtk-_C/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-03.jpg",
+   "papers": [
+    "43117731",
+    "10.1016/j.injury.2026.113958",
+    "43120325",
+    "43120341"
+   ]
+  },
+  {
+   "date": "2026-12-03",
    "type": "reel",
    "key": "2026-12-03-reel",
    "hook": "You arrive. Someone's already on the chest. The whole chain came down to that.",
@@ -302,18 +314,6 @@
     "10.1016/j.resplu.2026.101546",
     "10.34074/whit.3303",
     "10.1186/s13049-026-01719-w"
-   ]
-  },
-  {
-   "date": "2026-10-31",
-   "hook": "The BVM numbers we think we're hitting — we aren't",
-   "permalink": "https://www.instagram.com/p/DfJn_-xEziE/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-10-31.jpg",
-   "papers": [
-    "42956924",
-    "10.1016/j.resplu.2026.101545",
-    "42957612",
-    "42956923"
    ]
   }
  ]

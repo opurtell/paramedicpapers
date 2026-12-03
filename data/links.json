@@ -1,16 +1,34 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "latest": [
   {
-   "key": "43115170",
-   "title": "Self-stigma common in first responders seeking PTSD care",
-   "topic": "Workforce & wellbeing",
-   "finding": "12 of 29 participants with data (41.4%, 95% CI 25.5–59.3%) met the high self-stigma cutoff; self-stigma correlated with trauma-related shame (r = 0.75) and inversely with self-compassion (r = -0.67); both shame and low self-compassion were associated with greater PTSD severity"
+   "key": "43117731",
+   "title": "Complete STEMI drug bundle linked to lower mortality",
+   "topic": "Cardiac (non-arrest)",
+   "finding": "Complete bundle adherence in 32.4% overall (43.2% of confirmed STEMI); in confirmed STEMI it was associated with lower 30-day mortality (AOR 0.71, 95% CI 0.57–0.88) and long-term mortality (AHR 0.70, 95% CI 0.58–0.86), with mortality rising in a graded fashion once adherence fell below 75%"
+  },
+  {
+   "key": "doi-10-1016-j-injury-2026-113958",
+   "title": "Geneva haemorrhagic shock: GI bleeding tops trauma",
+   "topic": "Trauma",
+   "finding": "202 cases in 10 years; trauma 26.2%, upper GI bleeding 51.7%; 70% transfused within 24 hours (mean 3.9 units PRBC among transfused); 24-hour mortality 7.4%; prehospital variables showed limited predictive performance for transfusion, with shock index the key contributor in non-linear models"
+  },
+  {
+   "key": "43120325",
+   "title": "What shapes EMS trauma response in mass casualties",
+   "topic": "Operations & systems",
+   "finding": "Three themes: operational readiness and system capacity, triage decision-making and patient prioritisation, and preparedness and learning systems; recurring gaps in standardised reporting, simulation-versus-real-world triage performance and real-time decision support"
+  },
+  {
+   "key": "43120341",
+   "title": "International consensus definition for mental dysregulation",
+   "topic": "Mental health (patients)",
+   "finding": "19 of 20 statements reached the 75% agreement threshold, covering the definition, contributing factors, severity types and levels; the steering committee produced a summarising definition and a clinical-reasoning model"
   }
  ],
  "episode": {
-  "date": "2026-12-02",
-  "title": "Self-stigma common in first responders seeking PTSD care · 2 Dec",
-  "page": "/episodes/2026-12-02/"
+  "date": "2026-12-03",
+  "title": "Complete STEMI drug bundle linked to lower mortality · 3 Dec",
+  "page": "/episodes/2026-12-03/"
  }
 }
