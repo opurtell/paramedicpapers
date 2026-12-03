@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "posts": [
+  {
+   "date": "2026-12-03",
+   "type": "reel",
+   "key": "2026-12-03-reel",
+   "hook": "You arrive. Someone's already on the chest. The whole chain came down to that.",
+   "permalink": "https://www.instagram.com/reel/Dgd8-lIAVsB/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-03-reel.jpg",
+   "papers": [
+    "10.3390/medicina62122290"
+   ]
+  },
   {
    "date": "2026-12-02",
    "hook": "Self-stigma common in first responders seeking PTSD care",
@@ -303,18 +314,6 @@
     "10.1016/j.resplu.2026.101545",
     "42957612",
     "42956923"
-   ]
-  },
-  {
-   "date": "2026-10-30",
-   "hook": "Teens are drinking less. Ambulance call-outs haven't changed.",
-   "permalink": "https://www.instagram.com/p/DfHDNGWEweo/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-10-30.jpg",
-   "papers": [
-    "42951343",
-    "10.1016/j.resuscitation.2026.111371",
-    "42934469",
-    "10.1016/j.resplu.2026.101544"
    ]
   }
  ]
