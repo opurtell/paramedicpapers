@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <podcast:guid>09fa3693-e2ac-527c-9d1c-f68df149b888</podcast:guid>
     <item>
+      <title>Specialist crews and STEMI outcomes in Victoria · 5 Dec</title>
+      <link>https://paramedicpapers.com/episodes/2026-12-05/</link>
+      <description>4 papers: Specialist crews and STEMI outcomes in Victoria; Bystander CPR linked to better Korean OHCA survival; Heatwave plus ozone linked to more ambulance dispatches; Paramedic LGBT competence and religious identification</description>
+      <content:encoded><![CDATA[<p>4 papers: Specialist crews and STEMI outcomes in Victoria; Bystander CPR linked to better Korean OHCA survival; Heatwave plus ozone linked to more ambulance dispatches; Paramedic LGBT competence and religious identification</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1016/j.amjcard.2026.11.051">Specialist crews and STEMI outcomes in Victoria <em>(The American Journal of Cardiology)</em></a></li><li><a href="https://doi.org/10.56786/PHWR.2026.19.46.2">Bystander CPR linked to better Korean OHCA survival <em>(Public Health Weekly Report)</em></a></li><li><a href="https://doi.org/10.1186/s12889-026-29468-6">Heatwave plus ozone linked to more ambulance dispatches <em>(BMC Public Health)</em></a></li><li><a href="https://doi.org/10.1007/s10943-026-02862-5">Paramedic LGBT competence and religious identification <em>(Journal of Religion and Health)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-12-05/">Show notes and transcript</a></p>]]></content:encoded>
+      <pubDate>Sat, 05 Dec 2026 05:33:01 +1100</pubDate>
+      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-12-05.mp3</guid>
+      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-12-05.mp3" length="1046348" type="audio/mpeg"/>
+      <itunes:duration>261</itunes:duration>
+      <itunes:summary>4 papers: Specialist crews and STEMI outcomes in Victoria; Bystander CPR linked to better Korean OHCA survival; Heatwave plus ozone linked to more ambulance dispatches; Paramedic LGBT competence and religious identification</itunes:summary>
+      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-12-05.txt" type="text/plain" language="en-au"/>
+    </item>
+    <item>
       <title>Paramedic anaphylaxis calls versus physician judgement · 4 Dec</title>
       <link>https://paramedicpapers.com/episodes/2026-12-04/</link>
       <description>4 papers: Paramedic anaphylaxis calls versus physician judgement; Running prehospital whole blood from small trauma centres; A third of OHCA survivors recall their arrest; Shorter access times with motorcycle emergency response</description>
@@ -429,20 +443,6 @@
       <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-06.txt" type="text/plain" language="en-au"/>
-    </item>
-    <item>
-      <title>Paramedic Papers Daily — 5 November 2026</title>
-      <link>https://paramedicpapers.com/episodes/2026-11-05/</link>
-      <description>4 papers: Electrical capture uncommon in prehospital transcutaneous pacing; Counted drip rates vary widely between paramedics; Military prehospital transfusion often outside guideline criteria; START triage knowledge unrelated to student decision styles</description>
-      <content:encoded><![CDATA[<p>4 papers: Electrical capture uncommon in prehospital transcutaneous pacing; Counted drip rates vary widely between paramedics; Military prehospital transfusion often outside guideline criteria; START triage knowledge unrelated to student decision styles</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1080/10903127.2026.2756599">Electrical capture uncommon in prehospital transcutaneous pacing <em>(Prehospital Emergency Care)</em></a></li><li><a href="https://doi.org/10.1080/10903127.2026.2757796">Counted drip rates vary widely between paramedics <em>(Prehospital Emergency Care)</em></a></li><li><a href="https://doi.org/10.1111/trf.70461">Military prehospital transfusion often outside guideline criteria <em>(Transfusion)</em></a></li><li><a href="https://doi.org/10.1017/dmp.2026.10458">START triage knowledge unrelated to student decision styles <em>(Disaster Medicine and Public Health Preparedness)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-11-05/">Show notes and transcript</a></p>]]></content:encoded>
-      <pubDate>Thu, 05 Nov 2026 07:33:08 +1100</pubDate>
-      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-11-05.mp3</guid>
-      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-11-05.mp3" length="1197548" type="audio/mpeg"/>
-      <itunes:duration>299</itunes:duration>
-      <itunes:summary>4 papers: Electrical capture uncommon in prehospital transcutaneous pacing; Counted drip rates vary widely between paramedics; Military prehospital transfusion often outside guideline criteria; START triage knowledge unrelated to student decision styles</itunes:summary>
-      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-05.txt" type="text/plain" language="en-au"/>
     </item>
   </channel>
 </rss>
