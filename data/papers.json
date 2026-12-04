@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-03T18:20:58Z",
-  "lastUpdatedSydney": "2026-12-04 05:20 AEDT",
-  "lastUpdatedDate": "2026-12-04",
+  "lastUpdated": "2026-12-04T18:20:58Z",
+  "lastUpdatedSydney": "2026-12-05 05:20 AEDT",
+  "lastUpdatedDate": "2026-12-05",
   "featuredPapers": [
     {
       "id": "10.1016/j.resplu.2026.101574",
@@ -1020,72 +1020,133 @@
   ],
   "funFact": {
     "category": "weird",
-    "fact": "Your nose can remember 50,000 different scents. The olfactory bulb has a direct line to the amygdala and hippocampus — which is why smells trigger memories and emotions more powerfully than any other sense. It's a straight wire to the feeling brain."
+    "fact": "In 1822, a fur trapper named Alexis St Martin sustained a gunshot wound to the stomach that healed with a permanent fistula — a hole straight into his stomach. His doctor, William Beaumont, used it to study digestion in a living human for years, literally watching food digest through the hole."
   },
   "tldr": {
-    "date": "2026-12-04",
-    "paperCount": 7,
-    "summary": "A 217,000-patient Japanese study of paramedic anaphylaxis recognition against physician diagnoses leads the day, alongside prehospital whole blood implementation, OHCA survivor near-death experiences, motorcycle rapid response, and trauma-informed organisation design.",
+    "date": "2026-12-05",
+    "paperCount": 4,
+    "summary": "The day's standout is Victorian linked data showing specialist (MICA) attendance at STEMIs means more prehospital treatment and faster hospital pathways but no significant drop in prehospital deterioration or death; a Korean OHCA registry reconfirms bystander CPR's survival benefit.",
     "highlights": [
       {
-        "id": "43129890",
-        "pmid": "43129890",
-        "doi": "10.1017/s1049023x26109236",
-        "title": "Paramedic anaphylaxis calls versus physician judgement",
-        "journal": "Prehospital and Disaster Medicine",
-        "note": "ELSTs judged anaphylaxis in 442 of 691 eligible patients; agreement with physician diagnoses and in-hospital adrenaline within 30 minutes was quantified with Cohen's kappa, PPV/NPV and likelihood ratios"
+        "id": "43132148",
+        "pmid": "43132148",
+        "doi": "10.1016/j.amjcard.2026.11.051",
+        "title": "Specialist crews and STEMI outcomes in Victoria",
+        "journal": "The American Journal of Cardiology",
+        "note": "MICA attendance was not significantly associated with prehospital cardiovascular decompensation (aOR 0.62, 95% CI 0.34–1.15), 30-day mortality (aOR 0.72) or long-term mortality (aHR 0.82), despite longer scene times and more aspirin, heparin and analgesia; decompensation carried 3.5-fold higher adjusted odds of 30-day death"
       },
       {
-        "id": "43129103",
-        "pmid": "43129103",
-        "doi": "10.3389/frhs.2026.1933469",
-        "title": "Running prehospital whole blood from small trauma centres",
-        "journal": "Frontiers in Health Services",
-        "note": "Describes the concrete steps taken to stand up and operate prehospital whole blood programs at affiliate Level II and Level III trauma centres serving both urban and rural catchments"
+        "id": "43134917",
+        "pmid": "43134917",
+        "doi": "10.56786/PHWR.2026.19.46.2",
+        "title": "Bystander CPR linked to better Korean OHCA survival",
+        "journal": "Public Health Weekly Report",
+        "note": "Survival reached decade highs of 9.2% and favourable neurological recovery 6.3%; rates with vs without bystander CPR were 14.4% vs 6.1% (survival) and 11.4% vs 3.5% (neurological recovery); bystander CPR rose from 14.1% (2015) to 30.3% (2024)"
       },
       {
-        "id": "43129965",
-        "pmid": "43129965",
-        "doi": "10.61409/A07260585",
-        "title": "A third of OHCA survivors recall their arrest",
-        "journal": "Danish Medical Journal",
-        "note": "32.4% reported memories during cardiac arrest and 6.1% met NDE criteria; NDEs were associated with higher spiritual needs (RRR 2.51, 95% CI 1.33–4.73), spiritual worldviews (RRR 4.34) and afterlife belief (RRR 3.71), and lower perceived meaningfulness"
-      },
-      {
-        "id": "43128641",
-        "pmid": "43128641",
-        "doi": "10.3389/fmed.2026.1967304",
-        "title": "Shorter access times with motorcycle emergency response",
-        "journal": "Frontiers in Medicine",
-        "note": "Motorlance dispatch was associated with shorter activation time (1.2 vs 2.5 min), response time (5.8 vs 9.6 min) and total access time (7.0 vs 12.1 min; adjusted median difference −4.8 min)"
-      },
-      {
-        "id": "43129895",
-        "pmid": "43129895",
-        "doi": "10.1080/20008066.2026.2762958",
-        "title": "Mapping trauma-informed culture in responder organisations",
-        "journal": "European Journal of Psychotraumatology",
-        "note": "Organisational trauma-informed care clustered into four overlapping domains — governance and supervisory alignment, protected support access, workforce capability and relational support, and assessment and change infrastructure — with findings centred on implementation indicators and organisational outcomes rare"
-      },
-      {
-        "id": "43130083",
-        "pmid": "43130083",
-        "doi": "10.5055/jem.1007",
-        "title": "Leadership quality linked to responder job satisfaction",
-        "journal": "Journal of Emergency Management",
-        "note": "Higher-quality leader–member exchange was associated with higher job satisfaction and lower role conflict and ambiguity; role conflict partially mediated the link, and conditional indirect effects were significant at low, median and high employee engagement"
-      },
-      {
-        "id": "43127388",
-        "pmid": "43127388",
-        "doi": "10.1186/s12889-026-29039-9",
-        "title": "Spatial patterns in shockable OHCA outcomes in Tokyo",
+        "id": "43133291",
+        "pmid": "43133291",
+        "doi": "10.1186/s12889-026-29468-6",
+        "title": "Heatwave plus ozone linked to more ambulance dispatches",
         "journal": "BMC Public Health",
-        "note": "Exploratory spatial variation was observed in neurological outcomes and prehospital intervals in relation to distance to the emergency centre, building floor information and area-level contextual indicators such as land price; no adjusted associations reported"
+        "note": "All-cause dispatches increased when heatwave followed ozone pollution within 7 days (cumulative RR 1.09–1.15); respiratory dispatches showed the strongest response (highest cumulative RR 1.53, 95% CI 1.24–1.89), circulatory dispatches peaked when heatwave followed ozone within 3 days (RR 1.10)"
+      },
+      {
+        "id": "43133015",
+        "pmid": "43133015",
+        "doi": "10.1007/s10943-026-02862-5",
+        "title": "Paramedic LGBT competence and religious identification",
+        "journal": "Journal of Religion and Health",
+        "note": "Non-religious paramedics scored higher on LGBT clinical competence (4.61 vs 4.07, p<0.001) and gay-affirmative practice; higher competence was associated with greater affirmative practice in both groups"
       }
     ]
   },
   "dailyUpdates": [
+    {
+      "date": "2026-12-05",
+      "papers": [
+        {
+          "id": "43132148",
+          "title": "Specialist Paramedic Attendance and Outcomes in Prehospital ST-Segment Elevation Myocardial Infarction Care",
+          "journal": "The American Journal of Cardiology",
+          "date": "2026-12-05",
+          "pmid": "43132148",
+          "doi": "10.1016/j.amjcard.2026.11.051",
+          "summary": "An Australian linked-data cohort of 3,373 EMS-transported STEMI episodes in Victoria found specialist (MICA) attendance, while associated with more prehospital treatment and faster hospital pathways, was not significantly linked to less prehospital cardiovascular decompensation or lower 30-day or long-term mortality.",
+          "relevance": "🟢 High — Australian linked data on a tiered specialist response that mirrors practice around the country, and every drug in the pathway (aspirin, heparin, analgesia) is in scope nearly everywhere.",
+          "pubDate": "2026-12-03",
+          "topic": "Cardiac (non-arrest)",
+          "studyType": "Cohort",
+          "design": "Retrospective cohort linking ambulance, hospital and death records",
+          "n": "3,373 EMS-transported STEMI episodes, Victoria 2017–2018 (82.1% MICA-attended)",
+          "finding": "MICA attendance was not significantly associated with prehospital cardiovascular decompensation (aOR 0.62, 95% CI 0.34–1.15), 30-day mortality (aOR 0.72) or long-term mortality (aHR 0.82), despite longer scene times and more aspirin, heparin and analgesia; decompensation carried 3.5-fold higher adjusted odds of 30-day death",
+          "caveat": "Observational — MICA attendance wasn't randomised and residual confounding by illness severity can't be excluded, though the wide confidence intervals leave room for real benefit",
+          "bottomLine": "Hypothesis-generating",
+          "shortTitle": "Specialist crews and STEMI outcomes in Victoria",
+          "learningGoal": "Recognise which STEMI patients are most at risk of prehospital cardiovascular decompensation and prioritise early interventions that reduce that risk."
+        },
+        {
+          "id": "43134917",
+          "title": "Incidence and Characteristics of Out-of-hospital Cardiac Arrest in the Capital Region, Republic of Korea, 2024",
+          "journal": "Public Health Weekly Report",
+          "date": "2026-12-05",
+          "pmid": "43134917",
+          "doi": "10.56786/PHWR.2026.19.46.2",
+          "summary": "Korean national surveillance of 33,034 EMS-transported OHCA cases in the Capital Region found bystander CPR associated with roughly doubled survival (14.4% vs 6.1%) and favourable neurological recovery (11.4% vs 3.5%), with bystander CPR rates more than doubling over a decade.",
+          "relevance": "🟡 Medium — A Korean surveillance registry rather than an Australian one, but the bystander CPR message matches what Australian OHCA registries keep showing.",
+          "pubDate": "2026-12-03",
+          "topic": "Cardiac arrest",
+          "studyType": "Registry",
+          "design": "National OHCA surveillance registry analysis with 10-year trends",
+          "n": "33,034 EMS-transported OHCA cases (15,591 in the Capital Region)",
+          "finding": "Survival reached decade highs of 9.2% and favourable neurological recovery 6.3%; rates with vs without bystander CPR were 14.4% vs 6.1% (survival) and 11.4% vs 3.5% (neurological recovery); bystander CPR rose from 14.1% (2015) to 30.3% (2024)",
+          "caveat": "Regional observational data — the bystander CPR association isn't causal, and variation between cities suggests confounding",
+          "bottomLine": "Supports current practice",
+          "shortTitle": "Bystander CPR linked to better Korean OHCA survival",
+          "learningGoal": "Understand how community factors influence bystander CPR rates and outcomes in out-of-hospital cardiac arrest."
+        },
+        {
+          "id": "43133291",
+          "title": "Combined effects of heatwave and ozone on specific causes of emergency ambulance dispatches in Nanjing, China",
+          "journal": "BMC Public Health",
+          "date": "2026-12-05",
+          "pmid": "43133291",
+          "doi": "10.1186/s12889-026-29468-6",
+          "summary": "A Nanjing time-series of 444,517 emergency ambulance dispatches found heatwaves following ozone pollution within 7 days were associated with 9–15% more all-cause dispatches and up to 53% more respiratory dispatches.",
+          "relevance": "🟡 Medium — Nanjing data, but compound heat-and-pollution demand planning is a live issue for Australian summers; the associations are descriptive, not an intervention.",
+          "pubDate": "2026-09-15",
+          "topic": "Operations & systems",
+          "studyType": "Modelling",
+          "design": "Time-series analysis with distributed-lag quasi-Poisson regression",
+          "n": "444,517 non-accidental ambulance dispatches, Nanjing 2018–2022",
+          "finding": "All-cause dispatches increased when heatwave followed ozone pollution within 7 days (cumulative RR 1.09–1.15); respiratory dispatches showed the strongest response (highest cumulative RR 1.53, 95% CI 1.24–1.89), circulatory dispatches peaked when heatwave followed ozone within 3 days (RR 1.10)",
+          "caveat": "Single Chinese city and an environmental time-series design — associations only, and exposure thresholds differ from Australian heatwave definitions",
+          "bottomLine": "Context only",
+          "shortTitle": "Heatwave plus ozone linked to more ambulance dispatches",
+          "learningGoal": "Understand how combined heatwave and ozone exposure shapes demand for ambulance dispatches, especially respiratory cases, in Australian contexts."
+        },
+        {
+          "id": "43133015",
+          "title": "Religious Self-Identification, LGBT Clinical Competence, and Gay-Affirmative Practice Among Polish Paramedics: A Cross-Sectional Study",
+          "journal": "Journal of Religion and Health",
+          "date": "2026-12-05",
+          "pmid": "43133015",
+          "doi": "10.1007/s10943-026-02862-5",
+          "summary": "A cross-sectional survey of 292 Polish paramedics found non-religious paramedics reported higher LGBT clinical competence (4.61 vs 4.07) and gay-affirmative practice than religious colleagues.",
+          "relevance": "🟡 Medium — A Polish workforce survey, but the clinician–patient dynamic it describes is the same here, even though the religious and cultural context differs.",
+          "pubDate": "2026-12-03",
+          "topic": "Education & training",
+          "studyType": "Cross-sectional",
+          "design": "Cross-sectional online survey with validated competence and practice scales",
+          "n": "292 Polish paramedics (176 religious, 116 non-religious)",
+          "finding": "Non-religious paramedics scored higher on LGBT clinical competence (4.61 vs 4.07, p<0.001) and gay-affirmative practice; higher competence was associated with greater affirmative practice in both groups",
+          "caveat": "Cross-sectional self-report in one country, with religiosity classified by a single item",
+          "bottomLine": "Context only",
+          "shortTitle": "Paramedic LGBT competence and religious identification",
+          "learningGoal": "Recognise how personal beliefs can influence the quality and inclusiveness of my care for LGBT patients."
+        }
+      ]
+    },
     {
       "date": "2026-12-04",
       "papers": [
@@ -4897,91 +4958,6 @@
           "learningGoal": "Strengthen my wound care technique for skin tears using realistic simulation before managing them in the field."
         }
       ]
-    },
-    {
-      "date": "2026-11-05",
-      "papers": [
-        {
-          "id": "42976244",
-          "title": "Transcutaneous Pacing in the Prehospital Setting – A Retrospective Cohort Study of Electrical Capture",
-          "journal": "Prehospital Emergency Care",
-          "date": "2026-11-05",
-          "pmid": "42976244",
-          "doi": "10.1080/10903127.2026.2756599",
-          "summary": "A US EMS agency reviewed continuous monitor ECGs from 56 patients given prehospital transcutaneous pacing between 2017 and 2024 and found electrical capture in only 32%, often intermittent, with clinician-verbalised pulses coinciding with capture in just 15% of instances.",
-          "relevance": "🟡 Medium — Transcutaneous pacing is carried by only a handful of Australian services, so this speaks most directly to the services that pace rather than day-to-day practice everywhere.",
-          "pubDate": "2026-11-03",
-          "topic": "Cardiac (non-arrest)",
-          "studyType": "Cohort",
-          "design": "Retrospective cohort with continuous ECG review",
-          "n": "56 patients who received prehospital transcutaneous pacing",
-          "finding": "Electrical capture in 18/56 (32%); among capturers, complete capture occurred only 27.2% of pacing time; median SBP change +22 mmHg with capture vs 0 mmHg without (p=0.031); clinician-verbalised pulse coincided with electrical capture in only 4/26 (15%) instances",
-          "caveat": "Single US agency, small sample, and capture judged from monitor recordings rather than patient-centred outcomes",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "Electrical capture uncommon in prehospital transcutaneous pacing",
-          "learningGoal": "Strengthen my judgement on when prehospital transcutaneous pacing is likely to achieve electrical capture and meaningful perfusion."
-        },
-        {
-          "id": "10.1080/10903127.2026.2757796",
-          "title": "The Accuracy and Precision of Gravity-Driven Infusions",
-          "journal": "Prehospital Emergency Care",
-          "date": "2026-11-05",
-          "pmid": "",
-          "doi": "10.1080/10903127.2026.2757796",
-          "summary": "In a controlled US laboratory simulation, 55 paramedics setting nine drip rates on a standardised gravity set produced overall flow errors from -45.3% to +5.8%, with imprecision driven mainly by human counting and whole-number target rates more accurate than fractional ones.",
-          "relevance": "🟢 High — Gravity sets and counted drip rates are standard kit on Australian ambulances, so these accuracy numbers apply directly to crews.",
-          "pubDate": "2026-11-03",
-          "topic": "Other",
-          "studyType": "Simulation",
-          "design": "Controlled laboratory simulation",
-          "n": "55 paramedics, nine drip rates each",
-          "finding": "Overall inaccuracy ranged from -45.3% to +5.8%; imprecision was primarily human; 1 gtt/s targets more accurate than all others (absolute error 31.1% vs 48.5%); whole-number rates more accurate than fractional (40.7% vs 54.1%)",
-          "caveat": "Laboratory setup with a standardised giving set; field conditions, movement and different tubing not tested",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "Counted drip rates vary widely between paramedics",
-          "learningGoal": "Refine my technique for setting and counting gravity-driven infusion rates to reduce dosing error in the field."
-        },
-        {
-          "id": "42978241",
-          "title": "Compliance with French Military Health Service guidelines for prehospital transfusion of blood products during forward aeromedical evacuations in Sahel (2015 to 2023)",
-          "journal": "Transfusion",
-          "date": "2026-11-05",
-          "pmid": "42978241",
-          "doi": "10.1111/trf.70461",
-          "summary": "A French military review of 206 forward aeromedical evacuations for trauma in Sahel (2015–2023) found 64 casualties transfused prehospital, with 65% of transfused patients not meeting guideline criteria, while heart rate above 110, shock index above 1, penetrating or pelvic trauma and FAST effusion were more frequent among them.",
-          "relevance": "🟡 Medium — Prehospital blood is limited to a few Australian services, and this comes from a military aeromedical evacuation chain, so it informs the transfusion-trigger debate more than current civilian practice.",
-          "pubDate": "2026-11-03",
-          "topic": "Trauma",
-          "studyType": "Cohort",
-          "design": "Multicentre retrospective observational study",
-          "n": "206 trauma casualties evacuated, 64 transfused with 89 blood products",
-          "finding": "Meeting transfusion criteria was associated with requiring transfusion (RR 3.20, 95% CI 2.29–4.47); 65% of transfused patients did not meet criteria; median transfusion rate 25 mL/min",
-          "caveat": "Retrospective military cohort with no civilian comparison; authors call for prospective evaluation before any guideline revision",
-          "bottomLine": "Context only",
-          "shortTitle": "Military prehospital transfusion often outside guideline criteria",
-          "learningGoal": "Weigh the risks and benefits of prehospital blood transfusion when my trauma patients fall outside guideline criteria."
-        },
-        {
-          "id": "42978318",
-          "title": "Decision-Making Under Uncertainty in Paramedic Students: A START Triage Perspective",
-          "journal": "Disaster Medicine and Public Health Preparedness",
-          "date": "2026-11-05",
-          "pmid": "42978318",
-          "doi": "10.1017/dmp.2026.10458",
-          "summary": "A Turkish cross-sectional survey of 121 paramedic students found theoretical START triage knowledge (mean 69.99 ± 14.76) was not significantly associated with intolerance of uncertainty or decision-making style subscale scores.",
-          "relevance": "🔴 Low — A paper-based knowledge test with self-reported psychosocial measures only — no simulation or field performance — so there is little here that transfers to triage practice on the road.",
-          "pubDate": "2026-11-04",
-          "topic": "Education & training",
-          "studyType": "Cross-sectional",
-          "design": "Cross-sectional questionnaire study",
-          "n": "121 paramedic students",
-          "finding": "Mean START knowledge score 69.99 ± 14.76; no significant association with intolerance of uncertainty or any decision-making style subscale",
-          "caveat": "Declarative knowledge only, single training program, self-reported psychosocial measures",
-          "bottomLine": "Context only",
-          "shortTitle": "START triage knowledge unrelated to student decision styles",
-          "learningGoal": "Strengthen my judgement when applying mass casualty triage under uncertainty in the Australian prehospital context."
-        }
-      ]
     }
   ],
   "weeklyTldr": {
@@ -5077,29 +5053,29 @@
   },
   "archive": {
     "url": "data/papers-archive.json",
-    "version": "2026-12-03T18:20:58Z",
-    "days": 112,
-    "papers": 617,
+    "version": "2026-12-04T18:20:58Z",
+    "days": 113,
+    "papers": 621,
     "from": "2026-04-21",
-    "to": "2026-11-04",
+    "to": "2026-11-05",
     "topics": {
       "Airway & ventilation": 27,
-      "Cardiac (non-arrest)": 19,
+      "Cardiac (non-arrest)": 20,
       "Cardiac arrest": 171,
       "Education & preparedness": 1,
-      "Education & training": 33,
+      "Education & training": 34,
       "Mental health (patients)": 9,
       "Obstetrics": 8,
       "Older people": 5,
       "Operations & systems": 106,
-      "Other": 14,
+      "Other": 15,
       "Paediatrics": 49,
       "Pain & sedation": 14,
       "Respiratory": 4,
       "Sepsis & infection": 10,
       "Stroke & neuro": 22,
       "Toxicology": 14,
-      "Trauma": 78,
+      "Trauma": 79,
       "Workforce & wellbeing": 28
     }
   }
