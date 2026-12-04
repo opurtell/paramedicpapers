@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "latest": [
   {
-   "key": "43117731",
-   "title": "Complete STEMI drug bundle linked to lower mortality",
-   "topic": "Cardiac (non-arrest)",
-   "finding": "Complete bundle adherence in 32.4% overall (43.2% of confirmed STEMI); in confirmed STEMI it was associated with lower 30-day mortality (AOR 0.71, 95% CI 0.57–0.88) and long-term mortality (AHR 0.70, 95% CI 0.58–0.86), with mortality rising in a graded fashion once adherence fell below 75%"
+   "key": "43129890",
+   "title": "Paramedic anaphylaxis calls versus physician judgement",
+   "topic": "Other",
+   "finding": "ELSTs judged anaphylaxis in 442 of 691 eligible patients; agreement with physician diagnoses and in-hospital adrenaline within 30 minutes was quantified with Cohen's kappa, PPV/NPV and likelihood ratios"
   },
   {
-   "key": "doi-10-1016-j-injury-2026-113958",
-   "title": "Geneva haemorrhagic shock: GI bleeding tops trauma",
+   "key": "43129103",
+   "title": "Running prehospital whole blood from small trauma centres",
    "topic": "Trauma",
-   "finding": "202 cases in 10 years; trauma 26.2%, upper GI bleeding 51.7%; 70% transfused within 24 hours (mean 3.9 units PRBC among transfused); 24-hour mortality 7.4%; prehospital variables showed limited predictive performance for transfusion, with shock index the key contributor in non-linear models"
+   "finding": "Describes the concrete steps taken to stand up and operate prehospital whole blood programs at affiliate Level II and Level III trauma centres serving both urban and rural catchments"
   },
   {
-   "key": "43120325",
-   "title": "What shapes EMS trauma response in mass casualties",
+   "key": "43129965",
+   "title": "A third of OHCA survivors recall their arrest",
+   "topic": "Cardiac arrest",
+   "finding": "32.4% reported memories during cardiac arrest and 6.1% met NDE criteria; NDEs were associated with higher spiritual needs (RRR 2.51, 95% CI 1.33–4.73), spiritual worldviews (RRR 4.34) and afterlife belief (RRR 3.71), and lower perceived meaningfulness"
+  },
+  {
+   "key": "43128641",
+   "title": "Shorter access times with motorcycle emergency response",
    "topic": "Operations & systems",
-   "finding": "Three themes: operational readiness and system capacity, triage decision-making and patient prioritisation, and preparedness and learning systems; recurring gaps in standardised reporting, simulation-versus-real-world triage performance and real-time decision support"
-  },
-  {
-   "key": "43120341",
-   "title": "International consensus definition for mental dysregulation",
-   "topic": "Mental health (patients)",
-   "finding": "19 of 20 statements reached the 75% agreement threshold, covering the definition, contributing factors, severity types and levels; the steering committee produced a summarising definition and a clinical-reasoning model"
+   "finding": "Motorlance dispatch was associated with shorter activation time (1.2 vs 2.5 min), response time (5.8 vs 9.6 min) and total access time (7.0 vs 12.1 min; adjusted median difference −4.8 min)"
   }
  ],
  "episode": {
-  "date": "2026-12-03",
-  "title": "Complete STEMI drug bundle linked to lower mortality · 3 Dec",
-  "page": "/episodes/2026-12-03/"
+  "date": "2026-12-04",
+  "title": "Paramedic anaphylaxis calls versus physician judgement · 4 Dec",
+  "page": "/episodes/2026-12-04/"
  }
 }
