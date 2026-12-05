@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "posts": [
+  {
+   "date": "2026-12-05",
+   "type": "reel",
+   "key": "2026-12-05-reel",
+   "hook": "Every STEMI drug is in the bag. How often did patients get the lot?",
+   "permalink": "https://www.instagram.com/reel/DgjGoqthpph/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-05-reel.jpg",
+   "papers": [
+    "43117731"
+   ]
+  },
   {
    "date": "2026-12-04",
    "hook": "How often does a paramedic's anaphylaxis call match the hospital's?",
@@ -303,17 +314,6 @@
     "42981768",
     "42982428",
     "10.1016/j.resplu.2026.101547"
-   ]
-  },
-  {
-   "date": "2026-11-05",
-   "hook": "Your counted drip rate could be out by up to half",
-   "permalink": "https://www.instagram.com/p/DfWf9gKk28e/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-11-05.jpg",
-   "papers": [
-    "10.1080/10903127.2026.2757796",
-    "42976244",
-    "42978241"
    ]
   }
  ]
