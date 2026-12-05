@@ -1,34 +1,16 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "latest": [
   {
-   "key": "43129890",
-   "title": "Paramedic anaphylaxis calls versus physician judgement",
-   "topic": "Other",
-   "finding": "ELSTs judged anaphylaxis in 442 of 691 eligible patients; agreement with physician diagnoses and in-hospital adrenaline within 30 minutes was quantified with Cohen's kappa, PPV/NPV and likelihood ratios"
-  },
-  {
-   "key": "43129103",
-   "title": "Running prehospital whole blood from small trauma centres",
-   "topic": "Trauma",
-   "finding": "Describes the concrete steps taken to stand up and operate prehospital whole blood programs at affiliate Level II and Level III trauma centres serving both urban and rural catchments"
-  },
-  {
-   "key": "43129965",
-   "title": "A third of OHCA survivors recall their arrest",
+   "key": "43134917",
+   "title": "Bystander CPR linked to better Korean OHCA survival",
    "topic": "Cardiac arrest",
-   "finding": "32.4% reported memories during cardiac arrest and 6.1% met NDE criteria; NDEs were associated with higher spiritual needs (RRR 2.51, 95% CI 1.33–4.73), spiritual worldviews (RRR 4.34) and afterlife belief (RRR 3.71), and lower perceived meaningfulness"
-  },
-  {
-   "key": "43128641",
-   "title": "Shorter access times with motorcycle emergency response",
-   "topic": "Operations & systems",
-   "finding": "Motorlance dispatch was associated with shorter activation time (1.2 vs 2.5 min), response time (5.8 vs 9.6 min) and total access time (7.0 vs 12.1 min; adjusted median difference −4.8 min)"
+   "finding": "Survival reached decade highs of 9.2% and favourable neurological recovery 6.3%; rates with vs without bystander CPR were 14.4% vs 6.1% (survival) and 11.4% vs 3.5% (neurological recovery); bystander CPR rose from 14.1% (2015) to 30.3% (2024)"
   }
  ],
  "episode": {
-  "date": "2026-12-04",
-  "title": "Paramedic anaphylaxis calls versus physician judgement · 4 Dec",
-  "page": "/episodes/2026-12-04/"
+  "date": "2026-12-05",
+  "title": "Specialist crews and STEMI outcomes in Victoria · 5 Dec",
+  "page": "/episodes/2026-12-05/"
  }
 }
