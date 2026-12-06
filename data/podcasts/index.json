@@ -1,5 +1,17 @@
 [
  {
+  "id": "sgem",
+  "name": "The Skeptics' Guide to EM",
+  "publisher": "Dr Ken Milne",
+  "focus": "Critical appraisal of recent emergency medicine papers",
+  "region": "Canada",
+  "site": "https://thesgem.com",
+  "art": "data/podcasts/art/sgem.jpg",
+  "episodes": 116,
+  "latest": "2026-12-05",
+  "updated": "2026-12-06"
+ },
+ {
   "id": "rcem-learning",
   "name": "RCEM Learning",
   "publisher": "Royal College of Emergency Medicine",
@@ -106,18 +118,6 @@
   "episodes": 169,
   "latest": "2026-11-30",
   "updated": "2026-12-01"
- },
- {
-  "id": "sgem",
-  "name": "The Skeptics' Guide to EM",
-  "publisher": "Dr Ken Milne",
-  "focus": "Critical appraisal of recent emergency medicine papers",
-  "region": "Canada",
-  "site": "https://thesgem.com",
-  "art": "data/podcasts/art/sgem.jpg",
-  "episodes": 115,
-  "latest": "2026-11-28",
-  "updated": "2026-11-29"
  },
  {
   "id": "pec-podcast",
