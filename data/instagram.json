@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "posts": [
+  {
+   "date": "2026-12-06",
+   "hook": "Crisis care that kept 72% of people out of hospital",
+   "permalink": "https://www.instagram.com/p/DgmUlt1kwwi/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-06.jpg",
+   "papers": [
+    "43138520",
+    "43131735"
+   ]
+  },
   {
    "date": "2026-12-05",
    "hook": "Bystander CPR linked to better Korean OHCA survival",
@@ -300,18 +310,6 @@
     "43001758",
     "43001740",
     "43000245"
-   ]
-  },
-  {
-   "date": "2026-11-08",
-   "hook": "Two capnographs, two different CO2 numbers",
-   "permalink": "https://www.instagram.com/p/DfeOW0VkxVC/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-11-08.jpg",
-   "papers": [
-    "10.1016/j.resplu.2026.101554",
-    "10.1016/j.resplu.2026.101553",
-    "10.1177/27536386261501034",
-    "10.1016/j.resplu.2026.101555"
    ]
   }
  ]

@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "latest": [
   {
-   "key": "43134917",
-   "title": "Bystander CPR linked to better Korean OHCA survival",
-   "topic": "Cardiac arrest",
-   "finding": "Survival reached decade highs of 9.2% and favourable neurological recovery 6.3%; rates with vs without bystander CPR were 14.4% vs 6.1% (survival) and 11.4% vs 3.5% (neurological recovery); bystander CPR rose from 14.1% (2015) to 30.3% (2024)"
+   "key": "43138520",
+   "title": "Mental health co-responders keep people at home",
+   "topic": "Mental health (patients)",
+   "finding": "4,707 attendances in 12 months; 72% of people attended stayed at home; suicidality was the most common reason for calls (37.6%)"
+  },
+  {
+   "key": "43131735",
+   "title": "Four variables predict outcome after paediatric OHCA",
+   "topic": "Paediatrics",
+   "finding": "Optimism-corrected AUC 0.944 for good neurological outcome at 1 month; discrimination better than rCAST (IDI 0.118, p=0.0009)"
   }
  ],
  "episode": {
-  "date": "2026-12-05",
-  "title": "Specialist crews and STEMI outcomes in Victoria · 5 Dec",
-  "page": "/episodes/2026-12-05/"
+  "date": "2026-12-06",
+  "title": "Mental health co-responders keep people at home · 6 Dec",
+  "page": "/episodes/2026-12-06/"
  }
 }
