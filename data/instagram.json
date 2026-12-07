@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "posts": [
+  {
+   "date": "2026-12-07",
+   "hook": "Video first: better views and first-pass success in 4,005 intubations",
+   "permalink": "https://www.instagram.com/p/Dgo5YzDkwUl/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-07.jpg",
+   "papers": [
+    "10.1186/s13049-026-01733-y",
+    "43140390"
+   ]
+  },
   {
    "date": "2026-12-06",
    "hook": "Crisis care that kept 72% of people out of hospital",
@@ -299,17 +309,6 @@
     "43008208",
     "10.1186/s12873-026-01845-9",
     "43008211"
-   ]
-  },
-  {
-   "date": "2026-11-10",
-   "hook": "A huge community push to save arrests — survival didn't move",
-   "permalink": "https://www.instagram.com/p/DfjX7vMk1ne/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-11-10.jpg",
-   "papers": [
-    "43001758",
-    "43001740",
-    "43000245"
    ]
   }
  ]
