@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-06T18:20:58Z",
-  "lastUpdatedSydney": "2026-12-07 05:20 AEDT",
-  "lastUpdatedDate": "2026-12-07",
+  "lastUpdated": "2026-12-07T18:20:58Z",
+  "lastUpdatedSydney": "2026-12-08 05:20 AEDT",
+  "lastUpdatedDate": "2026-12-08",
   "featuredPapers": [
     {
       "id": "10.1186/s13049-026-01733-y",
@@ -87,25 +87,25 @@
       "learningGoal": "Weigh the emerging evidence for double sequential defibrillation in refractory ventricular fibrillation cardiac arrest."
     },
     {
-      "id": "43117731",
-      "title": "Prehospital Pharmacologic Bundle Adherence and Outcomes in Suspected ST-Segment Elevation Myocardial Infarction",
-      "journal": "JAMA Network Open",
-      "date": "2026-12-03",
-      "pmid": "43117731",
-      "doi": "10.1001/jamanetworkopen.2026.46692",
-      "summary": "Victorian statewide registry of 8077 patients with paramedic-suspected STEMI found complete delivery of the prehospital pharmacologic bundle in only 32.4%, and in confirmed STEMI this was associated with lower 30-day (AOR 0.71) and long-term mortality (AHR 0.70).",
-      "relevance": "🟢 High — Aspirin, GTN and opioid analgesia are carried by all or nearly all Australian ambulance services and heparin/enoxaparin by most, so the bundle maps directly onto Australian practice; the finding is about how completely crews deliver what's already in the drug bag.",
-      "featuredReason": "Aspirin, GTN and opioid analgesia are carried by all or nearly all Australian ambulance services and heparin/enoxaparin by most, so the bundle maps directly onto Australian practice; the finding is about how completely crews deliver what's already in the drug bag.",
-      "pubDate": "2026-12-01",
-      "topic": "Cardiac (non-arrest)",
-      "studyType": "Registry",
-      "design": "Retrospective statewide registry cohort linked to hospital and death records",
-      "n": "8077 patients with paramedic-suspected STEMI (53.6% confirmed STEMI, 35.6% mimic)",
-      "finding": "Complete bundle adherence in 32.4% overall (43.2% of confirmed STEMI); in confirmed STEMI it was associated with lower 30-day mortality (AOR 0.71, 95% CI 0.57–0.88) and long-term mortality (AHR 0.70, 95% CI 0.58–0.86), with mortality rising in a graded fashion once adherence fell below 75%",
-      "caveat": "Retrospective association — residual confounding can't be excluded, and complete adherence may partly mark overall better care rather than cause the survival difference.",
-      "bottomLine": "Supports current practice",
-      "shortTitle": "Complete STEMI drug bundle linked to lower mortality",
-      "learningGoal": "Strengthen my decision-making on completing the full prehospital pharmacologic bundle in suspected STEMI."
+      "id": "10.1016/j.resplu.2026.101574",
+      "title": "Foot-Based Chest Compressions as a Fatigue-Sparing Switch During Simulated Cardiopulmonary Resuscitation: A Randomized Trial",
+      "journal": "Resuscitation Plus",
+      "date": "2026-12-02",
+      "pmid": "",
+      "doi": "10.1016/j.resplu.2026.101574",
+      "summary": "In a Swiss single-centre randomised simulation study of 96 rescuers, switching to foot-based chest compressions after 2 minutes of manual CPR produced similar device-derived CPR Quality Index scores to continuing manual compressions, with less rescuer fatigue but poorer chest-wall recoil.",
+      "relevance": "🟡 Medium — Australian paramedics occasionally face scenarios where rescuer rotation is impossible, and a fatigue-sparing alternative compression technique could be useful; however, this is simulated manikin data from a single centre, not evidence for changing resuscitation practice, and reduced full recoil warrants caution.",
+      "featuredReason": "Australian paramedics occasionally face scenarios where rescuer rotation is impossible, and a fatigue-sparing alternative compression technique could be useful; however, this is simulated manikin data from a single centre, not evidence for changing resuscitation practice, and reduced full recoil warrants caution.",
+      "pubDate": "2026-12",
+      "topic": "Cardiac arrest",
+      "studyType": "Simulation",
+      "design": "Prospective single-centre randomised parallel-group simulation study",
+      "n": "96 simulated CPR participants (48 per group)",
+      "finding": "CPR Quality Index did not differ between foot-based and manual groups (77.56 ± 14.20 vs 77.83 ± 15.74, p = 0.94); complete chest-wall recoil was lower with foot compressions (66.79 ± 38.81% vs 79.92 ± 30.28%, p = 0.04), with smaller heart-rate change (21.85 ± 13.68 vs 30.81 ± 13.02 beats/min, p = 0.003) and lower self-rated fatigue (3.35 ± 1.95 vs 4.02 ± 1.70, p = 0.04).",
+      "caveat": "Single-centre manikin simulation with healthy rescuers, short 2-minute cycles, and an exploratory design that the authors state does not establish equivalence or non-inferiority to manual CPR.",
+      "bottomLine": "Hypothesis-generating",
+      "shortTitle": "Foot-based compressions trialled as fatigue-sparing CPR switch",
+      "learningGoal": "Weigh whether foot-based chest compressions are a credible fatigue-sparing switch during prolonged resuscitation."
     }
   ],
   "funFacts": [
@@ -1020,56 +1020,49 @@
   ],
   "funFact": {
     "category": "weird",
-    "fact": "In the 1940s, lobotomies were performed with an ice pick through the eye socket — hammered through the thin bone and waggled to sever frontal lobe connections. The inventor, Walter Freeman, drove around the US in a van he called the 'lobotomobile' performing them. Over 40,000 Americans were lobotomised."
+    "fact": "A human head remains conscious for about 10 to 15 seconds after decapitation — long enough for the eyes to track movement and possibly even register what's happened. This was observed during the French Revolution and confirmed by more recent animal studies. Gruesome, but physiologically fascinating."
   },
   "tldr": {
-    "date": "2026-12-07",
-    "paperCount": 5,
-    "summary": "The largest prehospital intubation comparison yet (4,005 UK cases) backs video laryngoscopy's first-pass edge, and Taiwanese OHCA data ties crew paramedic mix to vascular access success.",
+    "date": "2026-12-08",
+    "paperCount": 1,
+    "summary": "Quiet day: an English cohort found mobile VV-ECMO for major trauma is feasible with 85% six-month survival — impressive retrieval medicine, but an intensive-care retrieval-team tool rather than anything paramedics deliver.",
     "highlights": [
       {
-        "id": "10.1186/s13049-026-01733-y",
+        "id": "10.1186/s13049-026-01740-z",
         "pmid": "",
-        "doi": "10.1186/s13049-026-01733-y",
-        "title": "Videolaryngoscopy ahead in prehospital intubation",
+        "doi": "10.1186/s13049-026-01740-z",
+        "title": "Mobile ECMO for major trauma: feasible, good survival",
         "journal": "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
-        "note": "First-pass success 86.6% with video vs 78.8% with direct laryngoscopy; grade 1 views 68.8% vs 59.9%; the first-pass advantage held in cardiac arrest (85.3% vs 73.2%)"
-      },
-      {
-        "id": "43144367",
-        "pmid": "43144367",
-        "doi": "10.2147/IJGM.S651391",
-        "title": "Paramedic share of crew linked to OHCA vascular access",
-        "journal": "International Journal of General Medicine",
-        "note": "Crews of ≥4 EMTs had higher odds of prehospital IV (aOR 1.80) and IO (aOR 1.81) access; a ≥50% paramedic proportion raised odds further (IV aOR 10.05, IO aOR 6.91); successful access was associated with shorter ED arrival-to-first-adrenaline intervals (median 1.5–2.0 min vs 2.5 min) but neither route was significantly associated with survival to discharge"
-      },
-      {
-        "id": "43144376",
-        "pmid": "43144376",
-        "doi": "10.2147/RMHP.S652306",
-        "title": "Distress tied to perceived patient safety impact",
-        "journal": "Risk Management and Healthcare Policy",
-        "note": "72.6% reported a critical incident in six months and 28.1% a clinical error or near-miss; anxiety (β = 0.312), stress (β = 0.250) and depression (β = 0.202) were positively associated with perceived patient-safety impact; resilience showed a negative association only after adjustment (β = -0.144)"
-      },
-      {
-        "id": "43140390",
-        "pmid": "43140390",
-        "doi": "10.12688/hrbopenres.14487.2",
-        "title": "Older people's EMS experience review underway",
-        "journal": "HRB Open Research",
-        "note": "No results yet — five databases will be searched with CASP appraisal and GRADE-CERQual confidence assessment, shaped by a public patient involvement panel of older adults and carers"
-      },
-      {
-        "id": "10.1186/s12873-026-01865-5",
-        "pmid": "",
-        "doi": "10.1186/s12873-026-01865-5",
-        "title": "Low-acuity EMS use varied by recorded nationality",
-        "journal": "BMC Emergency Medicine",
-        "note": "The low-acuity composite was recorded in 9.94% of Turkish-national rows, 8.54% of an eight-nationality group (aOR 0.71 vs Turkish nationals) and 17.97% of other foreign nationals (aOR 1.52); subgroup and year findings were exploratory"
+        "note": "Six-month survival 85% (28/33); mortality 16.1% in trauma patients vs 11.3% in matched non-trauma ECMO controls (HR 1.56, 95% CI 0.48–5.13, p=0.52); one major haemorrhagic complication among seven patients requiring surgery on ECMO"
       }
     ]
   },
   "dailyUpdates": [
+    {
+      "date": "2026-12-08",
+      "papers": [
+        {
+          "id": "10.1186/s13049-026-01740-z",
+          "title": "Outcomes of major trauma patients requiring mobile Extra-Corporeal Membrane Oxygenation (ECMO) initiation, retrieval and ongoing management outside of a major trauma centre: retrospective cohort study of a high-volume ECMO centre in England",
+          "journal": "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
+          "date": "2026-12-08",
+          "pmid": "",
+          "doi": "10.1186/s13049-026-01740-z",
+          "summary": "A retrospective English cohort of 33 major trauma patients found mobile VV-ECMO initiated at referring hospitals and retrieved to a non-trauma-centre ECMO unit was feasible, with 85% six-month survival and no significant mortality difference versus propensity-matched non-trauma ECMO patients.",
+          "relevance": "🔴 Low — Mobile ECMO cannulation is an intensive-care retrieval-team intervention and an in-hospital tool — Australian road crews have no role in it, so this informs the retrieval-medicine debate rather than paramedic practice.",
+          "pubDate": "2026-12-06",
+          "topic": "Trauma",
+          "studyType": "Cohort",
+          "design": "Retrospective single-centre cohort with propensity-matched comparison",
+          "n": "33 major trauma patients retrieved on VV-ECMO, England, 2013–2023",
+          "finding": "Six-month survival 85% (28/33); mortality 16.1% in trauma patients vs 11.3% in matched non-trauma ECMO controls (HR 1.56, 95% CI 0.48–5.13, p=0.52); one major haemorrhagic complication among seven patients requiring surgery on ECMO",
+          "caveat": "Small single-centre cohort spanning a decade, and all cannulation was done at referring hospitals by specialist retrieval teams, not prehospital crews",
+          "bottomLine": "Context only",
+          "shortTitle": "Mobile ECMO for major trauma: feasible, good survival",
+          "learningGoal": "Strengthen my judgement on when refractory hypoxaemia in major trauma warrants consideration of mobile ECMO retrieval."
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "papers": [
@@ -4741,91 +4734,6 @@
           "learningGoal": "Weigh the value of portable brain perfusion ultrasound in improving prehospital triage of suspected large vessel occlusion stroke."
         }
       ]
-    },
-    {
-      "date": "2026-11-08",
-      "papers": [
-        {
-          "id": "10.1016/j.resplu.2026.101554",
-          "title": "Differences between Mainstream and Sidestream Capnography during Resuscitation",
-          "journal": "Resuscitation Plus",
-          "date": "2026-11-08",
-          "pmid": "",
-          "doi": "10.1016/j.resplu.2026.101554",
-          "summary": "A Spanish retrospective analysis of 23 OHCA recordings with concurrent mainstream and sidestream capnography found mainstream systematically recorded higher ETCO2 (bias 3.94 mmHg, limits of agreement -3.21 to 11.09 mmHg), though trends and abrupt rises/drops were consistently co-detected.",
-          "relevance": "🟢 High — ETCO2-guided CPR quality monitoring is standard practice on Australian ambulances, and the numbers crews chart or hand over at hospital depend on which technology the monitor uses.",
-          "pubDate": "2026-11",
-          "topic": "Cardiac arrest",
-          "studyType": "Cohort",
-          "design": "Retrospective device-comparison analysis of synchronized capnography waveforms",
-          "n": "23 OHCA recordings (3,460 paired ventilations)",
-          "finding": "Mainstream ETCO2 bias +3.94 mmHg vs sidestream (limits of agreement -3.21 to 11.09 mmHg, proportional bias 0.0746); trends matched (-1.44 vs -1.41 mmHg/min, p=0.93); abrupt rises >=10 mmHg co-detected in 7/8 and drops in 10/15",
-          "caveat": "Small sample — 23 recordings from one region, so the wide limits of agreement are imprecisely estimated",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "Mainstream and sidestream capnography give different ETCO2",
-          "learningGoal": "Weigh how differences between mainstream and sidestream capnography affect my interpretation of EtCO2 trends during cardiac arrest."
-        },
-        {
-          "id": "10.1016/j.resplu.2026.101553",
-          "title": "Characteristics and experiences of community first responders in suspected out-of-hospital cardiac arrest: A survey of early adopters prior to local system implementation",
-          "journal": "Resuscitation Plus",
-          "date": "2026-11-08",
-          "pmid": "",
-          "doi": "10.1016/j.resplu.2026.101553",
-          "summary": "A cross-sectional survey of 2,704 registered community first responders in two Swedish regions before local system launch found most were CPR-trained and felt prepared (97.3%) but real dispatch experience was low (15.1% ever dispatched, 1.9% performed CPR).",
-          "relevance": "🟢 High — Community first responder schemes run in parts of Australia and the same readiness-versus-experience question applies wherever a new scheme launches.",
-          "pubDate": "2026-11",
-          "topic": "Cardiac arrest",
-          "studyType": "Cross-sectional",
-          "design": "Multicentre cross-sectional survey (two regions, pre-implementation)",
-          "n": "2,704 respondents of 14,141 registered first responders (19.1%)",
-          "finding": "84.3% had CPR training within two years and 97.3% felt prepared (both associated with healthcare/emergency background and recent training, p<0.001), yet only 15.1% had ever been dispatched, 2.8% arrived before EMS and 1.9% performed CPR",
-          "caveat": "Self-reported readiness in volunteers with almost no real-world dispatch experience; 19.1% response rate",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "Community first responders trained but rarely dispatched",
-          "learningGoal": "Understand how volunteer readiness and dispatch integration shape community responder impact in out-of-hospital cardiac arrest."
-        },
-        {
-          "id": "10.1177/27536386261501034",
-          "title": "Chest pain risk-stratification tools used or trialled in Ambulance Health Service settings: A Scoping Review",
-          "journal": "Paramedicine",
-          "date": "2026-11-08",
-          "pmid": "",
-          "doi": "10.1177/27536386261501034",
-          "summary": "A scoping review of 27 articles mapped eight chest-pain risk-stratification tools used or trialled in ambulance settings, finding the HEART score and derivatives most studied but with varying and incomplete validation for ambulance use.",
-          "relevance": "🟡 Medium — Safely triaging chest pain without transport is an active question for Australian ambulance services, but the tools reviewed are mostly hospital-derived and inconsistently validated for prehospital use.",
-          "pubDate": "2026-11-07",
-          "topic": "Cardiac (non-arrest)",
-          "studyType": "Systematic review",
-          "design": "Scoping review (JBI methodology, PRISMA-ScR)",
-          "n": "27 articles, 8 risk-stratification tools",
-          "finding": "Eight chest-pain risk-stratification tools were used or trialled in ambulance settings; HEART and its derivatives were the most frequently studied, with performance varying across settings and validation for ambulance use incomplete",
-          "caveat": "Scoping review — descriptive mapping only, no pooled performance estimates",
-          "bottomLine": "Context only",
-          "shortTitle": "Mapping chest pain risk tools in ambulance care",
-          "learningGoal": "Compare chest pain risk-stratification tools and their validity for prehospital use to strengthen my cardiac triage decisions."
-        },
-        {
-          "id": "10.1016/j.resplu.2026.101555",
-          "title": "Human-in-the-Loop in AI-assisted Resuscitation Protocols: Conceptual Pitfalls and Practical Considerations",
-          "journal": "Resuscitation Plus",
-          "date": "2026-11-08",
-          "pmid": "",
-          "doi": "10.1016/j.resplu.2026.101555",
-          "summary": "A conceptual analysis of AI-assisted OHCA resuscitation protocols argues that time pressure, protocol-driven practice and ambiguous authority can turn human-in-the-loop oversight of AI recommendations into symbolic governance rather than real crew control.",
-          "relevance": "🟡 Medium — AI decision support is arriving in dispatch and clinical systems worldwide, and whether crews can meaningfully override it is a governance question every ambulance service will face.",
-          "pubDate": "2026-11",
-          "topic": "Cardiac arrest",
-          "studyType": "Other",
-          "design": "Conceptual/policy analysis (no empirical data)",
-          "n": "Not reported",
-          "finding": "No empirical data — proposes five policy measures including ecological trialling, designed-in explainability, defined escalation triggers and authority, and protection for justified deviation from AI recommendations",
-          "caveat": "Purely conceptual; no data on how crews actually behave with AI recommendations",
-          "bottomLine": "Context only",
-          "shortTitle": "AI in cardiac arrest: oversight may be symbolic",
-          "learningGoal": "Understand how authority, escalation triggers and justified deviation shape real oversight of AI-assisted resuscitation recommendations."
-        }
-      ]
     }
   ],
   "weeklyTldr": {
@@ -4921,15 +4829,15 @@
   },
   "archive": {
     "url": "data/papers-archive.json",
-    "version": "2026-12-06T18:20:58Z",
-    "days": 115,
-    "papers": 635,
+    "version": "2026-12-07T18:20:58Z",
+    "days": 116,
+    "papers": 639,
     "from": "2026-04-21",
-    "to": "2026-11-07",
+    "to": "2026-11-08",
     "topics": {
       "Airway & ventilation": 27,
-      "Cardiac (non-arrest)": 20,
-      "Cardiac arrest": 175,
+      "Cardiac (non-arrest)": 21,
+      "Cardiac arrest": 178,
       "Education & preparedness": 1,
       "Education & training": 35,
       "Mental health (patients)": 9,
