@@ -1,120 +1,120 @@
 {
- "id": "2026-12-04",
- "span": "27 Nov – 4 Dec 2026",
- "created": "2026-12-04T00:01:14Z",
+ "id": "2026-12-08",
+ "span": "1 – 8 Dec 2026",
+ "created": "2026-12-08T00:01:05Z",
  "est_minutes": 10,
  "questions": [
   {
-   "paper_id": "10.12968/jpar.2025.0105",
-   "short_title": "Prehospital analgesia gaps by sex and ethnicity",
-   "topic": "Pain & sedation",
-   "question": "In this systematic review, which patient group was most consistently found less likely to receive a prehospital opioid?",
-   "options": [
-    "Patients with limited English",
-    "Men",
-    "Women",
-    "Older patients"
-   ],
-   "answer": 2,
-   "explanation": "Across the studies, women were less likely to receive an opioid, though results on overall analgesia varied by context. The findings are limited by heterogeneous studies and design weaknesses, so treat this as hypothesis-generating."
-  },
-  {
-   "paper_id": "43117731",
-   "short_title": "Complete STEMI drug bundle linked to lower mortality",
+   "paper_id": "43132148",
+   "short_title": "Specialist crews and STEMI outcomes in Victoria",
    "topic": "Cardiac (non-arrest)",
-   "question": "A patient has paramedic-suspected STEMI and receives every eligible drug in the prehospital bundle. In confirmed STEMI, how was complete bundle adherence linked to mortality?",
+   "question": "In this Victorian cohort of transported STEMI episodes, what did adjusted analysis show about MICA attendance?",
    "options": [
-    "No difference in mortality, though bleeding complications fell",
-    "Lower mortality only when all drugs were given within 10 minutes",
-    "Lower 30-day and long-term mortality compared with partial adherence",
-    "Lower 30-day mortality but no difference long term"
-   ],
-   "answer": 2,
-   "explanation": "Complete adherence was associated with lower 30-day mortality (AOR 0.71) and lower long-term mortality (AHR 0.70), with risk rising in a graded way once adherence dropped below 75%. Because this was a retrospective registry study, the association could partly reflect overall better care rather than the drugs themselves."
-  },
-  {
-   "paper_id": "43129890",
-   "short_title": "Paramedic anaphylaxis calls versus physician judgement",
-   "topic": "Other",
-   "question": "In this Japanese agreement study, how well did paramedic-level assessments match physician diagnoses of anaphylaxis when a structured observation card was used?",
-   "options": [
-    "Moderate agreement, with kappa around 0.5 and PPV over 80%",
-    "Almost perfect agreement, with kappa above 0.8",
-    "Poor agreement, with kappa below 0.2",
-    "Substantial agreement for recognition but no data on adrenaline indication"
+    "No significant association with prehospital decompensation, 30-day mortality or long-term mortality",
+    "Significantly less prehospital decompensation but no mortality difference",
+    "Significantly lower 30-day mortality but no difference in prehospital decompensation",
+    "A significant reduction in EMS reattendance for chest pain"
    ],
    "answer": 0,
-   "explanation": "With the structured card, agreement with physician diagnoses was moderate (kappa 0.495) and most paramedic-identified cases were confirmed (PPV 83.5%). Keep in mind the physician diagnosis and in-hospital adrenaline timing were practical references, not gold standards."
+   "explanation": "After adjustment, MICA attendance showed point estimates favouring benefit but none reached statistical significance for decompensation, 30-day or long-term mortality. It was observational, and the wide confidence intervals mean a real benefit can't be ruled out."
   },
   {
-   "paper_id": "43085292",
-   "short_title": "Warming prehospital whole blood: no coagulopathy difference",
-   "topic": "Trauma",
-   "question": "In this military cohort of combat casualties given prehospital whole blood, what effect did active warming have?",
+   "paper_id": "43138520",
+   "short_title": "Mental health co-responders keep people at home",
+   "topic": "Mental health (patients)",
+   "question": "In the mixed-methods evaluation of the mental health co-responder program, what proportion of people attended were able to stay at home rather than be transported?",
    "options": [
-    "Cut massive transfusion only in shocked patients",
-    "Improved survival but not coagulopathy rates",
-    "Lowered coagulopathy rates on ED arrival",
-    "No difference in coagulopathy, transfusion needs or survival"
-   ],
-   "answer": 3,
-   "explanation": "Warmed blood showed no association with coagulopathy on ED arrival, massive transfusion or survival. It was retrospective with non-randomised warming, in young combat casualties with mostly penetrating injuries, so it generalises poorly to civilian road trauma."
-  },
-  {
-   "paper_id": "43086026",
-   "short_title": "Ten Second Triage review: fast, promising, unproven",
-   "topic": "Operations & systems",
-   "question": "What did the rapid review find about how Ten Second Triage compared with other mass-casualty triage tools?",
-   "options": [
-    "TST showed 80.3% accuracy and roughly 10 seconds per casualty, but no tool consistently outperformed the rest",
-    "TST was validated in real mass-casualty incidents and recommended as the standard tool",
-    "TST was the most accurate tool, outperforming all others",
-    "TST was less accurate than tools relying on physiological measurements"
-   ],
-   "answer": 0,
-   "explanation": "TST performed well at 80.3% accuracy, taking about 10 seconds per casualty with less reliance on physiological measurements, but no single tool consistently beat the others. The review also found no evaluation of TST in real mass-casualty environments, so the finding is hypothesis-generating."
-  },
-  {
-   "paper_id": "43096098",
-   "short_title": "PTSD symptoms climb in the first year on road",
-   "topic": "Workforce & wellbeing",
-   "question": "In this study of intern paramedics, which factor was linked to higher mental health symptoms across the first year?",
-   "options": [
-    "Day-to-day dips in sleep quality from shift to shift",
-    "A steady rise in psychological distress across the year",
-    "A particular coping style, especially avoidant coping",
-    "Poorer average sleep quality over the study period"
-   ],
-   "answer": 3,
-   "explanation": "Interns with poorer average sleep quality over the 12 months reported higher PTSD symptoms and distress, while coping style and within-person sleep changes were not significant. With only 21 interns and no control group, this is hypothesis-generating rather than proof."
-  },
-  {
-   "paper_id": "43084081",
-   "short_title": "Deprived areas wait longest for major trauma access",
-   "topic": "Operations & systems",
-   "question": "Across England overall, how strong was the link between area deprivation and access to major trauma resources?",
-   "options": [
-    "Access-poor areas were almost always the most affluent",
-    "There was no strong national gradient, but some local hotspots",
-    "Deprivation and access were strongly linked at every scale",
-    "Deprived areas clearly had the worst access nationwide"
+    "48%",
+    "72%",
+    "92%",
+    "38%"
    ],
    "answer": 1,
-   "explanation": "National associations were weak, but local analysis found 1,101 areas (3.4%) that were both more deprived and access-poor, with median drive times of 56.8 minutes to a major trauma centre and higher serious-collision rates. These were modelled drive and flight times, not actual ambulance response times."
+   "explanation": "72% of people attended stayed at home, and consumers described the program as preferable to an ED. The data are retrospective from a single state, so the findings are hypothesis-generating rather than definitive."
   },
   {
-   "paper_id": "43094267",
-   "short_title": "Experts pick camera angles for dispatcher-guided CPR",
-   "topic": "Cardiac arrest",
-   "question": "Where did expert consensus on AED-integrated camera viewpoints come up short in this Delphi study?",
+   "paper_id": "10.1186/s13049-026-01733-y",
+   "short_title": "Videolaryngoscopy ahead in prehospital intubation",
+   "topic": "Airway & ventilation",
+   "question": "In this prehospital cohort, how did videolaryngoscopy perform in cardiac arrest patients?",
    "options": [
-    "Breathing assessment",
-    "Chest compressions",
-    "Ventilation",
-    "AED use"
+    "No difference in first-pass success compared with direct laryngoscopy",
+    "A benefit only for drug-assisted intubation",
+    "Lower first-pass success despite better glottic views",
+    "Higher first-pass success (85.3% vs 73.2%)"
    ],
    "answer": 3,
-   "explanation": "Agreement on AED-use items only reached 54-77%, well below the 85% threshold seen for breathing assessment, compressions and ventilation. The authors note the AED's own voice prompts already guide use, so a camera may add more value for CPR coaching."
+   "explanation": "The first-pass advantage with video held up in cardiac arrest, at 85.3% versus 73.2%. Keep in mind crews weren't randomised and both services are physician-crewed, so operator and case mix may have influenced the comparison."
+  },
+  {
+   "paper_id": "43108879",
+   "short_title": "Paramedics' shifting role in end-of-life care",
+   "topic": "Workforce & wellbeing",
+   "question": "In this study, what most shaped paramedics' confidence when providing palliative and end-of-life care?",
+   "options": [
+    "Access to palliative care education, clinical exposure and system-level support",
+    "A formal change to their scope of practice",
+    "The availability of hospital-based palliative specialists on scene",
+    "Feedback from patients and their families"
+   ],
+   "answer": 0,
+   "explanation": "Paramedics described confidence as variable, built through formal education and clinical experience, and shaped by the support available to them. Keep in mind all nine participants had completed a palliative care education programme, so untrained paramedics' views were not captured."
+  },
+  {
+   "paper_id": "10.3390/healthcare14234104",
+   "short_title": "Prehospital blood evidence mostly neutral, access uneven",
+   "topic": "Trauma",
+   "question": "What did the review find about published prehospital transfusion research in Central and Eastern Europe?",
+   "options": [
+    "No indexed publication in 11 of 12 countries",
+    "Indexed publications in half the countries",
+    "Indexed publications in every country screened",
+    "No indexed publications anywhere in the region"
+   ],
+   "answer": 0,
+   "explanation": "Only one of the 12 countries screened had a PubMed-indexed publication on prehospital transfusion. That doesn't prove programmes are absent — some practice, like Czech and Hungarian, is documented outside the indexed literature."
+  },
+  {
+   "paper_id": "10.1155/ane/9135736",
+   "short_title": "Stroke treatment gaps traced to patients, not EMS triage",
+   "topic": "Stroke & neuro",
+   "question": "In this review of prehospital stroke patients, what was the main driver of patients missing out on recanalization therapy?",
+   "options": [
+    "Hospital selection sending candidates to the wrong facilities",
+    "Ambulance triage tools missing stroke signs in most patients",
+    "Patient-related factors such as delayed presentation, mild symptoms or contraindications",
+    "EMS crews failing to transport patients as high-priority stroke codes"
+   ],
+   "answer": 2,
+   "explanation": "The vast majority of untreated patients had clinically justified reasons for exclusion, mostly identifiable prehospitally. EMS transport decisions showed no clear missed opportunities, though the study was a short retrospective window in a single region."
+  },
+  {
+   "paper_id": "10.1016/j.ecns.2026.102130",
+   "short_title": "Simulation in paediatric prehospital care reviewed",
+   "topic": "Education & training",
+   "question": "Which areas does the reviewed systematic review cover simulation being used for in paediatric prehospital care?",
+   "options": [
+    "Finance and governance planning",
+    "Education and performance assessment",
+    "Recruitment and rostering decisions",
+    "Triage, transport and handover"
+   ],
+   "answer": 1,
+   "explanation": "The review covers simulation for education, performance assessment, and evaluating devices and systems. The abstract is not yet available, so the scope and quality appraisal remain unconfirmed."
+  },
+  {
+   "paper_id": "10.12968/jpar.2025.0136",
+   "short_title": "Skin-tone-inclusive assessment enters paramedic curricula",
+   "topic": "Education & training",
+   "question": "A student calls cyanosis in a patient with dark skin by checking the lips and palms under good lighting. Which skin-tone-inclusive techniques does this reflect from the educational resource?",
+   "options": [
+    "Relying on the pulse oximeter waveform for confirmation",
+    "Mucosal and palmar inspection with directed lighting",
+    "Capillary refill timing on the fingernail beds only",
+    "Comparing the patient's skin tone with a printed colour chart"
+   ],
+   "answer": 1,
+   "explanation": "The resource promoted directed lighting plus mucosal and palmar inspection as transferable techniques for recognising clinical signs across skin tones. It was an awareness project at one university, so it measured engagement, not whether these techniques improved actual assessment accuracy."
   }
  ]
 }

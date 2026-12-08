@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-08",
+ "span": "1 – 8 Dec 2026",
+ "created": "2026-12-08T00:01:05Z",
+ "est_minutes": 10,
+ "questions": [
+  {
+   "paper_id": "43132148",
+   "short_title": "Specialist crews and STEMI outcomes in Victoria",
+   "topic": "Cardiac (non-arrest)",
+   "question": "In this Victorian cohort of transported STEMI episodes, what did adjusted analysis show about MICA attendance?",
+   "options": [
+    "No significant association with prehospital decompensation, 30-day mortality or long-term mortality",
+    "Significantly less prehospital decompensation but no mortality difference",
+    "Significantly lower 30-day mortality but no difference in prehospital decompensation",
+    "A significant reduction in EMS reattendance for chest pain"
+   ],
+   "answer": 0,
+   "explanation": "After adjustment, MICA attendance showed point estimates favouring benefit but none reached statistical significance for decompensation, 30-day or long-term mortality. It was observational, and the wide confidence intervals mean a real benefit can't be ruled out."
+  },
+  {
+   "paper_id": "43138520",
+   "short_title": "Mental health co-responders keep people at home",
+   "topic": "Mental health (patients)",
+   "question": "In the mixed-methods evaluation of the mental health co-responder program, what proportion of people attended were able to stay at home rather than be transported?",
+   "options": [
+    "48%",
+    "72%",
+    "92%",
+    "38%"
+   ],
+   "answer": 1,
+   "explanation": "72% of people attended stayed at home, and consumers described the program as preferable to an ED. The data are retrospective from a single state, so the findings are hypothesis-generating rather than definitive."
+  },
+  {
+   "paper_id": "10.1186/s13049-026-01733-y",
+   "short_title": "Videolaryngoscopy ahead in prehospital intubation",
+   "topic": "Airway & ventilation",
+   "question": "In this prehospital cohort, how did videolaryngoscopy perform in cardiac arrest patients?",
+   "options": [
+    "No difference in first-pass success compared with direct laryngoscopy",
+    "A benefit only for drug-assisted intubation",
+    "Lower first-pass success despite better glottic views",
+    "Higher first-pass success (85.3% vs 73.2%)"
+   ],
+   "answer": 3,
+   "explanation": "The first-pass advantage with video held up in cardiac arrest, at 85.3% versus 73.2%. Keep in mind crews weren't randomised and both services are physician-crewed, so operator and case mix may have influenced the comparison."
+  },
+  {
+   "paper_id": "43108879",
+   "short_title": "Paramedics' shifting role in end-of-life care",
+   "topic": "Workforce & wellbeing",
+   "question": "In this study, what most shaped paramedics' confidence when providing palliative and end-of-life care?",
+   "options": [
+    "Access to palliative care education, clinical exposure and system-level support",
+    "A formal change to their scope of practice",
+    "The availability of hospital-based palliative specialists on scene",
+    "Feedback from patients and their families"
+   ],
+   "answer": 0,
+   "explanation": "Paramedics described confidence as variable, built through formal education and clinical experience, and shaped by the support available to them. Keep in mind all nine participants had completed a palliative care education programme, so untrained paramedics' views were not captured."
+  },
+  {
+   "paper_id": "10.3390/healthcare14234104",
+   "short_title": "Prehospital blood evidence mostly neutral, access uneven",
+   "topic": "Trauma",
+   "question": "What did the review find about published prehospital transfusion research in Central and Eastern Europe?",
+   "options": [
+    "No indexed publication in 11 of 12 countries",
+    "Indexed publications in half the countries",
+    "Indexed publications in every country screened",
+    "No indexed publications anywhere in the region"
+   ],
+   "answer": 0,
+   "explanation": "Only one of the 12 countries screened had a PubMed-indexed publication on prehospital transfusion. That doesn't prove programmes are absent — some practice, like Czech and Hungarian, is documented outside the indexed literature."
+  },
+  {
+   "paper_id": "10.1155/ane/9135736",
+   "short_title": "Stroke treatment gaps traced to patients, not EMS triage",
+   "topic": "Stroke & neuro",
+   "question": "In this review of prehospital stroke patients, what was the main driver of patients missing out on recanalization therapy?",
+   "options": [
+    "Hospital selection sending candidates to the wrong facilities",
+    "Ambulance triage tools missing stroke signs in most patients",
+    "Patient-related factors such as delayed presentation, mild symptoms or contraindications",
+    "EMS crews failing to transport patients as high-priority stroke codes"
+   ],
+   "answer": 2,
+   "explanation": "The vast majority of untreated patients had clinically justified reasons for exclusion, mostly identifiable prehospitally. EMS transport decisions showed no clear missed opportunities, though the study was a short retrospective window in a single region."
+  },
+  {
+   "paper_id": "10.1016/j.ecns.2026.102130",
+   "short_title": "Simulation in paediatric prehospital care reviewed",
+   "topic": "Education & training",
+   "question": "Which areas does the reviewed systematic review cover simulation being used for in paediatric prehospital care?",
+   "options": [
+    "Finance and governance planning",
+    "Education and performance assessment",
+    "Recruitment and rostering decisions",
+    "Triage, transport and handover"
+   ],
+   "answer": 1,
+   "explanation": "The review covers simulation for education, performance assessment, and evaluating devices and systems. The abstract is not yet available, so the scope and quality appraisal remain unconfirmed."
+  },
+  {
+   "paper_id": "10.12968/jpar.2025.0136",
+   "short_title": "Skin-tone-inclusive assessment enters paramedic curricula",
+   "topic": "Education & training",
+   "question": "A student calls cyanosis in a patient with dark skin by checking the lips and palms under good lighting. Which skin-tone-inclusive techniques does this reflect from the educational resource?",
+   "options": [
+    "Relying on the pulse oximeter waveform for confirmation",
+    "Mucosal and palmar inspection with directed lighting",
+    "Capillary refill timing on the fingernail beds only",
+    "Comparing the patient's skin tone with a printed colour chart"
+   ],
+   "answer": 1,
+   "explanation": "The resource promoted directed lighting plus mucosal and palmar inspection as transferable techniques for recognising clinical signs across skin tones. It was an awareness project at one university, so it measured engagement, not whether these techniques improved actual assessment accuracy."
+  }
+ ]
+}
