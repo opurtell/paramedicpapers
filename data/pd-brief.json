@@ -1,393 +1,90 @@
 {
- "date": "2026-12-04",
- "start": "2026-11-27",
- "span": "27 Nov – 4 Dec 2026",
- "next": "2026-12-08",
- "subject": "PD brief 27 Nov – 4 Dec 2026: 51 papers, 3 to dig into",
+ "date": "2026-12-08",
+ "start": "2026-12-01",
+ "span": "1 – 8 Dec 2026",
+ "next": "2026-12-12",
+ "subject": "PD brief 1 – 8 Dec 2026: 45 papers, 3 to dig into",
  "synthesis": {
-  "intro": "These 8 days leaned heavily on cardiac arrest and workforce wellbeing, with a cluster of papers on bystander and survivor experience alongside CPR technique, plus useful signals on analgesia equity and the completeness of prehospital STEMI care bundles. Trauma blood research kept generating neutral or hypothesis-generating results, a theme worth holding in mind before expanding programs.",
-  "discussion": "If women and minority patients are less likely to receive analgesia across the studies reviewed, what would it take for your crew to notice that pattern in its own practice before a colleague or audit points it out?",
+  "intro": "These 8 days leaned towards cardiac care and systems questions: STEMI bundles, bystander CPR and crewing models all featured, alongside a steady stream of workforce wellbeing and education work. Notable were two large observational datasets — a STEMI drug bundle registry and a videolaryngoscopy cohort — both supporting practice with high transferability to Australian settings.",
+  "discussion": "If complete bundle adherence matters more than who attends on a STEMI job, what is the smallest change your crew could make tomorrow to lift adherence — and what system barrier keeps getting in the way?",
   "lessons": [
    {
-    "text": "Analgesia review evidence suggests women and racial or ethnic minority patients are less likely to receive analgesia or an opioid — a prompt to notice whether your own pain assessment and treatment decisions track evenly across every patient.",
-    "ids": [
-     "10.12968/jpar.2025.0105"
-    ]
-   },
-   {
-    "text": "Complete STEMI drug bundle adherence was associated with lower 30-day and long-term mortality in confirmed STEMI, yet full adherence occurred in under half of confirmed cases — a reminder to check the bundle is actually complete on your next suspected STEMI.",
+    "text": "A full prehospital STEMI drug bundle was associated with lower 30-day and long-term mortality in confirmed STEMI, but only about a third of suspected STEMI patients got the complete bundle — worth checking which bundle elements you most often miss on a busy job.",
     "ids": [
      "43117731"
     ]
    },
    {
-    "text": "Reversed airflow occurred in over 80% of ventilations during OHCA in one small physiology study — worth pausing on your next arrest to consider what your ventilator settings and waveform are actually showing.",
+    "text": "A 4,005-patient cohort found videolaryngoscopy ahead on first-pass success, including in cardiac arrest — though crews chose their own device, so operator familiarity is part of the story.",
     "ids": [
-     "43098503"
+     "10.1186/s13049-026-01733-y"
     ]
    },
    {
-    "text": "Spouses who witnessed an arrest but did not perform CPR had higher odds of depression — a reason to look beyond the patient when you leave an OHCA scene, and to consider what follow-up or referral pathways exist for family who were present but hands-off.",
+    "text": "Bystander CPR rates in one registry rose from 14.1% to 30.3% over a decade, with survival more than doubling when bystanders started compressions — a reminder to coach early and persistently on unwitnessed arrests.",
     "ids": [
-     "43103574"
+     "43134917"
+    ]
+   },
+   {
+    "text": "A systematic review suggests women and racial or ethnic minority patients may be less likely to receive analgesia or opioids prehospital — a prompt to notice your own threshold next time you weigh up opioid administration.",
+    "ids": [
+     "10.12968/jpar.2025.0105"
+    ]
+   },
+   {
+    "text": "A third of OHCA survivors reported memories from their arrest, and those with near-death experiences reported higher spiritual needs — suggesting what we say around a resuscitation may matter to patients afterwards.",
+    "ids": [
+     "43129965"
     ]
    }
   ],
   "deep_dives": [
    {
-    "topic": "Ventilation and CPR quality in arrest",
-    "why": "Two papers this period question the mechanics of what we do in arrest: how ventilations actually move air, and whether foot-based compressions could spare rescuer fatigue without losing quality.",
+    "topic": "STEMI care: bundles and specialist crews",
+    "why": "Two large linked-registry cohorts this period pull in opposite directions on who adds value in suspected STEMI — complete drug bundles were associated with lower mortality, while advanced-skill attendance showed no clear outcome benefit despite longer scene times. Together they raise real questions about what actually drives survival in your chest pain jobs.",
     "ids": [
-     "43098503",
-     "10.1016/j.resplu.2026.101574"
+     "43117731",
+     "43132148"
     ],
     "questions": [
-     "How would you detect reversed airflow in an intubated arrest with the monitoring you carry, and what would you change first?",
-     "Does the fatigue saving from foot-based compressions interest you more or less than the drop in complete chest-wall recoil it showed?"
+     "When did you last see a suspected STEMI job where the full drug bundle could not be completed, and what got in the way?",
+     "How do you weigh longer scene times and more interventions against the finding that specialist attendance was not associated with better outcomes?"
     ],
-    "ideas": "Compare the physiology findings on reversed airflow with what your monitoring would realistically show on scene, and ask whether the simulation study's recoil and fatigue trade-off matches how fatigue actually affects your arrest crews."
+    "ideas": "Compare how the two registries defined and adjusted for illness severity, and consider where the bundle findings sit against your local guideline's chest pain pathway. Ask whether the graded mortality rise below 75% adherence reflects the drugs themselves or overall care quality."
    },
    {
-    "topic": "Survivors, families and the aftermath of arrest",
-    "why": "A third of OHCA survivors reported memories of their arrest, and witnessing without performing CPR was linked to spouse depression — both reshape what good care after ROSC looks like for everyone at the scene.",
+    "topic": "Cardiac arrest: crews, compressions and memory",
+    "why": "Cardiac arrest papers this period span crew composition, an unusual fatigue-sparing compression technique and patient recall of arrest. They cover the whole arc from starting access to what survivors remember, making it a rich single-theme session.",
     "ids": [
-     "43129965",
-     "43103574"
+     "43134917",
+     "43144367",
+     "10.1016/j.resplu.2026.101574",
+     "43129965"
     ],
     "questions": [
-     "How would you change your handover or scene communication if a third of your arrest survivors may later recall the event?",
-     "Who on your patch currently picks up the family who watched but couldn't intervene?"
+     "How does your usual arrest crewing compare with the crew models in these studies, and does access timing look different on your jobs?",
+     "Would the finding that a third of survivors recall their arrest change anything about communication during a resuscitation?"
     ],
-    "ideas": "Consider how the memory findings would alter what you say around an intubated patient, and look at whether your local follow-up or referral options capture spouses who witnessed the arrest without performing CPR."
+    "ideas": "Consider whether the Taiwanese vascular access findings transfer to a two-crew Australian response, given the study itself flags the crewing difference. Ask whether a simulation study with short two-minute cycles and lower complete recoil is enough to question standard manual compressions."
    },
    {
-    "topic": "New paramedics and clinician judgement",
-    "why": "PTSD symptoms rose over the first year on road for intern paramedics with sleep quality in the mix, while an anaphylaxis agreement study suggests experienced paramedic judgement tracks reasonably with physician diagnoses — two lenses on how clinical confidence develops.",
+    "topic": "Stroke pathways beyond the primary survey",
+    "why": "Three stroke papers this period converge on one message: the main treatment gap sits upstream of EMS triage, in patient presentation and system notification. That reframes where prehospital effort can actually move outcomes.",
     "ids": [
-     "43096098",
-     "43129890"
+     "10.1155/ane/9135736",
+     "10.24911/ijmdc.51-1792681918",
+     "10.53713/nhsj.v6i4.724"
     ],
     "questions": [
-     "What did sleep quality look like across your first year, and did anyone flag it as part of your development?",
-     "How does your service support interns specifically, given the study followed interns rather than experienced crews?"
+     "Which patients in your catchment are most likely to present outside the treatment window, and what could shift that?",
+     "How does your prehospital stroke notification reach the receiving team, and could direct-to-specialist communication work in your system?"
     ],
-    "ideas": "Ask whether your mentoring of interns includes sleep and wellbeing as explicitly as clinical skills, and consider how the anaphylaxis agreement findings sit with your own confidence calling that diagnosis without physician backup."
+    "ideas": "Compare the Finnish cohort's reasons for no recanalization therapy against the door-to-needle gains from faster notification, and consider whether BE FAST's sensitivity and specificity figures match how your local guideline expects you to screen."
    }
   ]
  },
  "papers": [
-  {
-   "id": "43085292",
-   "title": "Warming prehospital whole blood: no coagulopathy difference",
-   "topic": "Trauma",
-   "journal": "The American Journal of Emergency Medicine",
-   "design": "Retrospective military registry cohort (linked prehospital trauma and national trauma registries)",
-   "n": "209 combat casualties (61 warmed, 148 cold whole blood)",
-   "bottomLine": "Hypothesis-generating",
-   "finding": "Trauma-induced coagulopathy on ED arrival in 21.3% (warmed) vs 27.7% (cold); adjusted OR 1.07 (95% CI 0.45–2.49), with no association with massive transfusion or 24-hour or 30-day survival.",
-   "pmid": "43085292",
-   "doi": "10.1016/j.ajem.2026.11.030",
-   "url": "https://doi.org/10.1016/j.ajem.2026.11.030"
-  },
-  {
-   "id": "43086026",
-   "title": "Ten Second Triage review: fast, promising, unproven",
-   "topic": "Operations & systems",
-   "journal": "Emergency Medicine Australasia",
-   "design": "Rapid review (Cochrane Rapid Review guidance, PRISMA 2020, PROSPERO-registered)",
-   "n": "38 studies evaluating 30 triage tools",
-   "bottomLine": "Hypothesis-generating",
-   "finding": "No single triage system consistently outperformed others; reported accuracy ranged from 42.4% to 94.2%, with TST at 80.3% accuracy, ~10 seconds per casualty and less reliance on physiological measurements.",
-   "pmid": "43086026",
-   "doi": "10.1111/1742-6723.70402",
-   "url": "https://doi.org/10.1111/1742-6723.70402"
-  },
-  {
-   "id": "43096098",
-   "title": "PTSD symptoms climb in the first year on road",
-   "topic": "Workforce & wellbeing",
-   "journal": "Occupational Medicine",
-   "design": "Longitudinal cohort, five timepoints over 12 months",
-   "n": "21 intern paramedics",
-   "bottomLine": "Hypothesis-generating",
-   "finding": "PTSD symptoms increased over the first year (B 0.9, 95% CI 0.2–1.6); between-person sleep quality was associated with both PTSD symptoms and distress (p < 0.001), while coping style and within-person sleep quality were not.",
-   "pmid": "43096098",
-   "doi": "10.1093/occmed/kqag134",
-   "url": "https://doi.org/10.1093/occmed/kqag134"
-  },
-  {
-   "id": "43084081",
-   "title": "Deprived areas wait longest for major trauma access",
-   "topic": "Operations & systems",
-   "journal": "European Journal of Trauma and Emergency Surgery",
-   "design": "Spatial autocorrelation analysis of national area-level data",
-   "n": "33,755 English small areas (LSOAs), 2022–2024 collision data",
-   "bottomLine": "Context only",
-   "finding": "No national deprivation–access gradient, but 1,101 areas (3.4%) were simultaneously more deprived and access-poor, with median drive times of 56.8 minutes to a major trauma centre and higher killed-or-seriously-injured collision rates.",
-   "pmid": "43084081",
-   "doi": "10.1007/s00068-026-03400-4",
-   "url": "https://doi.org/10.1007/s00068-026-03400-4"
-  },
-  {
-   "id": "43094267",
-   "title": "Experts pick camera angles for dispatcher-guided CPR",
-   "topic": "Cardiac arrest",
-   "journal": "Journal of Evaluation in Clinical Practice",
-   "design": "Modified Delphi consensus, two online questionnaire rounds",
-   "n": "30 life support experts",
-   "bottomLine": "Context only",
-   "finding": "Strong consensus (≥85%) for two AED-integrated camera viewpoints for breathing assessment, chest compressions and ventilation; consensus on AED-use items was weak (54–77%).",
-   "pmid": "43094267",
-   "doi": "10.1111/jep.70746",
-   "url": "https://doi.org/10.1111/jep.70746"
-  },
-  {
-   "id": "43086945",
-   "title": "GP clinics under-equipped for cardiac arrest",
-   "topic": "Cardiac arrest",
-   "journal": "BMC Health Services Research",
-   "design": "Cross-sectional survey with structured interviews and partial visual equipment checks",
-   "n": "177 primary care practices (81.6% response) in a Polish metropolitan area",
-   "bottomLine": "Context only",
-   "finding": "40% of county and 28.9% of urban practices had an OHCA in the last 10 years; BLS training within two years in 10.0% and 5.2%; practices reporting BLS training had more AEDs and supraglottic airway devices.",
-   "pmid": "43086945",
-   "doi": "10.1186/s12913-026-15490-2",
-   "url": "https://doi.org/10.1186/s12913-026-15490-2"
-  },
-  {
-   "id": "43084864",
-   "title": "eTMS tied to lower PTSD in first responders",
-   "topic": "Workforce & wellbeing",
-   "journal": "Psychiatry Research. Neuroimaging",
-   "design": "Open-label pre-post treatment study with MRI arterial spin labeling substudy",
-   "n": "16 with MRI perfusion imaging (subsample of an eTMS-treated cohort), vs 28 healthy comparisons",
-   "bottomLine": "Context only",
-   "finding": "PTSD symptoms fell nearly 30 points on average after 20 eTMS treatments (three times the 10-point response threshold), and symptom improvement correlated with perfusion increases in the left amygdala and hippocampus.",
-   "pmid": "43084864",
-   "doi": "10.1016/j.pscychresns.2026.112396",
-   "url": "https://doi.org/10.1016/j.pscychresns.2026.112396"
-  },
-  {
-   "id": "43098503",
-   "title": "Reversed airflow common during OHCA mechanical ventilation",
-   "topic": "Airway & ventilation",
-   "journal": "Resuscitation",
-   "design": "Single-centre descriptive cross-sectional physiology study (physician-staffed team)",
-   "n": "12 intubated adults with OHCA",
-   "bottomLine": "Hypothesis-generating",
-   "finding": "Reversed airflow in 10/12 patients (83%) and 141/172 ventilations (82%), median 61 mL per episode",
-   "pmid": "43098503",
-   "doi": "10.1016/j.resuscitation.2026.111415",
-   "url": "https://doi.org/10.1016/j.resuscitation.2026.111415"
-  },
-  {
-   "id": "43099353",
-   "title": "Coagulopathy common after prehospital transfusion in long transports",
-   "topic": "Trauma",
-   "journal": "BMC Emergency Medicine",
-   "design": "Retrospective cohort (air ambulance blood-on-board program, pilot for larger studies)",
-   "n": "70 transfused trauma patients",
-   "bottomLine": "Context only",
-   "finding": "16% had INR > 1.5 and 20% fibrinogen < 1.5 g/L on arrival; INR > 1.5 was associated with increased mortality (p = 0.04)",
-   "pmid": "43099353",
-   "doi": "10.1186/s12873-026-01763-w",
-   "url": "https://doi.org/10.1186/s12873-026-01763-w"
-  },
-  {
-   "id": "43099338",
-   "title": "Electronic prehospital records far more complete than paper",
-   "topic": "Operations & systems",
-   "journal": "International Journal of Emergency Medicine",
-   "design": "Retrospective cohort",
-   "n": "2,781 prehospital physician reports for suspected ACS",
-   "bottomLine": "Supports current practice",
-   "finding": "Record completeness 90.9% (electronic) vs 48.2% (paper); largest gaps in handover blood pressures, handover SpO2, prehospital time and 12-lead ECG documentation",
-   "pmid": "43099338",
-   "doi": "10.1186/s12245-026-01442-4",
-   "url": "https://doi.org/10.1186/s12245-026-01442-4"
-  },
-  {
-   "id": "43102168",
-   "title": "Non-transport response vehicles match stroke code times",
-   "topic": "Stroke & neuro",
-   "journal": "Emergencias",
-   "design": "Retrospective cohort, single service",
-   "n": "1,263 stroke codes with known onset time",
-   "bottomLine": "Context only",
-   "finding": "No differences in call-to-assessment (27 min both groups) or assessment-to-door times (44 vs 46 min), stroke diagnosis at discharge (79% vs 80%) or reperfusion treatment rates",
-   "pmid": "43102168",
-   "doi": "10.55633/s3me/104.2026",
-   "url": "https://doi.org/10.55633/s3me/104.2026"
-  },
-  {
-   "id": "10.1016/j.resplu.2026.101570",
-   "title": "Venue factors rarely explain public AED use",
-   "topic": "Cardiac arrest",
-   "journal": "Resuscitation Plus",
-   "design": "Retrospective registry cohort with on-site AED and staff-awareness assessments",
-   "n": "76 public venues with registered AEDs",
-   "bottomLine": "Hypothesis-generating",
-   "finding": "26/76 venues (34.2%) had documented AED use before EMS arrival; more AEDs per site, security staff presence and daily foot traffic differed on univariable analysis but none held after adjustment",
-   "pmid": "",
-   "doi": "10.1016/j.resplu.2026.101570",
-   "url": "https://doi.org/10.1016/j.resplu.2026.101570"
-  },
-  {
-   "id": "43101216",
-   "title": "What drives first responder mental health after trauma",
-   "topic": "Workforce & wellbeing",
-   "journal": "Frontiers in Psychology",
-   "design": "Scoping review (PubMed and Google Scholar, 2015–2024)",
-   "n": "14 studies",
-   "bottomLine": "Context only",
-   "finding": "Exposure intensity, social isolation, maladaptive coping, lack of preparatory training and lower education were associated with poorer mental health outcomes; the review frames findings for stepped-care models",
-   "pmid": "43101216",
-   "doi": "10.3389/fpsyg.2026.1998415",
-   "url": "https://doi.org/10.3389/fpsyg.2026.1998415"
-  },
-  {
-   "id": "43099359",
-   "title": "Nursing triage score for prehospital trauma in China",
-   "topic": "Trauma",
-   "journal": "BMC Emergency Medicine",
-   "design": "Retrospective cohort (derivation and internal validation)",
-   "n": "2,864 prehospital trauma patients",
-   "bottomLine": "Context only",
-   "finding": "Five-variable Trauma Triage Nursing Score with AUROC 0.883 (95% CI 0.857–0.909) and acceptable calibration (Brier score 0.089) in the validation set",
-   "pmid": "43099359",
-   "doi": "10.1186/s12873-026-01762-x",
-   "url": "https://doi.org/10.1186/s12873-026-01762-x"
-  },
-  {
-   "id": "43101399",
-   "title": "Smartwatch cardiac alerts feasible but poorly worn",
-   "topic": "Operations & systems",
-   "journal": "Acta Cardiologica Sinica",
-   "design": "Prospective feasibility study with cloud-based EMS dispatch and case-manager workflow",
-   "n": "96 participants (75 high-risk cardiovascular patients)",
-   "bottomLine": "Context only",
-   "finding": "All 3 EMS activations came from the high-risk group; 3 of 16 critical alerts (18.8%) led to EMS dispatch and 13 led to expedited outpatient review; median wearing time 0.7 days vs 4.6 days in controls",
-   "pmid": "43101399",
-   "doi": "10.6515/ACS.202611_42(6).20260713C",
-   "url": "https://doi.org/10.6515/ACS.202611_42(6).20260713C"
-  },
-  {
-   "id": "43103573",
-   "title": "OHCA sex gap fades after adjustment",
-   "topic": "Cardiac arrest",
-   "journal": "Resuscitation",
-   "design": "Retrospective national registry cohort with sequential adjusted analysis",
-   "n": "65,346 adults with non-traumatic OHCA (39,576 men, 25,770 women)",
-   "bottomLine": "Hypothesis-generating",
-   "finding": "Crude odds of 1-month favourable neurological outcome in women vs men OR 0.44 (0.40–0.48); fully adjusted OR 1.00 (0.89–1.12); women aged 18–64 with public-access AED use had better outcomes (66.7% vs 49.0%)",
-   "pmid": "43103573",
-   "doi": "10.1016/j.resuscitation.2026.111420",
-   "url": "https://doi.org/10.1016/j.resuscitation.2026.111420"
-  },
-  {
-   "id": "43103574",
-   "title": "Witnessing without CPR linked to spouse depression",
-   "topic": "Cardiac arrest",
-   "journal": "Resuscitation",
-   "design": "National cross-sectional survey (DANCAS)",
-   "n": "461 spouses of OHCA survivors",
-   "bottomLine": "Hypothesis-generating",
-   "finding": "32% anxiety symptoms, 10% depression, 25% caregiver strain; witnessing OHCA without performing CPR associated with higher odds of depression (OR 3.18, 95% CI 1.38–7.35); no significant association for anxiety or caregiver strain",
-   "pmid": "43103574",
-   "doi": "10.1016/j.resuscitation.2026.111419",
-   "url": "https://doi.org/10.1016/j.resuscitation.2026.111419"
-  },
-  {
-   "id": "43103577",
-   "title": "No-ROSC arrests show worse coronary disease",
-   "topic": "Cardiac arrest",
-   "journal": "Resuscitation",
-   "design": "Secondary analysis of the INCEPTION ECPR RCT (standardised angiogram re-review)",
-   "n": "73 refractory OHCA patients who underwent invasive coronary angiography",
-   "bottomLine": "Context only",
-   "finding": "No-ROSC vs ROSC: obstructive CAD 84% vs 66% (p=0.037), at least one acute culprit lesion 52% vs 21% (p=0.009), mean SYNTAX score 17±11 vs 10±9 (p=0.002); lesions predominantly left-sided",
-   "pmid": "43103577",
-   "doi": "10.1016/j.resuscitation.2026.111417",
-   "url": "https://doi.org/10.1016/j.resuscitation.2026.111417"
-  },
-  {
-   "id": "43105586",
-   "title": "Why paramedic documentation goes wrong",
-   "topic": "Operations & systems",
-   "journal": "Journal of Education and Health Promotion",
-   "design": "Scoping review (JBI methodology, PRISMA-ScR)",
-   "n": "25 articles included from 6,729 records",
-   "bottomLine": "Context only",
-   "finding": "Five factor categories identified — professional competencies, technical constraints, policy issues, dynamic and conflicting priorities, and human elements; difficulties persist despite technological advances",
-   "pmid": "43105586",
-   "doi": "10.4103/jehp.jehp_1574_25",
-   "url": "https://doi.org/10.4103/jehp.jehp_1574_25"
-  },
-  {
-   "id": "43104679",
-   "title": "Paramedics' blood pressure risk stands out",
-   "topic": "Workforce & wellbeing",
-   "journal": "American Journal of Industrial Medicine",
-   "design": "Retrospective occupational surveillance cohort (workers' compensation records linked to health databases)",
-   "n": "7,141 paramedics, 3,595 firefighters, 7,865 police (Ontario, 2006–2023)",
-   "bottomLine": "Context only",
-   "finding": "Paramedics had higher hypertension risk than firefighters (HR 1.17, 1.02–1.33) and police (HR 1.19, 1.07–1.32); IHD incidence slightly elevated vs the general population (SIR 1.12, 0.98–1.26)",
-   "pmid": "43104679",
-   "doi": "10.1002/ajim.70158",
-   "url": "https://doi.org/10.1002/ajim.70158"
-  },
-  {
-   "id": "43106161",
-   "title": "Most US agencies lack penetrating trauma protocols",
-   "topic": "Trauma",
-   "journal": "The American Surgeon",
-   "design": "Nationwide cross-sectional survey of EMS medical directors",
-   "n": "46 EMS medical directors, all physicians",
-   "bottomLine": "Context only",
-   "finding": "37% had separate penetrating-trauma protocols; 30% reported blood availability and 83% TXA; directors prioritised load-and-go transport, tourniquet placement and IV/IO access over emergent airway access",
-   "pmid": "43106161",
-   "doi": "10.1177/00031348261513502",
-   "url": "https://doi.org/10.1177/00031348261513502"
-  },
-  {
-   "id": "43104739",
-   "title": "Telemedicine triage for hand injuries from the scene",
-   "topic": "Operations & systems",
-   "journal": "The Journal of Hand Surgery Asian-Pacific Volume",
-   "design": "Narrative review plus a small Japanese prehospital telemedicine case series (Nagoya)",
-   "n": "Narrative review with 2 representative cases; video vs still-image destination decision times 22 vs 29 minutes",
-   "bottomLine": "Context only",
-   "finding": "Photographic triage showed useful agreement with face-to-face assessment; median time to transport-destination decision 22 min (video) vs 29 min (still images, p=0.169); after-hours specialist availability was the major implementation barrier",
-   "pmid": "43104739",
-   "doi": "10.1142/S2424835526300094",
-   "url": "https://doi.org/10.1142/S2424835526300094"
-  },
-  {
-   "id": "43104427",
-   "title": "Heat, humidity and congestion strain EMS response",
-   "topic": "Operations & systems",
-   "journal": "BMC Public Health",
-   "design": "Retrospective cohort of dispatch records with meteorological modelling (generalised additive models)",
-   "n": "15,884 EMS missions for suspected cardiopulmonary emergencies (Nanning, China, 2021–2025)",
-   "bottomLine": "Context only",
-   "finding": "Extreme relative humidity (p=0.003) and extreme temperatures (p=0.028) nonlinearly associated with demand surges; severe traffic congestion (CI > 2.0) associated with unfavourable on-scene symptom response (aOR 1.19, 95% CI 1.08–1.32)",
-   "pmid": "43104427",
-   "doi": "10.1186/s12889-026-29366-x",
-   "url": "https://doi.org/10.1186/s12889-026-29366-x"
-  },
-  {
-   "id": "10.1186/s12873-026-01872-6",
-   "title": "DNR attitudes don't track moral sensitivity",
-   "topic": "Other",
-   "journal": "BMC Emergency Medicine",
-   "design": "Cross-sectional descriptive–correlational survey (STROBE)",
-   "n": "510 prehospital emergency personnel across 128 Tehran emergency centres",
-   "bottomLine": "Context only",
-   "finding": "Moral sensitivity moderate (0.64±0.08) and not significantly associated with DNR attitudes (ρ=0.078, p=0.078); older age, marriage, longer experience and permanent employment associated with more favourable DNR attitude scores",
-   "pmid": "",
-   "doi": "10.1186/s12873-026-01872-6",
-   "url": "https://doi.org/10.1186/s12873-026-01872-6"
-  },
   {
    "id": "43108879",
    "title": "Paramedics' shifting role in end-of-life care",
@@ -738,6 +435,240 @@
    "pmid": "43127388",
    "doi": "10.1186/s12889-026-29039-9",
    "url": "https://doi.org/10.1186/s12889-026-29039-9"
+  },
+  {
+   "id": "43132148",
+   "title": "Specialist crews and STEMI outcomes in Victoria",
+   "topic": "Cardiac (non-arrest)",
+   "journal": "The American Journal of Cardiology",
+   "design": "Retrospective cohort linking ambulance, hospital and death records",
+   "n": "3,373 EMS-transported STEMI episodes, Victoria 2017–2018 (82.1% MICA-attended)",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "MICA attendance was not significantly associated with prehospital cardiovascular decompensation (aOR 0.62, 95% CI 0.34–1.15), 30-day mortality (aOR 0.72) or long-term mortality (aHR 0.82), despite longer scene times and more aspirin, heparin and analgesia; decompensation carried 3.5-fold higher adjusted odds of 30-day death",
+   "pmid": "43132148",
+   "doi": "10.1016/j.amjcard.2026.11.051",
+   "url": "https://doi.org/10.1016/j.amjcard.2026.11.051"
+  },
+  {
+   "id": "43134917",
+   "title": "Bystander CPR linked to better Korean OHCA survival",
+   "topic": "Cardiac arrest",
+   "journal": "Public Health Weekly Report",
+   "design": "National OHCA surveillance registry analysis with 10-year trends",
+   "n": "33,034 EMS-transported OHCA cases (15,591 in the Capital Region)",
+   "bottomLine": "Supports current practice",
+   "finding": "Survival reached decade highs of 9.2% and favourable neurological recovery 6.3%; rates with vs without bystander CPR were 14.4% vs 6.1% (survival) and 11.4% vs 3.5% (neurological recovery); bystander CPR rose from 14.1% (2015) to 30.3% (2024)",
+   "pmid": "43134917",
+   "doi": "10.56786/PHWR.2026.19.46.2",
+   "url": "https://doi.org/10.56786/PHWR.2026.19.46.2"
+  },
+  {
+   "id": "43133291",
+   "title": "Heatwave plus ozone linked to more ambulance dispatches",
+   "topic": "Operations & systems",
+   "journal": "BMC Public Health",
+   "design": "Time-series analysis with distributed-lag quasi-Poisson regression",
+   "n": "444,517 non-accidental ambulance dispatches, Nanjing 2018–2022",
+   "bottomLine": "Context only",
+   "finding": "All-cause dispatches increased when heatwave followed ozone pollution within 7 days (cumulative RR 1.09–1.15); respiratory dispatches showed the strongest response (highest cumulative RR 1.53, 95% CI 1.24–1.89), circulatory dispatches peaked when heatwave followed ozone within 3 days (RR 1.10)",
+   "pmid": "43133291",
+   "doi": "10.1186/s12889-026-29468-6",
+   "url": "https://doi.org/10.1186/s12889-026-29468-6"
+  },
+  {
+   "id": "43133015",
+   "title": "Paramedic LGBT competence and religious identification",
+   "topic": "Education & training",
+   "journal": "Journal of Religion and Health",
+   "design": "Cross-sectional online survey with validated competence and practice scales",
+   "n": "292 Polish paramedics (176 religious, 116 non-religious)",
+   "bottomLine": "Context only",
+   "finding": "Non-religious paramedics scored higher on LGBT clinical competence (4.61 vs 4.07, p<0.001) and gay-affirmative practice; higher competence was associated with greater affirmative practice in both groups",
+   "pmid": "43133015",
+   "doi": "10.1007/s10943-026-02862-5",
+   "url": "https://doi.org/10.1007/s10943-026-02862-5"
+  },
+  {
+   "id": "43138520",
+   "title": "Mental health co-responders keep people at home",
+   "topic": "Mental health (patients)",
+   "journal": "Journal of Community Psychology",
+   "design": "Mixed-methods: retrospective observational analysis plus surveys and interviews",
+   "n": "3,734 people over 12 months, plus 42 surveys and 7 interviews",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "4,707 attendances in 12 months; 72% of people attended stayed at home; suicidality was the most common reason for calls (37.6%)",
+   "pmid": "43138520",
+   "doi": "10.1002/jcop.70167",
+   "url": "https://doi.org/10.1002/jcop.70167"
+  },
+  {
+   "id": "43131735",
+   "title": "Four variables predict outcome after paediatric OHCA",
+   "topic": "Paediatrics",
+   "journal": "The American Journal of Emergency Medicine",
+   "design": "Retrospective national registry cohort",
+   "n": "344 children under 18 with OHCA and ROSC",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Optimism-corrected AUC 0.944 for good neurological outcome at 1 month; discrimination better than rCAST (IDI 0.118, p=0.0009)",
+   "pmid": "43131735",
+   "doi": "10.1016/j.ajem.2026.11.035",
+   "url": "https://doi.org/10.1016/j.ajem.2026.11.035"
+  },
+  {
+   "id": "10.1186/s13049-026-01733-y",
+   "title": "Videolaryngoscopy ahead in prehospital intubation",
+   "topic": "Airway & ventilation",
+   "journal": "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
+   "design": "Two-centre retrospective cohort",
+   "n": "4,005 adult prehospital intubation attempts",
+   "bottomLine": "Supports current practice",
+   "finding": "First-pass success 86.6% with video vs 78.8% with direct laryngoscopy; grade 1 views 68.8% vs 59.9%; the first-pass advantage held in cardiac arrest (85.3% vs 73.2%)",
+   "pmid": "",
+   "doi": "10.1186/s13049-026-01733-y",
+   "url": "https://doi.org/10.1186/s13049-026-01733-y"
+  },
+  {
+   "id": "43144367",
+   "title": "Paramedic share of crew linked to OHCA vascular access",
+   "topic": "Cardiac arrest",
+   "journal": "International Journal of General Medicine",
+   "design": "Retrospective cohort with inverse probability of treatment weighting",
+   "n": "1,085 adult non-traumatic OHCA patients",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Crews of ≥4 EMTs had higher odds of prehospital IV (aOR 1.80) and IO (aOR 1.81) access; a ≥50% paramedic proportion raised odds further (IV aOR 10.05, IO aOR 6.91); successful access was associated with shorter ED arrival-to-first-adrenaline intervals (median 1.5–2.0 min vs 2.5 min) but neither route was significantly associated with survival to discharge",
+   "pmid": "43144367",
+   "doi": "10.2147/IJGM.S651391",
+   "url": "https://doi.org/10.2147/IJGM.S651391"
+  },
+  {
+   "id": "43144376",
+   "title": "Distress tied to perceived patient safety impact",
+   "topic": "Workforce & wellbeing",
+   "journal": "Risk Management and Healthcare Policy",
+   "design": "Sequential explanatory mixed-methods study (survey plus interviews)",
+   "n": "310 EMS providers, with 19 interviewed",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "72.6% reported a critical incident in six months and 28.1% a clinical error or near-miss; anxiety (β = 0.312), stress (β = 0.250) and depression (β = 0.202) were positively associated with perceived patient-safety impact; resilience showed a negative association only after adjustment (β = -0.144)",
+   "pmid": "43144376",
+   "doi": "10.2147/RMHP.S652306",
+   "url": "https://doi.org/10.2147/RMHP.S652306"
+  },
+  {
+   "id": "43140390",
+   "title": "Older people's EMS experience review underway",
+   "topic": "Older people",
+   "journal": "HRB Open Research",
+   "design": "Protocol for a qualitative evidence synthesis (meta-ethnography)",
+   "n": "Not reported",
+   "bottomLine": "Context only",
+   "finding": "No results yet — five databases will be searched with CASP appraisal and GRADE-CERQual confidence assessment, shaped by a public patient involvement panel of older adults and carers",
+   "pmid": "43140390",
+   "doi": "10.12688/hrbopenres.14487.2",
+   "url": "https://doi.org/10.12688/hrbopenres.14487.2"
+  },
+  {
+   "id": "10.1186/s12873-026-01865-5",
+   "title": "Low-acuity EMS use varied by recorded nationality",
+   "topic": "Operations & systems",
+   "journal": "BMC Emergency Medicine",
+   "design": "Retrospective cross-sectional study of EMS records",
+   "n": "136,393 eligible EMS case-record rows, 2021–2025",
+   "bottomLine": "Context only",
+   "finding": "The low-acuity composite was recorded in 9.94% of Turkish-national rows, 8.54% of an eight-nationality group (aOR 0.71 vs Turkish nationals) and 17.97% of other foreign nationals (aOR 1.52); subgroup and year findings were exploratory",
+   "pmid": "",
+   "doi": "10.1186/s12873-026-01865-5",
+   "url": "https://doi.org/10.1186/s12873-026-01865-5"
+  },
+  {
+   "id": "10.1186/s13049-026-01740-z",
+   "title": "Mobile ECMO for major trauma: feasible, good survival",
+   "topic": "Trauma",
+   "journal": "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
+   "design": "Retrospective single-centre cohort with propensity-matched comparison",
+   "n": "33 major trauma patients retrieved on VV-ECMO, England, 2013–2023",
+   "bottomLine": "Context only",
+   "finding": "Six-month survival 85% (28/33); mortality 16.1% in trauma patients vs 11.3% in matched non-trauma ECMO controls (HR 1.56, 95% CI 0.48–5.13, p=0.52); one major haemorrhagic complication among seven patients requiring surgery on ECMO",
+   "pmid": "",
+   "doi": "10.1186/s13049-026-01740-z",
+   "url": "https://doi.org/10.1186/s13049-026-01740-z"
+  },
+  {
+   "id": "10.24911/ijmdc.51-1792681918",
+   "title": "Stroke notification linked to shorter door-to-needle times",
+   "topic": "Stroke & neuro",
+   "journal": "International Journal of Medicine in Developing Countries",
+   "design": "Systematic review of nine observational studies across seven countries",
+   "n": "375,585 patients across nine studies",
+   "bottomLine": "Supports current practice",
+   "finding": "Eight of nine studies found a significant door-to-needle improvement; absolute reductions ranged from 2 to 18 minutes (11–18 minutes in integrated stroke centres); direct ambulance-to-neurologist communication and smartphone preregistration were associated with median door-to-needle times of 29.7–34.0 minutes and higher odds of achieving door-to-needle within 60 minutes",
+   "pmid": "",
+   "doi": "10.24911/ijmdc.51-1792681918",
+   "url": "https://doi.org/10.24911/ijmdc.51-1792681918"
+  },
+  {
+   "id": "10.1186/s12873-026-01863-7",
+   "title": "Digital triage referral slowed by dual documentation",
+   "topic": "Operations & systems",
+   "journal": "BMC Emergency Medicine",
+   "design": "Qualitative focus group study with qualitative content analysis, two Bavarian EMS regions",
+   "n": "9 paramedics in two focus groups (Regensburg and Rosenheim)",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Paramedics perceived the referral-eligible group as narrower than designed; the most prominent barrier was dual documentation alongside the existing digital care report, compounded by limited ambulatory availability outside practice hours; legal uncertainty surrounding deviations from algorithmic recommendations reinforced a safety-first preference for ED transport, and experienced crews reported workarounds including adjusting input parameters",
+   "pmid": "",
+   "doi": "10.1186/s12873-026-01863-7",
+   "url": "https://doi.org/10.1186/s12873-026-01863-7"
+  },
+  {
+   "id": "10.1007/s00068-026-03392-1",
+   "title": "No superior technique for prehospital thoracic decompression",
+   "topic": "Trauma",
+   "journal": "European Journal of Trauma and Emergency Surgery",
+   "design": "PRISMA-style review of 155 studies (Ovid MEDLINE and Embase to March 2026)",
+   "n": "155 studies reviewed",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Needle thoracostomy is a temporising intervention whose physiological effect varies with indication, with mechanical failure common when catheter length, position or patency is inadequate; finger thoracostomy provides open decompression and is feasible in trained systems but with weak comparative evidence; tube thoracostomy provides more durable pleural control with operator-, site- and system-dependent complications; in prolonged evacuation settings, earlier definitive drainage may be appropriate but remains an inference",
+   "pmid": "",
+   "doi": "10.1007/s00068-026-03392-1",
+   "url": "https://doi.org/10.1007/s00068-026-03392-1"
+  },
+  {
+   "id": "10.1097/md.0000000000051894",
+   "title": "Suspected CO poisoning rarely confirmed on scene",
+   "topic": "Toxicology",
+   "journal": "Medicine",
+   "design": "Retrospective cohort of prehospital medical records",
+   "n": "126 suspected cases among 355,338 ambulance runs, Region of Southern Denmark, January 2022–August 2024",
+   "bottomLine": "Context only",
+   "finding": "Carbon monoxide poisoning was confirmed prehospital in 12.7% of the 126 suspected cases and ruled out in 31.0%; in 56.4% the suspicion could not be confirmed on scene and the patient was transported on oxygen; more than 50% were treated solely on clinical suspicion; 73.0% of incidents involved fire or smoke and 15.1% suicide attempts",
+   "pmid": "",
+   "doi": "10.1097/md.0000000000051894",
+   "url": "https://doi.org/10.1097/md.0000000000051894"
+  },
+  {
+   "id": "10.53713/nhsj.v6i4.724",
+   "title": "BE FAST performs in lay responders' hands",
+   "topic": "Stroke & neuro",
+   "journal": "Nursing and Health Sciences Journal  (NHSJ)",
+   "design": "Prospective diagnostic accuracy study (STARD), single ED in Indonesia",
+   "n": "110 patients with suspected stroke",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Sensitivity 89.7%, specificity 68.8%, PPV 87.5%, NPV 73.3%, accuracy 83.6%, AUC 0.79; BE FAST-positive patients had shorter response time (p = 0.002) and onset-to-door time (p = 0.001), and BE FAST positivity was independently associated with favourable discharge outcomes (adjusted OR 2.85, 95% CI 1.20–6.75)",
+   "pmid": "",
+   "doi": "10.53713/nhsj.v6i4.724",
+   "url": "https://doi.org/10.53713/nhsj.v6i4.724"
+  },
+  {
+   "id": "10.12688/hrbopenres.14563.1",
+   "title": "Paramedic student wellbeing education review underway",
+   "topic": "Education & training",
+   "journal": "HRB Open Research",
+   "design": "Scoping review protocol (JBI methodology, PRISMA-ScR reporting, co-creation approach)",
+   "n": "Not reported",
+   "bottomLine": "Context only",
+   "finding": "No results yet — the review will search six databases plus grey literature including curriculum documents, charting via Kern's six-step curriculum framework, with paramedic educators, researchers, practitioners, students and mental health advocates involved throughout",
+   "pmid": "",
+   "doi": "10.12688/hrbopenres.14563.1",
+   "url": "https://doi.org/10.12688/hrbopenres.14563.1"
   }
  ]
 }
