@@ -12,6 +12,18 @@
   "updated": "2026-12-07"
  },
  {
+  "id": "rebel-cast",
+  "name": "REBEL Cast",
+  "publisher": "Dr Salim Rezaie",
+  "focus": "Evidence-based evaluation of emergency medicine literature",
+  "region": "US",
+  "site": "https://rebelem.com",
+  "art": "data/podcasts/art/rebel-cast.jpg",
+  "episodes": 51,
+  "latest": "2026-12-07",
+  "updated": "2026-12-08"
+ },
+ {
   "id": "sgem",
   "name": "The Skeptics' Guide to EM",
   "publisher": "Dr Ken Milne",
@@ -166,18 +178,6 @@
   "episodes": 80,
   "latest": "2026-11-04",
   "updated": "2026-11-04"
- },
- {
-  "id": "rebel-cast",
-  "name": "REBEL Cast",
-  "publisher": "Dr Salim Rezaie",
-  "focus": "Evidence-based evaluation of emergency medicine literature",
-  "region": "US",
-  "site": "https://rebelem.com",
-  "art": "data/podcasts/art/rebel-cast.jpg",
-  "episodes": 50,
-  "latest": "2026-11-02",
-  "updated": "2026-11-21"
  },
  {
   "id": "av-clinical-conversations",
