@@ -3,6 +3,15 @@
  "posts": [
   {
    "date": "2026-12-08",
+   "hook": "AP pad position, not current, predicts ROSC · from the archive",
+   "permalink": "https://www.instagram.com/p/DgreLBiE8Fz/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-08.jpg",
+   "papers": [
+    "41856454"
+   ]
+  },
+  {
+   "date": "2026-12-08",
    "type": "reel",
    "key": "2026-12-08-reel",
    "hook": "Suspected sepsis. Fluids going up. How much is enough?",
@@ -297,17 +306,6 @@
     "43019610",
     "10.1186/s13049-026-01730-1",
     "43021062"
-   ]
-  },
-  {
-   "date": "2026-11-13",
-   "hook": "One in ten severe trauma patients has a normal GCS",
-   "permalink": "https://www.instagram.com/p/DfrGU-vk1bn/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-11-13.jpg",
-   "papers": [
-    "10.1186/s12873-026-01842-y",
-    "43018417",
-    "43017117"
    ]
   }
  ]

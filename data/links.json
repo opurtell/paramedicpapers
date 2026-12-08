@@ -1,22 +1,16 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "latest": [
   {
-   "key": "doi-10-1186-s13049-026-01733-y",
-   "title": "Videolaryngoscopy ahead in prehospital intubation",
-   "topic": "Airway & ventilation",
-   "finding": "First-pass success 86.6% with video vs 78.8% with direct laryngoscopy; grade 1 views 68.8% vs 59.9%; the first-pass advantage held in cardiac arrest (85.3% vs 73.2%)"
-  },
-  {
-   "key": "43140390",
-   "title": "Older people's EMS experience review underway",
-   "topic": "Older people",
-   "finding": "No results yet — five databases will be searched with CASP appraisal and GRADE-CERQual confidence assessment, shaped by a public patient involvement panel of older adults and carers"
+   "key": "41856454",
+   "title": "AP pad position, not current, predicts ROSC",
+   "topic": "Cardiac arrest",
+   "finding": "AP shocks delivered higher current (VC 19.6 A, DSED 19.2 A) than AL shocks (16.6 A) and DSED AL (17.3 A); AP pad position, but not delivered current, was independently associated with ROSC"
   }
  ],
  "episode": {
-  "date": "2026-12-07",
-  "title": "Videolaryngoscopy ahead in prehospital intubation · 7 Dec",
-  "page": "/episodes/2026-12-07/"
+  "date": "2026-12-08",
+  "title": "Mobile ECMO for major trauma: feasible, good survival · 8 Dec",
+  "page": "/episodes/2026-12-08/"
  }
 }
