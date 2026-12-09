@@ -1,5 +1,17 @@
 [
  {
+  "id": "st-emlyns",
+  "name": "St Emlyn's",
+  "publisher": "St Emlyn's",
+  "focus": "Emergency medicine evidence, education and critical appraisal",
+  "region": "UK",
+  "site": "https://www.stemlynspodcast.org",
+  "art": "data/podcasts/art/st-emlyns.jpg",
+  "episodes": 355,
+  "latest": "2026-12-08",
+  "updated": "2026-12-09"
+ },
+ {
   "id": "prehospital-care-podcast",
   "name": "Pre-Hospital Care Podcast",
   "publisher": "Eoin Walker",
@@ -190,18 +202,6 @@
   "episodes": 51,
   "latest": "2026-10-23",
   "updated": "2026-10-24"
- },
- {
-  "id": "st-emlyns",
-  "name": "St Emlyn's",
-  "publisher": "St Emlyn's",
-  "focus": "Emergency medicine evidence, education and critical appraisal",
-  "region": "UK",
-  "site": "https://www.stemlynspodcast.org",
-  "art": "data/podcasts/art/st-emlyns.jpg",
-  "episodes": 354,
-  "latest": "2026-10-17",
-  "updated": "2026-10-23"
  },
  {
   "id": "critical-care-reviews",
