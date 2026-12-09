@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "posts": [
+  {
+   "date": "2026-12-09",
+   "hook": "Paediatric trauma evidence skips the ambulance phase",
+   "permalink": "https://www.instagram.com/p/DguC-Bkk3C1/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-09.jpg",
+   "papers": [
+    "43150028"
+   ]
+  },
   {
    "date": "2026-12-08",
    "hook": "AP pad position, not current, predicts ROSC · from the archive",
@@ -294,18 +303,6 @@
     "43024742",
     "43030381",
     "43028628"
-   ]
-  },
-  {
-   "date": "2026-11-14",
-   "hook": "Does the tube help in traumatic cardiac arrest?",
-   "permalink": "https://www.instagram.com/p/DftrH6ak0KW/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-11-14.jpg",
-   "papers": [
-    "43019463",
-    "43019610",
-    "10.1186/s13049-026-01730-1",
-    "43021062"
    ]
   }
  ]

@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "latest": [
   {
-   "key": "41856454",
-   "title": "AP pad position, not current, predicts ROSC",
-   "topic": "Cardiac arrest",
-   "finding": "AP shocks delivered higher current (VC 19.6 A, DSED 19.2 A) than AL shocks (16.6 A) and DSED AL (17.3 A); AP pad position, but not delivered current, was independently associated with ROSC"
+   "key": "43150028",
+   "title": "Paediatric trauma evidence skips the ambulance phase",
+   "topic": "Paediatrics",
+   "finding": "Road traffic injury dominated severe-care and registry populations while falls and burns featured in general ED and home-injury cohorts; meta-analysis was rejected because mechanisms and denominators were not comparable across reports"
   }
  ],
  "episode": {
-  "date": "2026-12-08",
-  "title": "Mobile ECMO for major trauma: feasible, good survival · 8 Dec",
-  "page": "/episodes/2026-12-08/"
+  "date": "2026-12-09",
+  "title": "Many neuro emergencies missed in 'found down' patients · 9 Dec",
+  "page": "/episodes/2026-12-09/"
  }
 }
