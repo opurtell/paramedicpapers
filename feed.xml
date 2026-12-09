@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <podcast:guid>09fa3693-e2ac-527c-9d1c-f68df149b888</podcast:guid>
     <item>
+      <title>Who might qualify for initial DSED in OHCA · 10 Dec</title>
+      <link>https://paramedicpapers.com/episodes/2026-12-10/</link>
+      <description>4 papers: Who might qualify for initial DSED in OHCA; REDPEN score flags penetrating-trauma bleeding; Paediatric early warning scores: patchy prehospital evidence; Breathing-verification tool no faster to compressions</description>
+      <content:encoded><![CDATA[<p>4 papers: Who might qualify for initial DSED in OHCA; REDPEN score flags penetrating-trauma bleeding; Paediatric early warning scores: patchy prehospital evidence; Breathing-verification tool no faster to compressions</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1186/s12873-026-01787-2">Who might qualify for initial DSED in OHCA <em>(BMC Emergency Medicine)</em></a></li><li><a href="https://doi.org/10.1007/s00068-026-03401-3">REDPEN score flags penetrating-trauma bleeding <em>(European Journal of Trauma and Emergency Surgery)</em></a></li><li><a href="https://doi.org/10.1080/10903127.2026.2775520">Paediatric early warning scores: patchy prehospital evidence <em>(Prehospital Emergency Care)</em></a></li><li><a href="https://doi.org/10.1080/10903127.2026.2774325">Breathing-verification tool no faster to compressions <em>(Prehospital Emergency Care)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-12-10/">Show notes and transcript</a></p>]]></content:encoded>
+      <pubDate>Thu, 10 Dec 2026 05:35:37 +1100</pubDate>
+      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-12-10.mp3</guid>
+      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-12-10.mp3" length="1178444" type="audio/mpeg"/>
+      <itunes:duration>294</itunes:duration>
+      <itunes:summary>4 papers: Who might qualify for initial DSED in OHCA; REDPEN score flags penetrating-trauma bleeding; Paediatric early warning scores: patchy prehospital evidence; Breathing-verification tool no faster to compressions</itunes:summary>
+      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-12-10.txt" type="text/plain" language="en-au"/>
+    </item>
+    <item>
       <title>Many neuro emergencies missed in 'found down' patients · 9 Dec</title>
       <link>https://paramedicpapers.com/episodes/2026-12-09/</link>
       <description>2 papers: Many neuro emergencies missed in 'found down' patients; Paediatric trauma evidence skips the ambulance phase</description>
@@ -429,20 +443,6 @@
       <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-11.txt" type="text/plain" language="en-au"/>
-    </item>
-    <item>
-      <title>Paramedic Papers Daily — 10 November 2026</title>
-      <link>https://paramedicpapers.com/episodes/2026-11-10/</link>
-      <description>3 papers: Prehospital ECPR linked to doubled arrest survival; Big community arrest programme didn't change survival; Intubation linked to more ROSC in OHCA registry</description>
-      <content:encoded><![CDATA[<p>3 papers: Prehospital ECPR linked to doubled arrest survival; Big community arrest programme didn't change survival; Intubation linked to more ROSC in OHCA registry</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1056/NEJMoa2602919">Prehospital ECPR linked to doubled arrest survival <em>(The New England Journal of Medicine)</em></a></li><li><a href="https://doi.org/10.1056/NEJMoa2612757">Big community arrest programme didn't change survival <em>(The New England Journal of Medicine)</em></a></li><li><a href="https://doi.org/10.1186/s12873-026-01718-1">Intubation linked to more ROSC in OHCA registry <em>(BMC Emergency Medicine)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-11-10/">Show notes and transcript</a></p>]]></content:encoded>
-      <pubDate>Tue, 10 Nov 2026 07:32:18 +1100</pubDate>
-      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-11-10.mp3</guid>
-      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-11-10.mp3" length="869228" type="audio/mpeg"/>
-      <itunes:duration>217</itunes:duration>
-      <itunes:summary>3 papers: Prehospital ECPR linked to doubled arrest survival; Big community arrest programme didn't change survival; Intubation linked to more ROSC in OHCA registry</itunes:summary>
-      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-10.txt" type="text/plain" language="en-au"/>
     </item>
   </channel>
 </rss>
