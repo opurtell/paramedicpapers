@@ -1,5 +1,29 @@
 [
  {
+  "id": "sydney-hems",
+  "name": "Greater Sydney Area HEMS",
+  "publisher": "NSW Ambulance Aeromedical",
+  "focus": "Retrieval and prehospital medicine case debriefs",
+  "region": "AU",
+  "site": "https://samuelbulford.podbean.com",
+  "art": "data/podcasts/art/sydney-hems.jpg",
+  "episodes": 35,
+  "latest": "2026-12-09",
+  "updated": "2026-12-10"
+ },
+ {
+  "id": "ecritcare",
+  "name": "eCritCare",
+  "publisher": "Dr Swapnil Pawar & Dr Jose Chacko",
+  "focus": "Critical care trials and evidence, one topic per episode",
+  "region": "AU",
+  "site": "http://ecritcarepodcast.libsyn.com/website",
+  "art": "data/podcasts/art/ecritcare.jpg",
+  "episodes": 111,
+  "latest": "2026-12-09",
+  "updated": "2026-12-10"
+ },
+ {
   "id": "st-emlyns",
   "name": "St Emlyn's",
   "publisher": "St Emlyn's",
@@ -58,18 +82,6 @@
   "episodes": 297,
   "latest": "2026-12-04",
   "updated": "2026-12-05"
- },
- {
-  "id": "ecritcare",
-  "name": "eCritCare",
-  "publisher": "Dr Swapnil Pawar & Dr Jose Chacko",
-  "focus": "Critical care trials and evidence, one topic per episode",
-  "region": "AU",
-  "site": "http://ecritcarepodcast.libsyn.com/website",
-  "art": "data/podcasts/art/ecritcare.jpg",
-  "episodes": 110,
-  "latest": "2026-12-02",
-  "updated": "2026-12-03"
  },
  {
   "id": "ems-20-20",
@@ -154,18 +166,6 @@
   "episodes": 102,
   "latest": "2026-11-24",
   "updated": "2026-11-25"
- },
- {
-  "id": "sydney-hems",
-  "name": "Greater Sydney Area HEMS",
-  "publisher": "NSW Ambulance Aeromedical",
-  "focus": "Retrieval and prehospital medicine case debriefs",
-  "region": "AU",
-  "site": "https://samuelbulford.podbean.com",
-  "art": "data/podcasts/art/sydney-hems.jpg",
-  "episodes": 34,
-  "latest": "2026-11-11",
-  "updated": "2026-11-11"
  },
  {
   "id": "out-local",
