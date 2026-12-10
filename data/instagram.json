@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "posts": [
+  {
+   "date": "2026-12-10",
+   "type": "reel",
+   "key": "2026-12-10-reel",
+   "hook": "STEMI on the monitor. MICA attends. More drugs, longer on scene. Better outcomes?",
+   "permalink": "https://www.instagram.com/reel/Dgv-imUsYEb/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-10-reel.jpg",
+   "papers": [
+    "43132148"
+   ]
+  },
   {
    "date": "2026-12-09",
    "hook": "Paediatric trauma evidence skips the ambulance phase",
@@ -291,18 +302,6 @@
    "cover": "https://social.paramedicpapers.com/covers/2026-11-16.jpg",
    "papers": [
     "43031846"
-   ]
-  },
-  {
-   "date": "2026-11-15",
-   "hook": "Numbers for when on-scene ROSC stops happening · 4 new studies",
-   "permalink": "https://www.instagram.com/p/DfwP7HJk2ZD/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-11-15.jpg",
-   "papers": [
-    "43030628",
-    "43024742",
-    "43030381",
-    "43028628"
    ]
   }
  ]
