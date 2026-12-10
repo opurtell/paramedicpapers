@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "latest": [
   {
-   "key": "43150028",
-   "title": "Paediatric trauma evidence skips the ambulance phase",
-   "topic": "Paediatrics",
-   "finding": "Road traffic injury dominated severe-care and registry populations while falls and burns featured in general ED and home-injury cohorts; meta-analysis was rejected because mechanisms and denominators were not comparable across reports"
+   "key": "43155578",
+   "title": "Who might qualify for initial DSED in OHCA",
+   "topic": "Cardiac arrest",
+   "finding": "4,591 patients (63%) received ≥2 shocks — about 574 a year; 42% survived the event and 28% survived to 30 days"
   }
  ],
  "episode": {
-  "date": "2026-12-09",
-  "title": "Many neuro emergencies missed in 'found down' patients · 9 Dec",
-  "page": "/episodes/2026-12-09/"
+  "date": "2026-12-10",
+  "title": "Who might qualify for initial DSED in OHCA · 10 Dec",
+  "page": "/episodes/2026-12-10/"
  }
 }
