@@ -1,8 +1,29 @@
 {
-  "lastUpdated": "2026-12-09T18:20:58Z",
-  "lastUpdatedSydney": "2026-12-10 05:20 AEDT",
-  "lastUpdatedDate": "2026-12-10",
+  "lastUpdated": "2026-12-10T18:20:58Z",
+  "lastUpdatedSydney": "2026-12-11 05:20 AEDT",
+  "lastUpdatedDate": "2026-12-11",
   "featuredPapers": [
+    {
+      "id": "10.1016/j.resplu.2026.101580",
+      "title": "Effect of Compressor Position on Infant Chest Compression Quality and Compressor Fatigue: A Randomized Non-Inferiority Manikin Trial",
+      "journal": "Resuscitation Plus",
+      "date": "2026-12-11",
+      "pmid": "",
+      "doi": "10.1016/j.resplu.2026.101580",
+      "summary": "A US randomised non-inferiority manikin trial of 206 healthcare providers performing two-thumb infant compressions found head-of-infant position produced the highest-quality compressions (47.1% high-quality versus 35.1% from the side and 37.8% from the foot), with side and foot failing non-inferiority and causing earlier fatigue.",
+      "relevance": "🟢 High — Infant CPR technique is standard across Australian services and two-thumb compressions from the head is what most teaching already favours — this backs it with fatigue data that applies at any cot side, ambulance included.",
+      "featuredReason": "Infant CPR technique is standard across Australian services and two-thumb compressions from the head is what most teaching already favours — this backs it with fatigue data that applies at any cot side, ambulance included.",
+      "pubDate": "2026-12",
+      "topic": "Paediatrics",
+      "studyType": "RCT",
+      "design": "Randomised non-inferiority repeated-measures manikin trial",
+      "n": "206 healthcare providers, three compressor positions",
+      "finding": "Head position achieved 47.1% high-quality compressions versus 35.1% (side) and 37.8% (foot); side and foot missed the 10% non-inferiority margin, with recoil the main driver and fatigue greatest from the side (quit hazard ratio 2.00)",
+      "caveat": "Manikin trial with healthcare providers, mostly NICU context — real infants and ambulance ergonomics may differ",
+      "bottomLine": "Supports current practice",
+      "shortTitle": "Infant CPR: compressing from the head wins",
+      "learningGoal": "Strengthen my technique for infant chest compressions by understanding how compressor position affects compression quality and fatigue."
+    },
     {
       "id": "43153570",
       "title": "Early warning scores in the prehospital setting to predict pediatric patient admission to hospital, ICU or mortality: A systematic review",
@@ -86,27 +107,6 @@
       "bottomLine": "Supports current practice",
       "shortTitle": "Liberal ambulance fluids did not reduce sepsis mortality",
       "learningGoal": "Weigh the benefits and harms of liberal prehospital fluid boluses for suspected sepsis before intravenous access and antibiotics."
-    },
-    {
-      "id": "10.1016/j.resuscitation.2026.111358",
-      "title": "Association Between Capnographic Changes During Pulse Checks of Varying Durations and Clinical Outcomes During Cardiopulmonary Resuscitation: A Multicenter Study From Türkiye (CaPTuRe)",
-      "journal": "Resuscitation",
-      "date": "2026-10-22",
-      "pmid": "",
-      "doi": "10.1016/j.resuscitation.2026.111358",
-      "summary": "A 252-patient quasi-randomised multicentre study in Türkiye found pulse checks completed within 5 seconds were associated with roughly double the ROSC rate of checks lasting 6–10 seconds (36.3% vs 19.5%, OR 2.39), alongside better capnographic dynamics.",
-      "relevance": "🟢 High — Pulse-check duration is something every rescuer on every arrest controls, wherever they work, and capnography-guided CPR quality is standard monitoring practice.",
-      "featuredReason": "Pulse-check duration is something every rescuer on every arrest controls, wherever they work, and capnography-guided CPR quality is standard monitoring practice.",
-      "pubDate": "2026-10",
-      "topic": "Cardiac arrest",
-      "studyType": "Other",
-      "design": "Multicentre prospective quasi-randomised controlled study",
-      "n": "252 cardiac arrest patients (124 with ≤5-second checks, 128 with 6–10-second checks)",
-      "finding": "Shorter pulse checks were linked to higher ROSC (36.3% vs 19.5%; OR 2.39, 95% CI 1.35–4.24) and more favourable ETCO2 loss and recovery patterns",
-      "caveat": "Quasi-randomised, not truly randomised, so healthier arrests may have had quicker checks; the abstract doesn't say whether arrests were in or out of hospital",
-      "bottomLine": "Hypothesis-generating",
-      "shortTitle": "Shorter pulse checks linked to more ROSC",
-      "learningGoal": "Improve my technique for keeping pulse checks brief during cardiac arrest resuscitation while interpreting capnography trends."
     }
   ],
   "funFacts": [
@@ -1021,152 +1021,217 @@
   ],
   "funFact": {
     "category": "weird",
-    "fact": "In medieval Europe, wound treatment sometimes involved applying mouldy bread. This wasn't entirely crazy — some bread moulds produce antibiotics. They had no idea why it sometimes worked, but they were onto something."
+    "fact": "There's a condition called auto-brewery syndrome where gut fungi ferment carbohydrates into ethanol. People with it can get genuinely drunk just from eating carbs. They blow positive on breathalysers without touching a drop."
   },
   "tldr": {
-    "date": "2026-12-10",
-    "paperCount": 17,
-    "summary": "Resuscitation leads today: a Norwegian registry sizes the initial-DSED candidate population at roughly 574 patients a year and a French registry derives the REDPEN score for penetrating-trauma bleeding, while early warning scores again underperform prehospital — for sepsis and for sick children.",
+    "date": "2026-12-11",
+    "paperCount": 7,
+    "summary": "An Australian-flavoured day: NSW modelling shows drone-delivered AEDs could reach cardiac arrest patients minutes sooner than road ambulances, and a Queensland ED cohort puts hard numbers on the e-scooter injury load — half drinking, one in five helmeted.",
     "highlights": [
       {
-        "id": "43155578",
-        "pmid": "43155578",
-        "doi": "10.1186/s12873-026-01787-2",
-        "title": "Who might qualify for initial DSED in OHCA",
-        "journal": "BMC Emergency Medicine",
-        "note": "4,591 patients (63%) received ≥2 shocks — about 574 a year; 42% survived the event and 28% survived to 30 days"
+        "id": "43160290",
+        "pmid": "43160290",
+        "doi": "10.1016/j.resuscitation.2026.111426",
+        "title": "Drone AEDs could shave minutes off rural response",
+        "journal": "Resuscitation",
+        "note": "Among residents reached at least 3 minutes sooner, mean time savings were 5.6–12.8 minutes; benefit was greatest in mountainous and coastal terrain and varied with dispatch strategy"
       },
       {
-        "id": "43147289",
-        "pmid": "43147289",
-        "doi": "10.1007/s00068-026-03401-3",
-        "title": "REDPEN score flags penetrating-trauma bleeding",
-        "journal": "European Journal of Trauma and Emergency Surgery",
-        "note": "AUC 0.80 derivation and 0.82 validation; at ≥2 points sensitivity 0.85, specificity 0.67, NPV 0.96; at ≥4 points specificity 0.98 and PPV 0.68"
-      },
-      {
-        "id": "43153570",
-        "pmid": "43153570",
-        "doi": "10.1080/10903127.2026.2775520",
-        "title": "Paediatric early warning scores: patchy prehospital evidence",
-        "journal": "Prehospital Emergency Care",
-        "note": "PEWS discriminated hospital admission poorly; decreased level of consciousness was associated with ICU admission (OR 9.35, 95% CI 7.79–11.22); SIPA predicted mortality better in 10–14-year-olds"
-      },
-      {
-        "id": "43148040",
-        "pmid": "43148040",
-        "doi": "10.1080/10903127.2026.2774325",
-        "title": "Breathing-verification tool no faster to compressions",
-        "journal": "Prehospital Emergency Care",
-        "note": "Tool used in 132 calls (58.9%); recognition similar (aOR 1.52, 95% CI 0.72–3.21); time to first compression 4.7 vs 3.9 minutes (aHR 0.89, 95% CI 0.65–1.22); recognition slower among tool calls (aHR 0.61)"
-      },
-      {
-        "id": "10.1186/s12873-026-01875-3",
-        "pmid": "",
-        "doi": "10.1186/s12873-026-01875-3",
-        "title": "Apartments delay cardiac arrest response",
-        "journal": "BMC Emergency Medicine",
-        "note": "Residential OHCA worse than public; vertical barriers associated with delayed patient contact and evacuation; interventions (transfer sheets, reducible stretchers with mechanical CPR) assessed only with CPR-quality surrogates, never survival"
-      },
-      {
-        "id": "10.62441/actainnovations.vi.4551",
-        "pmid": "",
-        "doi": "10.62441/actainnovations.vi.4551",
-        "title": "Where AMI time is lost before the hospital",
-        "journal": "Acta Innovations",
-        "note": "EMS system delays showed a robust independent mortality gradient; beyond two to three hours fibrinolytic efficacy declines sharply; prehospital 12-lead ECG, cath lab pre-activation and ED bypass were consistently associated with lower mortality"
-      },
-      {
-        "id": "10.1186/s13049-026-01741-y",
-        "pmid": "",
-        "doi": "10.1186/s13049-026-01741-y",
-        "title": "The words callers use when the heart has stopped",
-        "journal": "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
-        "note": "88% of OHCAs recognised from the call; 'can't feel airstream' OR 4.53, 'does not breathe' OR 4.70, 'cannot be wakened' OR 2.88 for true OHCA"
-      },
-      {
-        "id": "10.1186/s12873-026-01878-0",
-        "pmid": "",
-        "doi": "10.1186/s12873-026-01878-0",
-        "title": "OHCA pathway bundle tied to more ROSC in China",
-        "journal": "BMC Emergency Medicine",
-        "note": "Call-to-dispatch 74.5→60.5 s; scene time 872→742 s; bystander CPR 40.0%→54.97%; prehospital ROSC 8.15%→12.37% (P=0.015)"
-      },
-      {
-        "id": "43158044",
-        "pmid": "43158044",
-        "doi": "10.1017/s1049023x26109273",
-        "title": "Early warning scores miss sepsis early",
-        "journal": "Prehospital and Disaster Medicine",
-        "note": "Prehospital AUROC 0.52–0.61 for sepsis diagnosis and initial ED 0.50–0.68 across NEWS2, MEWS, PRESEP, qSOFA and lactate qSOFA; sepsis was associated with 37.2% ICU admission and 22.6% 30-day mortality"
-      },
-      {
-        "id": "43158144",
-        "pmid": "43158144",
-        "doi": "10.1161/jaha.126.053959",
-        "title": "Severity-based stroke triage sharpened destination choices",
-        "journal": "Journal of the American Heart Association",
-        "note": "Optimal destination 66.2%→73.2% (P=0.039); bypass 33.3%→24.4%; CT within 60 min aOR 1.9 (95% CI 1.3–2.6); thrombolysis aOR 2.3 (1.2–4.5); EMS-to-needle ≤90 min aOR 3.7 (1.6–8.6)"
-      },
-      {
-        "id": "10.1111/1742-6723.70413",
-        "pmid": "",
-        "doi": "10.1111/1742-6723.70413",
-        "title": "Restraint and sedation tied to rhabdomyolysis in toxicity",
+        "id": "43162221",
+        "pmid": "43162221",
+        "doi": "10.1111/1742-6723.70404",
+        "title": "E-scooter trauma: half drinking, few helmeted",
         "journal": "Emergency Medicine Australasia",
-        "note": "1,035 (22%) had behavioural intervention; methamphetamine detected more often with intervention (73% vs 69%, OR 1.26, 95% CI 1.08–1.47); rhabdomyolysis 6% vs 3% (OR 1.81, 95% CI 1.32–2.50); median two sedative agents among 831 parenterally sedated"
+        "note": "40% arrived by ambulance; alcohol documented in 51%, helmet use in 19%; 22% hospitalised, 14% required surgery, direct hospital costs of $2.5 million"
       },
       {
-        "id": "43155294",
-        "pmid": "43155294",
-        "doi": "10.1007/s13760-026-03258-8",
-        "title": "Mobile stroke units: better outcomes, no mortality shift",
-        "journal": "Acta Neurologica Belgica",
-        "note": "Functional independence OR 1.27 (95% CI 1.13–1.42); thrombolysis OR 1.67 (1.11–2.49); dispatch-to-needle −32.24 minutes; golden-hour IVT OR 7.05 (3.50–14.18); mortality no different"
-      },
-      {
-        "id": "43155968",
-        "pmid": "43155968",
-        "doi": "10.1177/09697330261515061",
-        "title": "Resuscitation autonomy depends on retrievability",
-        "journal": "Nursing Ethics",
-        "note": "Three defining attributes (anticipatory volition, relational constitution, epistemic verifiability); only four of 26 sources assessed whether documented preferences were available and none measured retrieval time"
-      },
-      {
-        "id": "43149334",
-        "pmid": "43149334",
-        "doi": "10.1136/bmjopen-2026-128900",
-        "title": "Mapping ambulance–primary care collaboration models",
-        "journal": "BMJ Open",
-        "note": "Five non-mutually exclusive collaboration categories identified; reported outcomes sparse; research gaps dominate"
-      },
-      {
-        "id": "43148030",
-        "pmid": "43148030",
-        "doi": "10.1080/10903127.2026.2773050",
-        "title": "How much soft drink equals an oral glucose dose",
-        "journal": "Prehospital Emergency Care",
-        "note": "25 g glucose required 420 mL (Super Chill Cola) to 632 mL (Dr Pepper) among soft drinks and 348 mL (Welch's Passion Fruit) to 1360 mL (Ocean Spray Light Cranberry) among juices"
-      },
-      {
-        "id": "43148028",
-        "pmid": "43148028",
-        "doi": "10.1080/10903127.2026.2765890",
-        "title": "Where AI fits in paramedic education",
-        "journal": "Prehospital Emergency Care",
-        "note": "Four proposed AI domains: scenario variation for prehospital simulation, structured debriefing, adaptive oral and practical exam preparation, and educator-side preparation; AI translation and pill identification reframed as teaching prompts rather than field tools"
-      },
-      {
-        "id": "10.1016/j.resplu.2026.101578",
+        "id": "10.1016/j.resplu.2026.101580",
         "pmid": "",
-        "doi": "10.1016/j.resplu.2026.101578",
-        "title": "Students teaching BLS improved pupils' skills",
+        "doi": "10.1016/j.resplu.2026.101580",
+        "title": "Infant CPR: compressing from the head wins",
         "journal": "Resuscitation Plus",
-        "note": "All eight self-efficacy items, nine of 10 knowledge items and all five compression-quality criteria improved post-class (all p<0.01)"
+        "note": "Head position achieved 47.1% high-quality compressions versus 35.1% (side) and 37.8% (foot); side and foot missed the 10% non-inferiority margin, with recoil the main driver and fatigue greatest from the side (quit hazard ratio 2.00)"
+      },
+      {
+        "id": "43159089",
+        "pmid": "43159089",
+        "doi": "10.1001/jamanetworkopen.2026.48045",
+        "title": "AED awareness up, willingness to act flat",
+        "journal": "JAMA Network Open",
+        "note": "AED awareness rose from 42.6% to 69.9%; confidence in recognising an AED and familiarity with its operation improved, but primary-analysis willingness to perform CPR (difference −1.3 pp) or use an AED (difference 0.1 pp) was unchanged"
+      },
+      {
+        "id": "43164521",
+        "pmid": "43164521",
+        "doi": "10.1111/dar.70306",
+        "title": "Ambulance data valued for alcohol-harm planning",
+        "journal": "Drug and Alcohol Review",
+        "note": "Four data-need categories emerged: addressing alcohol harms including co-occurring issues, localised geographic data, demographic disaggregation, and alignment with state/national bodies"
+      },
+      {
+        "id": "43159343",
+        "pmid": "43159343",
+        "doi": "10.2196/112371",
+        "title": "LLMs extract structured data from EMS records",
+        "journal": "JMIR Medical Informatics",
+        "note": "Micro accuracy was 89.2% for Gemini 2.5 Pro, 84.2% for Claude Opus 4.6 and 80.0% for Qwen2.5-VL 32B, with accuracy highest for numeric fields"
+      },
+      {
+        "id": "43159222",
+        "pmid": "43159222",
+        "doi": "10.1093/jalm/jfag191",
+        "title": "Portable NT-proBNP passes analytical testing",
+        "journal": "The Journal of Applied Laboratory Medicine",
+        "note": "POC versus laboratory plasma showed slope 0.774, r = 0.987; total CV was 7.7% at 497 ng/L and 6.6% at 3329 ng/L; whole-blood values ran slightly higher (slope 1.282)"
       }
     ]
   },
   "dailyUpdates": [
+    {
+      "date": "2026-12-11",
+      "papers": [
+        {
+          "id": "43160290",
+          "title": "Spatial effects of drone delivery of automated external defibrillators across urban, rural and regional contexts",
+          "journal": "Resuscitation",
+          "date": "2026-12-11",
+          "pmid": "43160290",
+          "doi": "10.1016/j.resuscitation.2026.111426",
+          "summary": "An Australian modelling study comparing drone versus road-ambulance AED delivery across five NSW regions found drones could reach some residents at least 3 minutes sooner, with mean time savings of 5.6–12.8 minutes and the biggest gains in mountainous and coastal terrain.",
+          "relevance": "🟢 High — Australian terrain, Australian road networks and real ambulance basing — the most directly applicable drone-AED modelling done here yet, and the terrain findings travel to any state with mountains or coastline.",
+          "pubDate": "2026-12",
+          "topic": "Cardiac arrest",
+          "studyType": "Modelling",
+          "design": "Geospatial modelling across five NSW regions",
+          "n": "Census resident populations of five NSW regions, two dispatch strategies",
+          "finding": "Among residents reached at least 3 minutes sooner, mean time savings were 5.6–12.8 minutes; benefit was greatest in mountainous and coastal terrain and varied with dispatch strategy",
+          "caveat": "A model using Census populations as potential patients and international drone specs — no actual flights, and coverage trades off against proportional benefit",
+          "bottomLine": "Hypothesis-generating",
+          "shortTitle": "Drone AEDs could shave minutes off rural response",
+          "learningGoal": "Weigh the potential role of drone-delivered AEDs in improving early defibrillation across urban and rural Australian terrain."
+        },
+        {
+          "id": "43162221",
+          "title": "Evaluating the Impact of E‐Scooter Introduction on Trauma‐Related Presentations to a Tertiary Emergency Department in Regional Queensland: A Single‐Site, Retrospective, Observational Cohort Study",
+          "journal": "Emergency Medicine Australasia",
+          "date": "2026-12-11",
+          "pmid": "43162221",
+          "doi": "10.1111/1742-6723.70404",
+          "summary": "A retrospective cohort of 467 e-scooter presentations to Townsville University Hospital ED over 24 months found 40% arrived by ambulance, with alcohol documented in 51%, helmets in only 19%, 22% hospitalised, 14% needing surgery and $2.5 million in direct hospital costs.",
+          "relevance": "🟢 High — Regional Queensland data on an injury stream Australian crews are meeting more often as share schemes spread beyond the capitals — useful for crew situational awareness and local injury-prevention advocacy.",
+          "pubDate": "2026-12",
+          "topic": "Trauma",
+          "studyType": "Cohort",
+          "design": "Retrospective single-site ED cohort",
+          "n": "467 e-scooter injury presentations over 24 months",
+          "finding": "40% arrived by ambulance; alcohol documented in 51%, helmet use in 19%; 22% hospitalised, 14% required surgery, direct hospital costs of $2.5 million",
+          "caveat": "Single regional ED, cases found by triage-note keyword search, and the study period overlapped COVID-era travel patterns",
+          "bottomLine": "Context only",
+          "shortTitle": "E-scooter trauma: half drinking, few helmeted",
+          "learningGoal": "Recognise the patterns of alcohol involvement and helmet non-use in e-scooter trauma presentations."
+        },
+        {
+          "id": "10.1016/j.resplu.2026.101580",
+          "title": "Effect of Compressor Position on Infant Chest Compression Quality and Compressor Fatigue: A Randomized Non-Inferiority Manikin Trial",
+          "journal": "Resuscitation Plus",
+          "date": "2026-12-11",
+          "pmid": "",
+          "doi": "10.1016/j.resplu.2026.101580",
+          "summary": "A US randomised non-inferiority manikin trial of 206 healthcare providers performing two-thumb infant compressions found head-of-infant position produced the highest-quality compressions (47.1% high-quality versus 35.1% from the side and 37.8% from the foot), with side and foot failing non-inferiority and causing earlier fatigue.",
+          "relevance": "🟢 High — Infant CPR technique is standard across Australian services and two-thumb compressions from the head is what most teaching already favours — this backs it with fatigue data that applies at any cot side, ambulance included.",
+          "pubDate": "2026-12",
+          "topic": "Paediatrics",
+          "studyType": "RCT",
+          "design": "Randomised non-inferiority repeated-measures manikin trial",
+          "n": "206 healthcare providers, three compressor positions",
+          "finding": "Head position achieved 47.1% high-quality compressions versus 35.1% (side) and 37.8% (foot); side and foot missed the 10% non-inferiority margin, with recoil the main driver and fatigue greatest from the side (quit hazard ratio 2.00)",
+          "caveat": "Manikin trial with healthcare providers, mostly NICU context — real infants and ambulance ergonomics may differ",
+          "bottomLine": "Supports current practice",
+          "shortTitle": "Infant CPR: compressing from the head wins",
+          "learningGoal": "Strengthen my technique for infant chest compressions by understanding how compressor position affects compression quality and fatigue."
+        },
+        {
+          "id": "43159089",
+          "title": "Public Awareness of and Willingness to Use Cardiopulmonary Resuscitation and Automated External Defibrillators",
+          "journal": "JAMA Network Open",
+          "date": "2026-12-11",
+          "pmid": "43159089",
+          "doi": "10.1001/jamanetworkopen.2026.48045",
+          "summary": "Two Taiwanese nationwide telephone surveys (2013 and 2021, 2156 adults) found AED awareness rose from 42.6% to 69.9% and confidence grew markedly, but reported willingness to actually perform CPR or use an AED was largely unchanged unless neutral answers were counted as reluctance.",
+          "relevance": "🟡 Medium — Awareness campaigns can lift knowledge without lifting willingness to act — a useful caution for bystander-CPR programs here, even though Taiwan's legal-protection and campaign context differs from Australia's.",
+          "pubDate": "2026-12-01",
+          "topic": "Cardiac arrest",
+          "studyType": "Cross-sectional",
+          "design": "Two nationwide cross-sectional telephone surveys",
+          "n": "2156 adults (1073 in 2013; 1083 in 2021)",
+          "finding": "AED awareness rose from 42.6% to 69.9%; confidence in recognising an AED and familiarity with its operation improved, but primary-analysis willingness to perform CPR (difference −1.3 pp) or use an AED (difference 0.1 pp) was unchanged",
+          "caveat": "Self-reported telephone survey with a landline frame in 2013, and willingness was sensitive to how neutral answers were classified",
+          "bottomLine": "Context only",
+          "shortTitle": "AED awareness up, willingness to act flat",
+          "learningGoal": "Recognise the community barriers that stop bystanders from starting CPR or using an AED despite growing awareness."
+        },
+        {
+          "id": "43164521",
+          "title": "What Data Do Local Communities Need to Tackle Alcohol-Related Harms and How Can Ambulance Data Play a Key Role?",
+          "journal": "Drug and Alcohol Review",
+          "date": "2026-12-11",
+          "pmid": "43164521",
+          "doi": "10.1111/dar.70306",
+          "summary": "A Melbourne co-design workshop with 10 local-government, AOD and service stakeholders found ambulance surveillance data (the National Ambulance Surveillance System) was seen as a key resource for local alcohol-harm planning, with needs grouped into data scope, location, demographics and culture.",
+          "relevance": "🟢 High — Australian ambulance data being used for municipal harm prevention — a reminder that the job log is a public-health asset, relevant anywhere ambulance data feeds local planning.",
+          "pubDate": "2027-01",
+          "topic": "Operations & systems",
+          "studyType": "Qualitative",
+          "design": "Co-design workshop with inductive content analysis",
+          "n": "10 stakeholders from local government, AOD research and service organisations",
+          "finding": "Four data-need categories emerged: addressing alcohol harms including co-occurring issues, localised geographic data, demographic disaggregation, and alignment with state/national bodies",
+          "caveat": "A single half-day workshop in Melbourne with 10 participants — perspectives, not measured impact",
+          "bottomLine": "Context only",
+          "shortTitle": "Ambulance data valued for alcohol-harm planning",
+          "learningGoal": "Understand how ambulance surveillance data can support community alcohol-harm prevention and local health planning."
+        },
+        {
+          "id": "43159343",
+          "title": "Structuring Paper-Based Japanese Emergency Medical Services Verification Records With Multimodal Large Language Models: Retrospective Evaluation Study",
+          "journal": "JMIR Medical Informatics",
+          "date": "2026-12-11",
+          "pmid": "43159343",
+          "doi": "10.2196/112371",
+          "summary": "A Japanese retrospective evaluation of 630 scanned paper EMS verification records found multimodal LLMs could extract structured data at 80–89% micro accuracy across 183 fields, with the best cloud models (Gemini 2.5 Pro 89.2%) still needing human verification on high-risk fields.",
+          "relevance": "🟡 Medium — Documentation burden and paper-to-data pipelines are the same problem here, though Australia's electronic case records give a different starting point than Japan's paper forms.",
+          "pubDate": "2026-12-09",
+          "topic": "Operations & systems",
+          "studyType": "Other",
+          "design": "Retrospective evaluation against physician-created reference standard",
+          "n": "630 scanned ambulance verification records, 115,290 document-field cells per model",
+          "finding": "Micro accuracy was 89.2% for Gemini 2.5 Pro, 84.2% for Claude Opus 4.6 and 80.0% for Qwen2.5-VL 32B, with accuracy highest for numeric fields",
+          "caveat": "Accuracy well short of clinical-grade, error profiles varied by field, and Japanese forms and fire-department workflows don't map one-to-one onto Australian systems",
+          "bottomLine": "Hypothesis-generating",
+          "shortTitle": "LLMs extract structured data from EMS records",
+          "learningGoal": "Understand the opportunities and risks of using large language models to structure paper patient care records in Australian ambulance practice."
+        },
+        {
+          "id": "43159222",
+          "title": "Analytical Evaluation of a Novel Point-of-Care Testing Device Designed for Assessment of N-Terminal pro-B-Type Natriuretic Peptide in Prehospital Settings",
+          "journal": "The Journal of Applied Laboratory Medicine",
+          "date": "2026-12-11",
+          "pmid": "43159222",
+          "doi": "10.1093/jalm/jfag191",
+          "summary": "A Swedish method-comparison study of 101 plasma samples plus 25 paired whole-blood samples found a portable point-of-care NT-proBNP assay correlated well with laboratory analysis (plasma r = 0.987, total CV 6.6–7.7%), supporting its analytical suitability for prehospital use.",
+          "relevance": "🟡 Medium — A prehospital cardiac-biomarker tool isn't something Australian ambulances carry — adoption would need a guideline change — but the analytical validation is a step towards dyspnoea triage on scene.",
+          "pubDate": "2026-12-09",
+          "topic": "Cardiac (non-arrest)",
+          "studyType": "Other",
+          "design": "Analytical method-comparison study",
+          "n": "101 plasma samples plus 25 paired plasma–whole-blood samples",
+          "finding": "POC versus laboratory plasma showed slope 0.774, r = 0.987; total CV was 7.7% at 497 ng/L and 6.6% at 3329 ng/L; whole-blood values ran slightly higher (slope 1.282)",
+          "caveat": "Analytical agreement only — ED samples, no clinical outcomes, and whole-blood agreement was weaker with a wide intercept",
+          "bottomLine": "Hypothesis-generating",
+          "shortTitle": "Portable NT-proBNP passes analytical testing",
+          "learningGoal": "Weigh the value of point-of-care natriuretic peptide testing in prehospital heart failure assessment and disposition decisions."
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "papers": [
@@ -5041,151 +5106,6 @@
           "learningGoal": "Understand how suffering, togetherness and on-scene space shape holistic caring in paramedic practice."
         }
       ]
-    },
-    {
-      "date": "2026-11-11",
-      "papers": [
-        {
-          "id": "43004811",
-          "title": "Prospective Observational Study Assessing Patient Characteristics, Management and Early Outcomes of Major Trauma Patients With Prehospital Shock. A preliminary report of the Sydney COAST study",
-          "journal": "Emergency Medicine Australasia",
-          "date": "2026-11-11",
-          "pmid": "43004811",
-          "doi": "10.1111/1742-6723.70388",
-          "summary": "An Australian prospective multicentre registry enrolled 257 adults with prehospital trauma shock over 12 months in Sydney, finding hypotension drove 90% of shock definitions, 53% received prehospital blood, and mortality was 4.7% at 4 hours and 21% at 30 days.",
-          "relevance": "🟡 Medium — Australian data, but the prehospital blood that half these patients got is limited to a few Australian services — the shock epidemiology travels nationally, the blood component doesn't yet",
-          "pubDate": "2026-11-09",
-          "topic": "Trauma",
-          "studyType": "Registry",
-          "design": "Prospective multicentre registry, first 12 months (prehospital medical teams)",
-          "n": "257 adults with prehospital trauma shock",
-          "finding": "Hypotension was the shock criterion in 90%; 53% received prehospital blood, 31% needed interventional haemorrhage control, 74% in-hospital transfusion; median ISS 27; mortality 4.7% at 4 hours, 9% at 24 hours, 21% at 30 days",
-          "caveat": "Preliminary descriptive report — no outcome comparisons, and not all shocked patients had haemorrhage",
-          "bottomLine": "Context only",
-          "shortTitle": "Sydney COAST registry: trauma shock first year",
-          "learningGoal": "Strengthen my recognition of occult shock in major trauma patients who are not yet hypotensive."
-        },
-        {
-          "id": "43007266",
-          "title": "Diagnostic accuracy of prehospital capillary high-sensitivity cardiac troponin I in patients with acute chest pain: the prospective multicenter VALIDATE study",
-          "journal": "European Journal of Emergency Medicine",
-          "date": "2026-11-11",
-          "pmid": "43007266",
-          "doi": "10.1097/mej.0000000000001391",
-          "summary": "A French prospective multicentre diagnostic accuracy study (VALIDATE) tested prehospital capillary high-sensitivity troponin I on a point-of-care device against NSTEMI at hospital discharge in adults with acute chest pain, with treating clinicians blinded to results.",
-          "relevance": "🟡 Medium — Point-of-care troponin isn't something Australian ambulances carry — adoption would need a guideline change — and the French systems that ran it are physician-staffed",
-          "pubDate": "2026-11-10",
-          "topic": "Cardiac (non-arrest)",
-          "studyType": "Cross-sectional",
-          "design": "Prospective multicentre diagnostic accuracy study, blinded index test (physician-staffed)",
-          "n": "Adults with acute chest pain across 4 French EMS systems and 10 mobile intensive care units",
-          "finding": "Diagnostic performance expressed as AUC with 95% CIs against predefined thresholds; the indexed abstract's main-results section carries no numbers",
-          "caveat": "Physician-staffed French setting and no numeric results in the indexed abstract",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "Roadside capillary troponin for chest pain",
-          "learningGoal": "Weigh the value of prehospital point-of-care troponin testing in my assessment of acute chest pain."
-        },
-        {
-          "id": "10.12968/jpar.2025.0119",
-          "title": "Out-of-hospital cardiac arrest: comparing interventions across the UK",
-          "journal": "Journal of Paramedic Practice",
-          "date": "2026-11-11",
-          "pmid": "",
-          "doi": "10.12968/jpar.2025.0119",
-          "summary": "A UK literature review of eight articles found bystander CPR rates increasing in England and Scotland while AED use in out-of-hospital cardiac arrest has shown little improvement, with demographics and socioeconomic factors shaping prehospital intervention rates.",
-          "relevance": "🟡 Medium — UK bystander-intervention data, but the CPR-up/AED-flat pattern is the same battle Australian OHCA registries describe",
-          "pubDate": "2026-11-02",
-          "topic": "Cardiac arrest",
-          "studyType": "Systematic review",
-          "design": "PRISMA-guided literature review",
-          "n": "8 peer-reviewed UK articles (544 screened)",
-          "finding": "Bystander CPR rates increased in England and Scotland; AED use in OHCA showed little improvement; intervention rates varied with demographics and socioeconomic factors",
-          "caveat": "Small review — eight articles spanning four UK health systems",
-          "bottomLine": "Context only",
-          "shortTitle": "UK bystander CPR up, AED use flat",
-          "learningGoal": "Understand the system and socioeconomic factors that shape bystander CPR and AED use in out-of-hospital cardiac arrest."
-        },
-        {
-          "id": "43007262",
-          "title": "FAST Performance Changes After a Training Sequence Including Augmented Reality Guidance Among Paramedic Students",
-          "journal": "Simulation in Healthcare",
-          "date": "2026-11-11",
-          "pmid": "43007262",
-          "doi": "10.1097/SIH.0000000000000982",
-          "summary": "A Japanese single-arm training study gave 18 undergraduate paramedic students a two-hour FAST course including augmented-reality-guided scans, and total examination time fell by a median 263.5 seconds with quality scores improving significantly.",
-          "relevance": "🟡 Medium — Point-of-care ultrasound is carried by several Australian services but not most, and this was a small student cohort with no control group",
-          "pubDate": "2026-11-09",
-          "topic": "Education & training",
-          "studyType": "Simulation",
-          "design": "Single-arm interventional training study, pre/post design",
-          "n": "18 undergraduate paramedic students",
-          "finding": "Median total FAST time fell 263.5 s (95% CI 177–352.5, P<0.001); Task-Specific Checklist and Global Rating Scale scores both improved (P<0.001); no time gain in the Douglas pouch view",
-          "caveat": "No parallel control group and a fixed scan sequence — the authors call the findings cautious",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "AR-guided FAST training sped up students",
-          "learningGoal": "Strengthen my FAST scanning technique, including the Douglas pouch view, when using point-of-care ultrasound in the field."
-        },
-        {
-          "id": "43003391",
-          "title": "Supply of Fibrinogen Concentrate Across Queensland Health",
-          "journal": "Emergency Medicine Australasia",
-          "date": "2026-11-11",
-          "pmid": "43003391",
-          "doi": "10.1111/1742-6723.70392",
-          "summary": "A ten-year Queensland Health supply analysis of 24,717 g of fibrinogen concentrate found 97% went to 54 hospitals and only 1% to ambulance services, while population-adjusted supply rose from 8.19 to 59.2 g per 100,000 between 2016 and 2025.",
-          "relevance": "🟡 Medium — Fibrinogen concentrate isn't carried by Australian ambulances, so this is supply-chain context for the bleeding debate rather than current practice",
-          "pubDate": "2026-11-09",
-          "topic": "Trauma",
-          "studyType": "Other",
-          "design": "Retrospective statewide supply analysis",
-          "n": "24,717 g of fibrinogen concentrate supplied across Queensland, 2016–2026",
-          "finding": "97.0% of supply went to 54 hospitals, 2.0% to retrieval services and 1.0% to ambulance services; 66.2% went to major trauma services and 92.9% to viscoelastic-assay-capable hospitals; population-adjusted supply rose from 8.19 to 59.2 g per 100,000 (2016–2025)",
-          "caveat": "Supply data only — no patient outcomes, no link to bleeding control or mortality",
-          "bottomLine": "Context only",
-          "shortTitle": "Fibrinogen concentrate supply grows in Queensland",
-          "learningGoal": "Understand the supply pathways and access barriers that shape prehospital availability of fibrinogen concentrate in Australia."
-        },
-        {
-          "id": "10.12968/jpar.2026.0027",
-          "title": "Interprofessional simulation in prehospital maternity care: learning from joint training",
-          "journal": "Journal of Paramedic Practice",
-          "date": "2026-11-11",
-          "pmid": "",
-          "doi": "10.12968/jpar.2026.0027",
-          "summary": "A UK peer-led interprofessional simulation put paramedic and midwifery students through prehospital maternity emergencies together, with students reporting better role clarity, confidence and shared decision-making.",
-          "relevance": "🟡 Medium — A UK student programme, but joint obstetric training with midwives speaks directly to how Australian paramedic courses could run the same low-frequency, high-risk scenarios",
-          "pubDate": "2026-11-02",
-          "topic": "Education & training",
-          "studyType": "Simulation",
-          "design": "Peer-led interprofessional simulation, reflective report",
-          "n": "Paramedic and midwifery students at one UK university (count not reported)",
-          "finding": "Students reported improved understanding of professional roles, increased confidence and better appreciation of collaborative decision-making; the student-led format fostered psychological safety",
-          "caveat": "Reflective practice report with no outcome measures",
-          "bottomLine": "Context only",
-          "shortTitle": "Paramedic and midwifery students train together",
-          "learningGoal": "Understand how interprofessional training with midwifery colleagues strengthens role clarity and shared decision-making in prehospital maternity emergencies."
-        },
-        {
-          "id": "43005089",
-          "title": "Emergency medical services personnel's work capability sets: associations with job demands, job resources, and flourishing at work",
-          "journal": "Frontiers in Psychology",
-          "date": "2026-11-11",
-          "pmid": "43005089",
-          "doi": "10.3389/fpsyg.2026.1909957",
-          "summary": "A South African cross-sectional survey of 197 EMS personnel found emotional demands were associated with lower work capability and flourishing, while autonomy and co-worker support — not job demands — distinguished the strongest capability group.",
-          "relevance": "🟡 Medium — South African EMS, but the demands-resources pattern echoes what Australian paramedic wellbeing studies keep finding",
-          "pubDate": "2026-10-26",
-          "topic": "Workforce & wellbeing",
-          "studyType": "Cross-sectional",
-          "design": "Cross-sectional survey with latent class analysis",
-          "n": "197 EMS personnel",
-          "finding": "Three capability sets emerged (weak 48%, constrained 30%, robust 22%); emotional demands correlated negatively with capability and flourishing, while autonomy and co-worker support differentiated the groups and job demands did not",
-          "caveat": "Cross-sectional self-report in one country — no causal claims possible",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "Autonomy and support, not workload, drive flourishing",
-          "learningGoal": "Recognise how autonomy and co-worker support shape my work capability and flourishing under emotionally demanding conditions."
-        }
-      ]
     }
   ],
   "weeklyTldr": {
@@ -5281,17 +5201,17 @@
   },
   "archive": {
     "url": "data/papers-archive.json",
-    "version": "2026-12-09T18:20:58Z",
-    "days": 118,
-    "papers": 648,
+    "version": "2026-12-10T18:20:58Z",
+    "days": 119,
+    "papers": 655,
     "from": "2026-04-21",
-    "to": "2026-11-10",
+    "to": "2026-11-11",
     "topics": {
       "Airway & ventilation": 28,
-      "Cardiac (non-arrest)": 21,
-      "Cardiac arrest": 181,
+      "Cardiac (non-arrest)": 22,
+      "Cardiac arrest": 182,
       "Education & preparedness": 1,
-      "Education & training": 36,
+      "Education & training": 38,
       "Mental health (patients)": 9,
       "Obstetrics": 8,
       "Older people": 5,
@@ -5303,8 +5223,8 @@
       "Sepsis & infection": 10,
       "Stroke & neuro": 24,
       "Toxicology": 15,
-      "Trauma": 83,
-      "Workforce & wellbeing": 29
+      "Trauma": 85,
+      "Workforce & wellbeing": 30
     }
   }
 }
