@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <podcast:guid>09fa3693-e2ac-527c-9d1c-f68df149b888</podcast:guid>
     <item>
+      <title>Post-ROSC anaesthesia and prehospital survival · 12 Dec</title>
+      <link>https://paramedicpapers.com/episodes/2026-12-12/</link>
+      <description>4 papers: Post-ROSC anaesthesia and prehospital survival; Recovery position instead of CPR: a training gap; Canada's prehospital STEMI pathways, mapped; Heat and the ambulance calls that spike</description>
+      <content:encoded><![CDATA[<p>4 papers: Post-ROSC anaesthesia and prehospital survival; Recovery position instead of CPR: a training gap; Canada's prehospital STEMI pathways, mapped; Heat and the ambulance calls that spike</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1016/j.accpm.2026.102015">Post-ROSC anaesthesia and prehospital survival <em>(Anaesthesia, Critical Care &amp; Pain Medicine)</em></a></li><li><a href="https://doi.org/10.1186/s12245-026-01458-w">Recovery position instead of CPR: a training gap <em>(International Journal of Emergency Medicine)</em></a></li><li><a href="https://doi.org/10.1007/s43678-026-01326-9">Canada's prehospital STEMI pathways, mapped <em>(Canadian Journal of Emergency Medicine)</em></a></li><li><a href="https://doi.org/10.1186/s12913-026-15611-x">Heat and the ambulance calls that spike <em>(BMC Health Services Research)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-12-12/">Show notes and transcript</a></p>]]></content:encoded>
+      <pubDate>Sat, 12 Dec 2026 05:32:50 +1100</pubDate>
+      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-12-12.mp3</guid>
+      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-12-12.mp3" length="1071692" type="audio/mpeg"/>
+      <itunes:duration>267</itunes:duration>
+      <itunes:summary>4 papers: Post-ROSC anaesthesia and prehospital survival; Recovery position instead of CPR: a training gap; Canada's prehospital STEMI pathways, mapped; Heat and the ambulance calls that spike</itunes:summary>
+      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-12-12.txt" type="text/plain" language="en-au"/>
+    </item>
+    <item>
       <title>Drone AEDs could shave minutes off rural response · 11 Dec</title>
       <link>https://paramedicpapers.com/episodes/2026-12-11/</link>
       <description>4 papers: Drone AEDs could shave minutes off rural response; E-scooter trauma: half drinking, few helmeted; Infant CPR: compressing from the head wins; AED awareness up, willingness to act flat</description>
@@ -429,20 +443,6 @@
       <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-13.txt" type="text/plain" language="en-au"/>
-    </item>
-    <item>
-      <title>Paramedic Papers Daily — 12 November 2026</title>
-      <link>https://paramedicpapers.com/episodes/2026-11-12/</link>
-      <description>4 papers: Whole blood in paediatric trauma: early program data; Risk scores sort survival odds in paediatric OHCA; Out-of-hospital RSI practice across South African services; How common are blood-borne infections in first responders</description>
-      <content:encoded><![CDATA[<p>4 papers: Whole blood in paediatric trauma: early program data; Risk scores sort survival odds in paediatric OHCA; Out-of-hospital RSI practice across South African services; How common are blood-borne infections in first responders</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1080/10903127.2026.2759767">Whole blood in paediatric trauma: early program data <em>(Prehospital Emergency Care)</em></a></li><li><a href="https://doi.org/10.1016/j.ajem.2026.10.040">Risk scores sort survival odds in paediatric OHCA <em>(The American Journal of Emergency Medicine)</em></a></li><li><a href="https://doi.org/10.1186/s12873-026-01845-9">Out-of-hospital RSI practice across South African services <em>(BMC Emergency Medicine)</em></a></li><li><a href="https://doi.org/10.1080/10903127.2026.2759763">How common are blood-borne infections in first responders <em>(Prehospital Emergency Care)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-11-12/">Show notes and transcript</a></p>]]></content:encoded>
-      <pubDate>Thu, 12 Nov 2026 07:33:05 +1100</pubDate>
-      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-11-12.mp3</guid>
-      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-11-12.mp3" length="1208780" type="audio/mpeg"/>
-      <itunes:duration>302</itunes:duration>
-      <itunes:summary>4 papers: Whole blood in paediatric trauma: early program data; Risk scores sort survival odds in paediatric OHCA; Out-of-hospital RSI practice across South African services; How common are blood-borne infections in first responders</itunes:summary>
-      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-12.txt" type="text/plain" language="en-au"/>
     </item>
   </channel>
 </rss>
