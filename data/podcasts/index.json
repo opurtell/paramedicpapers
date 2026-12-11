@@ -1,5 +1,17 @@
 [
  {
+  "id": "prehospital-care-podcast",
+  "name": "Pre-Hospital Care Podcast",
+  "publisher": "Eoin Walker",
+  "focus": "Prehospital clinical topics and recent evidence",
+  "region": "Ireland",
+  "site": "https://podcasters.spotify.com/pod/show/phcp",
+  "art": "data/podcasts/art/prehospital-care-podcast.jpg",
+  "episodes": 409,
+  "latest": "2026-12-10",
+  "updated": "2026-12-11"
+ },
+ {
   "id": "sydney-hems",
   "name": "Greater Sydney Area HEMS",
   "publisher": "NSW Ambulance Aeromedical",
@@ -34,18 +46,6 @@
   "episodes": 355,
   "latest": "2026-12-08",
   "updated": "2026-12-09"
- },
- {
-  "id": "prehospital-care-podcast",
-  "name": "Pre-Hospital Care Podcast",
-  "publisher": "Eoin Walker",
-  "focus": "Prehospital clinical topics and recent evidence",
-  "region": "Ireland",
-  "site": "https://podcasters.spotify.com/pod/show/phcp",
-  "art": "data/podcasts/art/prehospital-care-podcast.jpg",
-  "episodes": 408,
-  "latest": "2026-12-07",
-  "updated": "2026-12-07"
  },
  {
   "id": "rebel-cast",
