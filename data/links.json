@@ -1,16 +1,34 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "latest": [
   {
-   "key": "43155578",
-   "title": "Who might qualify for initial DSED in OHCA",
+   "key": "43160290",
+   "title": "Drone AEDs could shave minutes off rural response",
    "topic": "Cardiac arrest",
-   "finding": "4,591 patients (63%) received ≥2 shocks — about 574 a year; 42% survived the event and 28% survived to 30 days"
+   "finding": "Among residents reached at least 3 minutes sooner, mean time savings were 5.6–12.8 minutes; benefit was greatest in mountainous and coastal terrain and varied with dispatch strategy"
+  },
+  {
+   "key": "43162221",
+   "title": "E-scooter trauma: half drinking, few helmeted",
+   "topic": "Trauma",
+   "finding": "40% arrived by ambulance; alcohol documented in 51%, helmet use in 19%; 22% hospitalised, 14% required surgery, direct hospital costs of $2.5 million"
+  },
+  {
+   "key": "doi-10-1016-j-resplu-2026-101580",
+   "title": "Infant CPR: compressing from the head wins",
+   "topic": "Paediatrics",
+   "finding": "Head position achieved 47.1% high-quality compressions versus 35.1% (side) and 37.8% (foot); side and foot missed the 10% non-inferiority margin, with recoil the main driver and fatigue greatest from the side (quit hazard ratio 2.00)"
+  },
+  {
+   "key": "43159089",
+   "title": "AED awareness up, willingness to act flat",
+   "topic": "Cardiac arrest",
+   "finding": "AED awareness rose from 42.6% to 69.9%; confidence in recognising an AED and familiarity with its operation improved, but primary-analysis willingness to perform CPR (difference −1.3 pp) or use an AED (difference 0.1 pp) was unchanged"
   }
  ],
  "episode": {
-  "date": "2026-12-10",
-  "title": "Who might qualify for initial DSED in OHCA · 10 Dec",
-  "page": "/episodes/2026-12-10/"
+  "date": "2026-12-11",
+  "title": "Drone AEDs could shave minutes off rural response · 11 Dec",
+  "page": "/episodes/2026-12-11/"
  }
 }
