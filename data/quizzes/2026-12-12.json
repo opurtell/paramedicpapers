@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-12",
+ "span": "5 – 12 Dec 2026",
+ "created": "2026-12-12T00:01:45Z",
+ "est_minutes": 10,
+ "questions": [
+  {
+   "paper_id": "43152682",
+   "short_title": "Many neuro emergencies missed in 'found down' patients",
+   "topic": "Stroke & neuro",
+   "question": "In a cohort of patients transported for 'person down', which group of neurologic emergencies was missed most often by crews?",
+   "options": [
+    "All three were missed at similar rates",
+    "Seizures",
+    "Traumatic brain injury",
+    "Stroke"
+   ],
+   "answer": 3,
+   "explanation": "Stroke was missed in 37% of cases, compared with 24% of TBI and 21% of seizures. Keep in mind the outcome came from ED codes versus crew documentation, so some 'misses' may reflect paperwork rather than recognition failure."
+  },
+  {
+   "paper_id": "43160290",
+   "short_title": "Drone AEDs could shave minutes off rural response",
+   "topic": "Cardiac arrest",
+   "question": "In the drone AED modelling study, where was the benefit of drone delivery over road ambulance greatest?",
+   "options": [
+    "Dense urban centres with grid road networks",
+    "Flat inland farming regions",
+    "Areas close to major hospitals",
+    "Mountainous and coastal terrain"
+   ],
+   "answer": 3,
+   "explanation": "The biggest time savings appeared in mountainous and coastal terrain, where geography slows road response. It's a model only — no actual drone flights were flown, so results are hypothesis-generating."
+  },
+  {
+   "paper_id": "43162221",
+   "short_title": "E-scooter trauma: half drinking, few helmeted",
+   "topic": "Trauma",
+   "question": "In the e-scooter trauma study, which prehospital-relevant feature stood out among injured riders?",
+   "options": [
+    "Only 40% arrived by ambulance",
+    "Helmet use was documented in most patients",
+    "Over 60% needed surgery",
+    "Alcohol was documented in 51% of patients"
+   ],
+   "answer": 3,
+   "explanation": "Alcohol was documented in 51% of e-scooter injury presentations, which is why the authors call the burden preventable. Keep in mind it was a single regional ED using triage-note keyword searches, during COVID-era travel patterns, so it describes context rather than proving a trend."
+  },
+  {
+   "paper_id": "10.1016/j.resplu.2026.101580",
+   "short_title": "Infant CPR: compressing from the head wins",
+   "topic": "Paediatrics",
+   "question": "In the infant CPR manikin trial, what was the main reason side and foot positions fell short of the head position for compression quality?",
+   "options": [
+    "Compressor grip fatigue",
+    "Inconsistent compression depth",
+    "Poor chest recoil",
+    "Inadequate compression rate"
+   ],
+   "answer": 2,
+   "explanation": "Recoil was the principal driver of the quality gap, especially from the side. Keep in mind this was a manikin trial with healthcare providers in a neonatal context, so ambulance ergonomics and real infants may differ."
+  },
+  {
+   "paper_id": "43164521",
+   "short_title": "Ambulance data valued for alcohol-harm planning",
+   "topic": "Operations & systems",
+   "question": "In a co-design workshop exploring local alcohol-harm planning, stakeholders saw ambulance surveillance data as valuable mainly because of what feature?",
+   "options": [
+    "Its universal coverage of all drug and alcohol presentations nationwide",
+    "Its ability to replace the need for other local datasets",
+    "Its ability to predict which events will cause future harm",
+    "Its ability to pinpoint alcohol-related harms with fine geographic and temporal detail"
+   ],
+   "answer": 3,
+   "explanation": "Stakeholders valued the data's high temporal and geographic precision for locally relevant planning and advocacy. It was seen as one resource to combine with other datasets, and the finding comes from a single half-day workshop with 10 participants, not measured impact."
+  },
+  {
+   "paper_id": "43167601",
+   "short_title": "Recovery position instead of CPR: a training gap",
+   "topic": "Education & training",
+   "question": "According to the review, inappropriate recovery position use instead of CPR in out-of-hospital cardiac arrest was most frequent in which group?",
+   "options": [
+    "Rescuers with recent CPR training",
+    "Rescuers with no CPR training at all",
+    "Rescuers guided by dispatchers",
+    "Rescuers trained only in compression-only CPR"
+   ],
+   "answer": 0,
+   "explanation": "One study found recent training was paradoxically linked to more frequent recovery position use instead of CPR, likely because courses overemphasise it. The evidence comes from a narrative review, so this is hypothesis-generating rather than proven."
+  },
+  {
+   "paper_id": "43159012",
+   "short_title": "Canada's prehospital STEMI pathways, mapped",
+   "topic": "Cardiac (non-arrest)",
+   "question": "In a Canadian survey of prehospital STEMI services, what was the most commonly reported barrier to prehospital STEMI care?",
+   "options": [
+    "Catheterisation lab staffing",
+    "ECG transmission issues",
+    "Infrastructure support",
+    "Timing and availability of PCI staff"
+   ],
+   "answer": 1,
+   "explanation": "ECG transmission issues were the top barrier, reported by 56% of respondents, ahead of cath lab staffing at 46%. Keep in mind these are self-reported perceptions from services, not linked patient outcomes."
+  },
+  {
+   "paper_id": "43167821",
+   "short_title": "Heat and the ambulance calls that spike",
+   "topic": "Operations & systems",
+   "question": "Which diagnosis showed the strongest association with extreme heat in this study of ambulance demand?",
+   "options": [
+    "Syncope",
+    "Stroke",
+    "Hypertension",
+    "Dyspnoea"
+   ],
+   "answer": 2,
+   "explanation": "Hypertension calls had the highest odds ratio at 1.83. Keep in mind this came from two pre-pandemic years in one Chinese city, with diagnoses recorded at dispatch, so treat it as context rather than something to apply locally."
+  }
+ ]
+}
