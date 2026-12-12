@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "posts": [
+  {
+   "date": "2026-12-12",
+   "type": "reel",
+   "key": "2026-12-12-reel",
+   "hook": "Infant CPR: two thumbs, one baby. Does it matter where you kneel?",
+   "permalink": "https://www.instagram.com/reel/Dg1IIp1ijxC/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-12-reel.jpg",
+   "papers": [
+    "10.1016/j.resplu.2026.101580"
+   ]
+  },
   {
    "date": "2026-12-11",
    "hook": "Where a drone beats the ambulance to the defib",
@@ -296,15 +307,6 @@
     "43046131",
     "43044722",
     "43044058"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "hook": "Centralised call centres linked to leaner ambulance operations",
-   "permalink": "https://www.instagram.com/p/Df3-Rd5Ex50/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-11-18.jpg",
-   "papers": [
-    "43042206"
    ]
   }
  ]
