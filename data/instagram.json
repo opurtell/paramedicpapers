@@ -3,6 +3,18 @@
  "posts": [
   {
    "date": "2026-12-12",
+   "hook": "When the recovery position replaces CPR",
+   "permalink": "https://www.instagram.com/p/Dg1xX9rE1JJ/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-12.jpg",
+   "papers": [
+    "43167601",
+    "43166672",
+    "43159012",
+    "43167821"
+   ]
+  },
+  {
+   "date": "2026-12-12",
    "type": "reel",
    "key": "2026-12-12-reel",
    "hook": "Infant CPR: two thumbs, one baby. Does it matter where you kneel?",
@@ -296,17 +308,6 @@
    "cover": "https://social.paramedicpapers.com/covers/2026-11-20.jpg",
    "papers": [
     "43051254"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "hook": "Three big trials point the same way: earlier TXA, fewer deaths",
-   "permalink": "https://www.instagram.com/p/Df6jGBiExBi/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-11-19.jpg",
-   "papers": [
-    "43046131",
-    "43044722",
-    "43044058"
    ]
   }
  ]
