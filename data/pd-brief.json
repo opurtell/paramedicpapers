@@ -1,441 +1,91 @@
 {
- "date": "2026-12-08",
- "start": "2026-12-01",
- "span": "1 – 8 Dec 2026",
- "next": "2026-12-12",
- "subject": "PD brief 1 – 8 Dec 2026: 45 papers, 3 to dig into",
+ "date": "2026-12-12",
+ "start": "2026-12-05",
+ "span": "5 – 12 Dec 2026",
+ "next": "2026-12-16",
+ "subject": "PD brief 5 – 12 Dec 2026: 52 papers, 3 to dig into",
  "synthesis": {
-  "intro": "These 8 days leaned towards cardiac care and systems questions: STEMI bundles, bystander CPR and crewing models all featured, alongside a steady stream of workforce wellbeing and education work. Notable were two large observational datasets — a STEMI drug bundle registry and a videolaryngoscopy cohort — both supporting practice with high transferability to Australian settings.",
-  "discussion": "If complete bundle adherence matters more than who attends on a STEMI job, what is the smallest change your crew could make tomorrow to lift adherence — and what system barrier keeps getting in the way?",
+  "intro": "These 8 days leaned heavily towards cardiac arrest, stroke and systems-of-care: how patients are recognised, triaged and routed. A few papers challenge what we assume about tooling and training rather than adding another drug question.",
+  "discussion": "If scoring tools keep missing sepsis and a quarter of neuro emergencies hide behind a GCS of 13 or more, what is it that experienced crews actually notice that the tools don't capture?",
   "lessons": [
    {
-    "text": "A full prehospital STEMI drug bundle was associated with lower 30-day and long-term mortality in confirmed STEMI, but only about a third of suspected STEMI patients got the complete bundle — worth checking which bundle elements you most often miss on a busy job.",
+    "text": "A 'person down' job is more neurologically loaded than it looks — one large linked dataset found a neurologic emergency in 3.3% of these transports, and about a quarter went unrecognised by EMS, especially when GCS was 13–15.",
     "ids": [
-     "43117731"
+     "43152682"
     ]
    },
    {
-    "text": "A 4,005-patient cohort found videolaryngoscopy ahead on first-pass success, including in cardiac arrest — though crews chose their own device, so operator familiarity is part of the story.",
+    "text": "Bystander CPR continues to separate survivors from non-survivors — registry data again showed roughly double the survival with bystander CPR, and a narrative review flags that some trained bystanders put patients in the recovery position instead of starting compressions.",
+    "ids": [
+     "43134917",
+     "43167601"
+    ]
+   },
+   {
+    "text": "Prehospital stroke notification keeps paying off — a review of nine studies found door-to-needle reductions of 2 to 18 minutes, with direct ambulance-to-neurologist contact and smartphone preregistration performing best.",
+    "ids": [
+     "10.24911/ijmdc.51-1792681918"
+    ]
+   },
+   {
+    "text": "Videolaryngoscopy outperformed direct laryngoscopy for first-pass success in 4,005 prehospital intubations, including in cardiac arrest — though the crews chose their own device and worked in physician-staffed units, so the comparison isn't a randomised one.",
     "ids": [
      "10.1186/s13049-026-01733-y"
     ]
    },
    {
-    "text": "Bystander CPR rates in one registry rose from 14.1% to 30.3% over a decade, with survival more than doubling when bystanders started compressions — a reminder to coach early and persistently on unwitnessed arrests.",
+    "text": "For infant CPR, a manikin RCT found compressing from the head produced the highest proportion of high-quality compressions, with the side position fatiguing providers fastest — worth considering for cramped spaces like ambulance cots.",
     "ids": [
-     "43134917"
-    ]
-   },
-   {
-    "text": "A systematic review suggests women and racial or ethnic minority patients may be less likely to receive analgesia or opioids prehospital — a prompt to notice your own threshold next time you weigh up opioid administration.",
-    "ids": [
-     "10.12968/jpar.2025.0105"
-    ]
-   },
-   {
-    "text": "A third of OHCA survivors reported memories from their arrest, and those with near-death experiences reported higher spiritual needs — suggesting what we say around a resuscitation may matter to patients afterwards.",
-    "ids": [
-     "43129965"
+     "10.1016/j.resplu.2026.101580"
     ]
    }
   ],
   "deep_dives": [
    {
-    "topic": "STEMI care: bundles and specialist crews",
-    "why": "Two large linked-registry cohorts this period pull in opposite directions on who adds value in suspected STEMI — complete drug bundles were associated with lower mortality, while advanced-skill attendance showed no clear outcome benefit despite longer scene times. Together they raise real questions about what actually drives survival in your chest pain jobs.",
+    "topic": "Cardiac arrest recognition and early bystander action",
+    "why": "Recognition at both ends of the call — what the caller says and what bystanders then do — shapes everything downstream. Several papers this period suggest the weak link isn't willingness but training quality and language.",
     "ids": [
-     "43117731",
-     "43132148"
-    ],
-    "questions": [
-     "When did you last see a suspected STEMI job where the full drug bundle could not be completed, and what got in the way?",
-     "How do you weigh longer scene times and more interventions against the finding that specialist attendance was not associated with better outcomes?"
-    ],
-    "ideas": "Compare how the two registries defined and adjusted for illness severity, and consider where the bundle findings sit against your local guideline's chest pain pathway. Ask whether the graded mortality rise below 75% adherence reflects the drugs themselves or overall care quality."
-   },
-   {
-    "topic": "Cardiac arrest: crews, compressions and memory",
-    "why": "Cardiac arrest papers this period span crew composition, an unusual fatigue-sparing compression technique and patient recall of arrest. They cover the whole arc from starting access to what survivors remember, making it a rich single-theme session.",
-    "ids": [
+     "10.1186/s13049-026-01741-y",
      "43134917",
-     "43144367",
-     "10.1016/j.resplu.2026.101574",
-     "43129965"
+     "43167601"
     ],
     "questions": [
-     "How does your usual arrest crewing compare with the crew models in these studies, and does access timing look different on your jobs?",
-     "Would the finding that a third of survivors recall their arrest change anything about communication during a resuscitation?"
+     "Which phrases do you actually hear from callers on arrest jobs, and do they match the high-yield descriptors identified in the Finnish cohort?",
+     "Have you arrived to find a 'trained' bystander using the recovery position instead of CPR, and how did you coach them in the moment?"
     ],
-    "ideas": "Consider whether the Taiwanese vascular access findings transfer to a two-crew Australian response, given the study itself flags the crewing difference. Ask whether a simulation study with short two-minute cycles and lower complete recoil is enough to question standard manual compressions."
+    "ideas": "Compare the caller phrases flagged in the Finnish data against your local call-taking script, and consider how your own first words on scene steer a hesitant bystander towards compressions."
    },
    {
-    "topic": "Stroke pathways beyond the primary survey",
-    "why": "Three stroke papers this period converge on one message: the main treatment gap sits upstream of EMS triage, in patient presentation and system notification. That reframes where prehospital effort can actually move outcomes.",
+    "topic": "Stroke pathways and destination decisions",
+    "why": "Three papers this period address the stretch from call to needle: structured triage, severity-based destination decisions and notification systems. Together they suggest destination and communication choices rival drug timing.",
     "ids": [
-     "10.1155/ane/9135736",
      "10.24911/ijmdc.51-1792681918",
-     "10.53713/nhsj.v6i4.724"
+     "43158144",
+     "10.1186/s13049-026-01709-y"
     ],
     "questions": [
-     "Which patients in your catchment are most likely to present outside the treatment window, and what could shift that?",
-     "How does your prehospital stroke notification reach the receiving team, and could direct-to-specialist communication work in your system?"
+     "How does your local guideline route severe versus less severe suspected stroke, and does it match the bypass patterns that improved CT and thrombolysis rates in the quasi-experimental study?",
+     "Structured call triage cut undertriage overall yet still showed case-level underprioritisation — where do you see that risk in your own triage of stroke calls?"
     ],
-    "ideas": "Compare the Finnish cohort's reasons for no recanalization therapy against the door-to-needle gains from faster notification, and consider whether BE FAST's sensitivity and specificity figures match how your local guideline expects you to screen."
+    "ideas": "Compare the door-to-needle gains from direct notification with the destination improvements from severity-based triage, and consider which lever your system actually controls."
+   },
+   {
+    "topic": "When assessment tools don't find the sick patient",
+    "why": "Early warning scores underperformed for prehospital sepsis, PEWS discriminated admission poorly in children, and a quarter of neuro emergencies in 'found down' patients were missed despite documented impressions. This is worth an hour because it sits at the heart of clinical judgement versus scoring.",
+    "ids": [
+     "43158044",
+     "43153570",
+     "43152682"
+    ],
+    "questions": [
+     "When a low score and your gut disagree on a septic-appearing patient, which one wins in practice?",
+     "The 'found down' misses clustered at GCS 13–15 — what features make you escalate a seemingly awake patient found down?"
+    ],
+    "ideas": "Look at where each study drew its threshold for 'missed' versus your own threshold for transport or escalation, and consider whether decreased level of consciousness in children (ICU admission OR 9.35) changes how you weight PEWS."
    }
   ]
  },
  "papers": [
-  {
-   "id": "43108879",
-   "title": "Paramedics' shifting role in end-of-life care",
-   "topic": "Workforce & wellbeing",
-   "journal": "Palliative Medicine",
-   "design": "Qualitative — interpretative phenomenological analysis of semi-structured interviews (secondary analysis)",
-   "n": "9 paramedics from an Australian ambulance service, all having completed a palliative care education programme",
-   "bottomLine": "Context only",
-   "finding": "Four themes: negotiating a changing professional identity, navigating care pathways and multidisciplinary relationships, developing confidence through education and experience, and managing systemic and organisational constraints including legal uncertainty and limited after-hours support.",
-   "pmid": "43108879",
-   "doi": "10.1177/02692163261504913",
-   "url": "https://doi.org/10.1177/02692163261504913"
-  },
-  {
-   "id": "10.3390/healthcare14234104",
-   "title": "Prehospital blood evidence mostly neutral, access uneven",
-   "topic": "Trauma",
-   "journal": "Healthcare",
-   "design": "Structured narrative review with 12-country regulatory gap analysis",
-   "n": "PubMed/MEDLINE and grey literature to 22 Aug 2026; 12 Central-Eastern European countries screened",
-   "bottomLine": "Context only",
-   "finding": "Five of six full-scale randomised trials since 2018 were neutral in primary analyses; the two largest (2026) compared whole blood with components, with point estimates on the unfavourable side of unity; 11 of 12 countries had no indexed publication on prehospital transfusion; Polish law confines transfusion to physicians in inpatient providers",
-   "pmid": "",
-   "doi": "10.3390/healthcare14234104",
-   "url": "https://doi.org/10.3390/healthcare14234104"
-  },
-  {
-   "id": "10.12968/jpar.2025.0105",
-   "title": "Prehospital analgesia gaps by sex and ethnicity",
-   "topic": "Pain & sedation",
-   "journal": "Journal of Paramedic Practice",
-   "design": "Systematic review (PRISMA, protocol registered on Open Science Framework)",
-   "n": "14 studies",
-   "bottomLine": "Hypothesis-generating",
-   "finding": "Results ranged from no sex difference to context-specific differences, with women less likely to receive an opioid; racial and ethnic minority patients were less likely to receive analgesia and less likely to receive an opioid, though based on a small number of studies",
-   "pmid": "",
-   "doi": "10.12968/jpar.2025.0105",
-   "url": "https://doi.org/10.12968/jpar.2025.0105"
-  },
-  {
-   "id": "10.1155/ane/9135736",
-   "title": "Stroke treatment gaps traced to patients, not EMS triage",
-   "topic": "Stroke & neuro",
-   "journal": "Acta Neurologica Scandinavica",
-   "design": "Retrospective review of linked EMS and hospital records, single region",
-   "n": "415 confirmed ischaemic stroke patients, Uusimaa region, Finland, 4 months",
-   "bottomLine": "Supports current practice",
-   "finding": "318 of 415 (76.6%) received no recanalization therapy, mainly for delayed presentation, mild symptoms or contraindications; 91 of 195 transported as recanalization candidates were treated; six patients treated despite non-high-priority transport; no clear EMS-attributable missed opportunities",
-   "pmid": "",
-   "doi": "10.1155/ane/9135736",
-   "url": "https://doi.org/10.1155/ane/9135736"
-  },
-  {
-   "id": "10.1016/j.ecns.2026.102130",
-   "title": "Simulation in paediatric prehospital care reviewed",
-   "topic": "Education & training",
-   "journal": "Clinical Simulation in Nursing",
-   "design": "Systematic review",
-   "n": "Not reported (abstract not yet available)",
-   "bottomLine": "Context only",
-   "finding": "Not yet available — the title indicates a review of simulation for education, performance assessment, and device and system evaluation in paediatric prehospital care",
-   "pmid": "",
-   "doi": "10.1016/j.ecns.2026.102130",
-   "url": "https://doi.org/10.1016/j.ecns.2026.102130"
-  },
-  {
-   "id": "10.12968/jpar.2025.0136",
-   "title": "Skin-tone-inclusive assessment enters paramedic curricula",
-   "topic": "Education & training",
-   "journal": "Journal of Paramedic Practice",
-   "design": "Mixed-methods educational quality-improvement project, single university",
-   "n": "297 objective structured clinical assessments plus a two-item student survey",
-   "bottomLine": "Context only",
-   "finding": "27.6% of completed assessor forms reported skin-tone considerations; video engagement was higher among nursing than paramedicine students; student satisfaction was moderate with calls for deeper integration",
-   "pmid": "",
-   "doi": "10.12968/jpar.2025.0136",
-   "url": "https://doi.org/10.12968/jpar.2025.0136"
-  },
-  {
-   "id": "43115170",
-   "title": "Self-stigma common in first responders seeking PTSD care",
-   "topic": "Workforce & wellbeing",
-   "journal": "Frontiers in Psychiatry",
-   "design": "Cross-sectional survey with correlation analysis and qualitative content analysis of open-ended prompts",
-   "n": "30 treatment-seeking first responders with work-related PTSD (mostly police officers)",
-   "bottomLine": "Hypothesis-generating",
-   "finding": "12 of 29 participants with data (41.4%, 95% CI 25.5–59.3%) met the high self-stigma cutoff; self-stigma correlated with trauma-related shame (r = 0.75) and inversely with self-compassion (r = -0.67); both shame and low self-compassion were associated with greater PTSD severity",
-   "pmid": "43115170",
-   "doi": "10.3389/fpsyt.2026.2010901",
-   "url": "https://doi.org/10.3389/fpsyt.2026.2010901"
-  },
-  {
-   "id": "43114097",
-   "title": "HEMS effectiveness framed as policy–operations–capability triad",
-   "topic": "Operations & systems",
-   "journal": "International Journal of Emergency Medicine",
-   "design": "Conceptual systems-analysis framework (expert discussion paper, physician-staffed and mixed HEMS contexts)",
-   "n": "Not reported",
-   "bottomLine": "Context only",
-   "finding": "No empirical results — the Triad positions staffing within governance, operational and mission context, and the authors state it is not yet validated and is not a predictive model",
-   "pmid": "43114097",
-   "doi": "10.1186/s12245-026-01447-z",
-   "url": "https://doi.org/10.1186/s12245-026-01447-z"
-  },
-  {
-   "id": "10.1016/j.resplu.2026.101574",
-   "title": "Foot-based compressions trialled as fatigue-sparing CPR switch",
-   "topic": "Cardiac arrest",
-   "journal": "Resuscitation Plus",
-   "design": "Prospective single-centre randomised parallel-group simulation study",
-   "n": "96 simulated CPR participants (48 per group)",
-   "bottomLine": "Hypothesis-generating",
-   "finding": "CPR Quality Index did not differ between foot-based and manual groups (77.56 ± 14.20 vs 77.83 ± 15.74, p = 0.94); complete chest-wall recoil was lower with foot compressions (66.79 ± 38.81% vs 79.92 ± 30.28%, p = 0.04), with smaller heart-rate change (21.85 ± 13.68 vs 30.81 ± 13.02 beats/min, p = 0.003) and lower self-rated fatigue (3.35 ± 1.95 vs 4.02 ± 1.70, p = 0.04).",
-   "pmid": "",
-   "doi": "10.1016/j.resplu.2026.101574",
-   "url": "https://doi.org/10.1016/j.resplu.2026.101574"
-  },
-  {
-   "id": "43117731",
-   "title": "Complete STEMI drug bundle linked to lower mortality",
-   "topic": "Cardiac (non-arrest)",
-   "journal": "JAMA Network Open",
-   "design": "Retrospective statewide registry cohort linked to hospital and death records",
-   "n": "8077 patients with paramedic-suspected STEMI (53.6% confirmed STEMI, 35.6% mimic)",
-   "bottomLine": "Supports current practice",
-   "finding": "Complete bundle adherence in 32.4% overall (43.2% of confirmed STEMI); in confirmed STEMI it was associated with lower 30-day mortality (AOR 0.71, 95% CI 0.57–0.88) and long-term mortality (AHR 0.70, 95% CI 0.58–0.86), with mortality rising in a graded fashion once adherence fell below 75%",
-   "pmid": "43117731",
-   "doi": "10.1001/jamanetworkopen.2026.46692",
-   "url": "https://doi.org/10.1001/jamanetworkopen.2026.46692"
-  },
-  {
-   "id": "10.1016/j.injury.2026.113958",
-   "title": "Geneva haemorrhagic shock: GI bleeding tops trauma",
-   "topic": "Trauma",
-   "journal": "Injury",
-   "design": "Retrospective cohort (prehospital, hospital and blood-bank records), physician-led system",
-   "n": "202 patients with prehospital haemorrhagic shock over 10 years",
-   "bottomLine": "Context only",
-   "finding": "202 cases in 10 years; trauma 26.2%, upper GI bleeding 51.7%; 70% transfused within 24 hours (mean 3.9 units PRBC among transfused); 24-hour mortality 7.4%; prehospital variables showed limited predictive performance for transfusion, with shock index the key contributor in non-linear models",
-   "pmid": "",
-   "doi": "10.1016/j.injury.2026.113958",
-   "url": "https://doi.org/10.1016/j.injury.2026.113958"
-  },
-  {
-   "id": "43120325",
-   "title": "What shapes EMS trauma response in mass casualties",
-   "topic": "Operations & systems",
-   "journal": "Critical Care",
-   "design": "Scoping review (Arksey and O'Malley framework, PRISMA-ScR)",
-   "n": "15 original studies",
-   "bottomLine": "Context only",
-   "finding": "Three themes: operational readiness and system capacity, triage decision-making and patient prioritisation, and preparedness and learning systems; recurring gaps in standardised reporting, simulation-versus-real-world triage performance and real-time decision support",
-   "pmid": "43120325",
-   "doi": "10.1186/s13054-026-06282-5",
-   "url": "https://doi.org/10.1186/s13054-026-06282-5"
-  },
-  {
-   "id": "43120341",
-   "title": "International consensus definition for mental dysregulation",
-   "topic": "Mental health (patients)",
-   "journal": "BMC Emergency Medicine",
-   "design": "Modified Delphi consensus study (three rounds, international panel)",
-   "n": "112 Delphi panellists across 12 countries (89 completed round 3)",
-   "bottomLine": "Context only",
-   "finding": "19 of 20 statements reached the 75% agreement threshold, covering the definition, contributing factors, severity types and levels; the steering committee produced a summarising definition and a clinical-reasoning model",
-   "pmid": "43120341",
-   "doi": "10.1186/s12873-026-01741-2",
-   "url": "https://doi.org/10.1186/s12873-026-01741-2"
-  },
-  {
-   "id": "43122737",
-   "title": "Modelling EMS-delivered PEP after sexual assault",
-   "topic": "Operations & systems",
-   "journal": "Prehospital Emergency Care",
-   "design": "Cost-effectiveness modelling (societal and state EMS perspectives)",
-   "n": "Model of 11,444 sexual assault patients encountered by Michigan EMS in 2022 (3,433 not transported)",
-   "bottomLine": "Context only",
-   "finding": "Of 11,444 sexual assault patients EMS encountered in 2022, 3,433 were not transported and could be referred to community paramedics for PEP; the model estimated 57 induced abortions and 1,305 STIs could potentially be prevented",
-   "pmid": "43122737",
-   "doi": "10.1080/10903127.2026.2752999",
-   "url": "https://doi.org/10.1080/10903127.2026.2752999"
-  },
-  {
-   "id": "10.62441/actainnovations.vi.4241",
-   "title": "Respiratory review backs titrated oxygen and NIV",
-   "topic": "Respiratory",
-   "journal": "Acta Innovations",
-   "design": "Narrative review and care-continuity framework",
-   "n": "Not reported (narrative review)",
-   "bottomLine": "Supports current practice",
-   "finding": "Evidence supports titrated oxygen in suspected COPD and bilevel NIV in acidotic hypercapnic COPD; evidence for ventilation in acute asthma is less certain; structured handover and device-specific instruction can improve information transfer and inhaler technique",
-   "pmid": "",
-   "doi": "10.62441/actainnovations.vi.4241",
-   "url": "https://doi.org/10.62441/actainnovations.vi.4241"
-  },
-  {
-   "id": "43122420",
-   "title": "EMS forensic knowledge and evidence practice inconsistent",
-   "topic": "Operations & systems",
-   "journal": "Medicine, Science, and the Law",
-   "design": "National cross-sectional survey (bilingual structured questionnaire)",
-   "n": "434 licensed EMS clinicians across all Saudi regions",
-   "bottomLine": "Context only",
-   "finding": "Mean forensic knowledge 5.49 ± 1.86 of 8; 54.4% consistently preserved evidence; 79.3% had no forensic training and 55.8% no employer guidance; knowledge scores tracked training, employer guidance and protocol familiarity",
-   "pmid": "43122420",
-   "doi": "10.1177/00258024261510889",
-   "url": "https://doi.org/10.1177/00258024261510889"
-  },
-  {
-   "id": "10.62441/actainnovations.vi.4163",
-   "title": "Review of prehospital seizure and epilepsy care",
-   "topic": "Stroke & neuro",
-   "journal": "Acta Innovations",
-   "design": "Narrative literature review (PRISMA 2020 reporting, 2020–2025 sources)",
-   "n": "Not reported",
-   "bottomLine": "Context only",
-   "finding": "Identifies variation in EMS protocols, clinician skills and available resources as drivers of inconsistent seizure care, and flags clinical and organisational challenges across the prehospital-to-ED pathway",
-   "pmid": "",
-   "doi": "10.62441/actainnovations.vi.4163",
-   "url": "https://doi.org/10.62441/actainnovations.vi.4163"
-  },
-  {
-   "id": "43122400",
-   "title": "AI simulation training followed by higher CBRNE scores",
-   "topic": "Education & training",
-   "journal": "Prehospital and Disaster Medicine",
-   "design": "Single-group pre-test–post-test quasi-experimental (e-modules, adaptive AI simulation, debriefing)",
-   "n": "40 responders from 28 EMS bases in Ardabil Province, Iran",
-   "bottomLine": "Context only",
-   "finding": "Hazard perception and risk communication rose from 48.9 to 67.6 (Δ +18.7, 95% CI 15.4–22.0, d = 2.14); decisional balance shifted (P-C differential −4.2 to +6.1), self-efficacy rose (+20.8) and risk-management performance improved (+10.3)",
-   "pmid": "43122400",
-   "doi": "10.1017/s1049023x26109248",
-   "url": "https://doi.org/10.1017/s1049023x26109248"
-  },
-  {
-   "id": "43120283",
-   "title": "Airway escape room tied to higher knowledge scores",
-   "topic": "Education & training",
-   "journal": "BMC Medical Education",
-   "design": "Quasi-experimental pretest–posttest with control group (stratified block allocation)",
-   "n": "53 anaesthesia and prehospital emergency medicine students",
-   "bottomLine": "Context only",
-   "finding": "Post-intervention airway knowledge (P < 0.001) and readiness for interprofessional learning (P = 0.001) were significantly higher in the escape-room group; the teamwork and collaboration domain improved most",
-   "pmid": "43120283",
-   "doi": "10.1186/s12909-026-10376-7",
-   "url": "https://doi.org/10.1186/s12909-026-10376-7"
-  },
-  {
-   "id": "10.1080/07352166.2026.2760777",
-   "title": "Street safety designs versus emergency response access",
-   "topic": "Operations & systems",
-   "journal": "Journal of Urban Affairs",
-   "design": "Qualitative case-study analysis (conflict database plus four city case studies)",
-   "n": "Four US city case studies (Austin, Baltimore, Berkeley, Nashville)",
-   "bottomLine": "Context only",
-   "finding": "Physical conflicts were often symptomatic of deeper institutional problems — conflicting design standards, unclear internal processes, over-reliance on narrow performance metrics — and cultural tensions; framed as a false choice, with fire/EMS-informed design standards proposed as the way forward",
-   "pmid": "",
-   "doi": "10.1080/07352166.2026.2760777",
-   "url": "https://doi.org/10.1080/07352166.2026.2760777"
-  },
-  {
-   "id": "43129890",
-   "title": "Paramedic anaphylaxis calls versus physician judgement",
-   "topic": "Other",
-   "journal": "Prehospital and Disaster Medicine",
-   "design": "Multicentre agreement study using a structured observation card, with blinded allergist review of discordant cases (STARD-reported)",
-   "n": "3,488 ELSTs across 83 fire departments; 691 eligible suspected anaphylaxis cases",
-   "bottomLine": "Supports current practice",
-   "finding": "ELSTs judged anaphylaxis in 442 of 691 eligible patients; agreement with physician diagnoses and in-hospital adrenaline within 30 minutes was quantified with Cohen's kappa, PPV/NPV and likelihood ratios",
-   "pmid": "43129890",
-   "doi": "10.1017/s1049023x26109236",
-   "url": "https://doi.org/10.1017/s1049023x26109236"
-  },
-  {
-   "id": "43129103",
-   "title": "Running prehospital whole blood from small trauma centres",
-   "topic": "Trauma",
-   "journal": "Frontiers in Health Services",
-   "design": "Community case study of two program implementations",
-   "n": "Two prehospital whole blood programs in Northern Indiana",
-   "bottomLine": "Context only",
-   "finding": "Describes the concrete steps taken to stand up and operate prehospital whole blood programs at affiliate Level II and Level III trauma centres serving both urban and rural catchments",
-   "pmid": "43129103",
-   "doi": "10.3389/frhs.2026.1933469",
-   "url": "https://doi.org/10.3389/frhs.2026.1933469"
-  },
-  {
-   "id": "43129965",
-   "title": "A third of OHCA survivors recall their arrest",
-   "topic": "Cardiac arrest",
-   "journal": "Danish Medical Journal",
-   "design": "Register-linked cross-sectional survey with NDE Content scale",
-   "n": "738 Danish OHCA survivors (of 2,262 invited, 37.8% responded)",
-   "bottomLine": "Hypothesis-generating",
-   "finding": "32.4% reported memories during cardiac arrest and 6.1% met NDE criteria; NDEs were associated with higher spiritual needs (RRR 2.51, 95% CI 1.33–4.73), spiritual worldviews (RRR 4.34) and afterlife belief (RRR 3.71), and lower perceived meaningfulness",
-   "pmid": "43129965",
-   "doi": "10.61409/A07260585",
-   "url": "https://doi.org/10.61409/A07260585"
-  },
-  {
-   "id": "43128641",
-   "title": "Shorter access times with motorcycle emergency response",
-   "topic": "Operations & systems",
-   "journal": "Frontiers in Medicine",
-   "design": "Retrospective comparative cohort",
-   "n": "4,116 EMS activations aged ≥60 years (186 motorlance, 3,930 conventional ambulance)",
-   "bottomLine": "Hypothesis-generating",
-   "finding": "Motorlance dispatch was associated with shorter activation time (1.2 vs 2.5 min), response time (5.8 vs 9.6 min) and total access time (7.0 vs 12.1 min; adjusted median difference −4.8 min)",
-   "pmid": "43128641",
-   "doi": "10.3389/fmed.2026.1967304",
-   "url": "https://doi.org/10.3389/fmed.2026.1967304"
-  },
-  {
-   "id": "43129895",
-   "title": "Mapping trauma-informed culture in responder organisations",
-   "topic": "Workforce & wellbeing",
-   "journal": "European Journal of Psychotraumatology",
-   "design": "Scoping review (Arksey and O'Malley framework) with provisional multilevel model",
-   "n": "19 eligible empirical studies and evidence syntheses, all published since 2019",
-   "bottomLine": "Context only",
-   "finding": "Organisational trauma-informed care clustered into four overlapping domains — governance and supervisory alignment, protected support access, workforce capability and relational support, and assessment and change infrastructure — with findings centred on implementation indicators and organisational outcomes rare",
-   "pmid": "43129895",
-   "doi": "10.1080/20008066.2026.2762958",
-   "url": "https://doi.org/10.1080/20008066.2026.2762958"
-  },
-  {
-   "id": "43130083",
-   "title": "Leadership quality linked to responder job satisfaction",
-   "topic": "Workforce & wellbeing",
-   "journal": "Journal of Emergency Management",
-   "design": "Cross-sectional survey with moderated mediation analysis (PROCESS Model 58)",
-   "n": "312 US first responders (convenience sample)",
-   "bottomLine": "Hypothesis-generating",
-   "finding": "Higher-quality leader–member exchange was associated with higher job satisfaction and lower role conflict and ambiguity; role conflict partially mediated the link, and conditional indirect effects were significant at low, median and high employee engagement",
-   "pmid": "43130083",
-   "doi": "10.5055/jem.1007",
-   "url": "https://doi.org/10.5055/jem.1007"
-  },
-  {
-   "id": "43127388",
-   "title": "Spatial patterns in shockable OHCA outcomes in Tokyo",
-   "topic": "Cardiac arrest",
-   "journal": "BMC Public Health",
-   "design": "Retrospective observational study with Bayesian spatial modelling",
-   "n": "Not reported (single-centre cohort of shockable OHCA, 2016–2022)",
-   "bottomLine": "Context only",
-   "finding": "Exploratory spatial variation was observed in neurological outcomes and prehospital intervals in relation to distance to the emergency centre, building floor information and area-level contextual indicators such as land price; no adjusted associations reported",
-   "pmid": "43127388",
-   "doi": "10.1186/s12889-026-29039-9",
-   "url": "https://doi.org/10.1186/s12889-026-29039-9"
-  },
   {
    "id": "43132148",
    "title": "Specialist crews and STEMI outcomes in Victoria",
@@ -669,6 +319,448 @@
    "pmid": "",
    "doi": "10.12688/hrbopenres.14563.1",
    "url": "https://doi.org/10.12688/hrbopenres.14563.1"
+  },
+  {
+   "id": "43152682",
+   "title": "Many neuro emergencies missed in 'found down' patients",
+   "topic": "Stroke & neuro",
+   "journal": "Prehospital Emergency Care",
+   "design": "Retrospective cohort, linked EMS and hospital records (ESO Data Collaborative)",
+   "n": "34,810 EMS transports dispatched for 'unknown problem/person down'",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "3.3% had a neurologic emergency (295 stroke, 737 seizure, 134 TBI); 26% went unidentified by EMS — 37% of strokes, 21% of seizures, 24% of TBI — and the risk of a missed emergency was lower at GCS 9–12 (aRD -0.09) and GCS <9 (aRD -0.08) than at GCS 13–15",
+   "pmid": "43152682",
+   "doi": "10.1080/10903127.2026.2771928",
+   "url": "https://doi.org/10.1080/10903127.2026.2771928"
+  },
+  {
+   "id": "43150028",
+   "title": "Paediatric trauma evidence skips the ambulance phase",
+   "topic": "Paediatrics",
+   "journal": "BMC Pediatrics",
+   "design": "Systematic review (PRISMA 2020), Joanna Briggs Institute risk-of-bias assessment",
+   "n": "32 Saudi clinical reports; one (3.1%) a national EMS dataset",
+   "bottomLine": "Context only",
+   "finding": "Road traffic injury dominated severe-care and registry populations while falls and burns featured in general ED and home-injury cohorts; meta-analysis was rejected because mechanisms and denominators were not comparable across reports",
+   "pmid": "43150028",
+   "doi": "10.1186/s12887-026-07710-9",
+   "url": "https://doi.org/10.1186/s12887-026-07710-9"
+  },
+  {
+   "id": "43155578",
+   "title": "Who might qualify for initial DSED in OHCA",
+   "topic": "Cardiac arrest",
+   "journal": "BMC Emergency Medicine",
+   "design": "Retrospective national registry cohort",
+   "n": "7,280 adults defibrillated during OHCA, Norway 2016–2023",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "4,591 patients (63%) received ≥2 shocks — about 574 a year; 42% survived the event and 28% survived to 30 days",
+   "pmid": "43155578",
+   "doi": "10.1186/s12873-026-01787-2",
+   "url": "https://doi.org/10.1186/s12873-026-01787-2"
+  },
+  {
+   "id": "43147289",
+   "title": "REDPEN score flags penetrating-trauma bleeding",
+   "topic": "Trauma",
+   "journal": "European Journal of Trauma and Emergency Surgery",
+   "design": "Retrospective registry cohort with derivation and validation sets",
+   "n": "4,003 adult penetrating trauma patients; 619 (16%) with severe haemorrhage",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "AUC 0.80 derivation and 0.82 validation; at ≥2 points sensitivity 0.85, specificity 0.67, NPV 0.96; at ≥4 points specificity 0.98 and PPV 0.68",
+   "pmid": "43147289",
+   "doi": "10.1007/s00068-026-03401-3",
+   "url": "https://doi.org/10.1007/s00068-026-03401-3"
+  },
+  {
+   "id": "43153570",
+   "title": "Paediatric early warning scores: patchy prehospital evidence",
+   "topic": "Paediatrics",
+   "journal": "Prehospital Emergency Care",
+   "design": "Systematic review (PROSPERO-registered, PROBAST-assessed)",
+   "n": "8 studies, 265,296 prehospital paediatric patients",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "PEWS discriminated hospital admission poorly; decreased level of consciousness was associated with ICU admission (OR 9.35, 95% CI 7.79–11.22); SIPA predicted mortality better in 10–14-year-olds",
+   "pmid": "43153570",
+   "doi": "10.1080/10903127.2026.2775520",
+   "url": "https://doi.org/10.1080/10903127.2026.2775520"
+  },
+  {
+   "id": "43148040",
+   "title": "Breathing-verification tool no faster to compressions",
+   "topic": "Cardiac arrest",
+   "journal": "Prehospital Emergency Care",
+   "design": "Retrospective observational cohort",
+   "n": "224 OHCA calls of 921 non-traumatic arrests, 2016–2025",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Tool used in 132 calls (58.9%); recognition similar (aOR 1.52, 95% CI 0.72–3.21); time to first compression 4.7 vs 3.9 minutes (aHR 0.89, 95% CI 0.65–1.22); recognition slower among tool calls (aHR 0.61)",
+   "pmid": "43148040",
+   "doi": "10.1080/10903127.2026.2774325",
+   "url": "https://doi.org/10.1080/10903127.2026.2774325"
+  },
+  {
+   "id": "10.1186/s12873-026-01875-3",
+   "title": "Apartments delay cardiac arrest response",
+   "topic": "Cardiac arrest",
+   "journal": "BMC Emergency Medicine",
+   "design": "Scoping review (PRISMA-ScR)",
+   "n": "11 original studies, 2006–2026",
+   "bottomLine": "Context only",
+   "finding": "Residential OHCA worse than public; vertical barriers associated with delayed patient contact and evacuation; interventions (transfer sheets, reducible stretchers with mechanical CPR) assessed only with CPR-quality surrogates, never survival",
+   "pmid": "",
+   "doi": "10.1186/s12873-026-01875-3",
+   "url": "https://doi.org/10.1186/s12873-026-01875-3"
+  },
+  {
+   "id": "10.62441/actainnovations.vi.4551",
+   "title": "Where AMI time is lost before the hospital",
+   "topic": "Cardiac (non-arrest)",
+   "journal": "Acta Innovations",
+   "design": "Scoping literature review (SANRA and PRISMA-ScR aligned)",
+   "n": "Studies 2010–2025 reporting prehospital intervals and mortality (number not stated)",
+   "bottomLine": "Supports current practice",
+   "finding": "EMS system delays showed a robust independent mortality gradient; beyond two to three hours fibrinolytic efficacy declines sharply; prehospital 12-lead ECG, cath lab pre-activation and ED bypass were consistently associated with lower mortality",
+   "pmid": "",
+   "doi": "10.62441/actainnovations.vi.4551",
+   "url": "https://doi.org/10.62441/actainnovations.vi.4551"
+  },
+  {
+   "id": "10.1186/s13049-026-01741-y",
+   "title": "The words callers use when the heart has stopped",
+   "topic": "Cardiac arrest",
+   "journal": "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
+   "design": "Prospective cohort of recorded emergency calls",
+   "n": "451 calls, 246 confirmed OHCAs, Pirkanmaa Finland 2022",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "88% of OHCAs recognised from the call; 'can't feel airstream' OR 4.53, 'does not breathe' OR 4.70, 'cannot be wakened' OR 2.88 for true OHCA",
+   "pmid": "",
+   "doi": "10.1186/s13049-026-01741-y",
+   "url": "https://doi.org/10.1186/s13049-026-01741-y"
+  },
+  {
+   "id": "10.1186/s12873-026-01878-0",
+   "title": "OHCA pathway bundle tied to more ROSC in China",
+   "topic": "Cardiac arrest",
+   "journal": "BMC Emergency Medicine",
+   "design": "Population-based interrupted time-series",
+   "n": "1,284 EMS-attended OHCA cases of presumed cardiac origin",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Call-to-dispatch 74.5→60.5 s; scene time 872→742 s; bystander CPR 40.0%→54.97%; prehospital ROSC 8.15%→12.37% (P=0.015)",
+   "pmid": "",
+   "doi": "10.1186/s12873-026-01878-0",
+   "url": "https://doi.org/10.1186/s12873-026-01878-0"
+  },
+  {
+   "id": "43158044",
+   "title": "Early warning scores miss sepsis early",
+   "topic": "Sepsis & infection",
+   "journal": "Prehospital and Disaster Medicine",
+   "design": "Retrospective diagnostic and prognostic accuracy study",
+   "n": "1,472 of 16,134 ED critical-care patients with suspected infection; 527 (35.8%) with sepsis",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Prehospital AUROC 0.52–0.61 for sepsis diagnosis and initial ED 0.50–0.68 across NEWS2, MEWS, PRESEP, qSOFA and lactate qSOFA; sepsis was associated with 37.2% ICU admission and 22.6% 30-day mortality",
+   "pmid": "43158044",
+   "doi": "10.1017/s1049023x26109273",
+   "url": "https://doi.org/10.1017/s1049023x26109273"
+  },
+  {
+   "id": "43158144",
+   "title": "Severity-based stroke triage sharpened destination choices",
+   "topic": "Stroke & neuro",
+   "journal": "Journal of the American Heart Association",
+   "design": "Quasi-experimental pre–post",
+   "n": "825 EMS-transported suspected stroke cases (538 pre, 287 post)",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Optimal destination 66.2%→73.2% (P=0.039); bypass 33.3%→24.4%; CT within 60 min aOR 1.9 (95% CI 1.3–2.6); thrombolysis aOR 2.3 (1.2–4.5); EMS-to-needle ≤90 min aOR 3.7 (1.6–8.6)",
+   "pmid": "43158144",
+   "doi": "10.1161/jaha.126.053959",
+   "url": "https://doi.org/10.1161/jaha.126.053959"
+  },
+  {
+   "id": "10.1111/1742-6723.70413",
+   "title": "Restraint and sedation tied to rhabdomyolysis in toxicity",
+   "topic": "Toxicology",
+   "journal": "Emergency Medicine Australasia",
+   "design": "Multicentre observational registry cohort",
+   "n": "4,786 ED presentations, September 2020–December 2025",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "1,035 (22%) had behavioural intervention; methamphetamine detected more often with intervention (73% vs 69%, OR 1.26, 95% CI 1.08–1.47); rhabdomyolysis 6% vs 3% (OR 1.81, 95% CI 1.32–2.50); median two sedative agents among 831 parenterally sedated",
+   "pmid": "",
+   "doi": "10.1111/1742-6723.70413",
+   "url": "https://doi.org/10.1111/1742-6723.70413"
+  },
+  {
+   "id": "43155294",
+   "title": "Mobile stroke units: better outcomes, no mortality shift",
+   "topic": "Stroke & neuro",
+   "journal": "Acta Neurologica Belgica",
+   "design": "Systematic review and meta-analysis (random-effects)",
+   "n": "23 reports, 17 unique studies",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Functional independence OR 1.27 (95% CI 1.13–1.42); thrombolysis OR 1.67 (1.11–2.49); dispatch-to-needle −32.24 minutes; golden-hour IVT OR 7.05 (3.50–14.18); mortality no different",
+   "pmid": "43155294",
+   "doi": "10.1007/s13760-026-03258-8",
+   "url": "https://doi.org/10.1007/s13760-026-03258-8"
+  },
+  {
+   "id": "43155968",
+   "title": "Resuscitation autonomy depends on retrievability",
+   "topic": "Cardiac arrest",
+   "journal": "Nursing Ethics",
+   "design": "Concept analysis (Walker and Avant, PRISMA-informed search)",
+   "n": "26 sources, 2015–2026",
+   "bottomLine": "Context only",
+   "finding": "Three defining attributes (anticipatory volition, relational constitution, epistemic verifiability); only four of 26 sources assessed whether documented preferences were available and none measured retrieval time",
+   "pmid": "43155968",
+   "doi": "10.1177/09697330261515061",
+   "url": "https://doi.org/10.1177/09697330261515061"
+  },
+  {
+   "id": "43149334",
+   "title": "Mapping ambulance–primary care collaboration models",
+   "topic": "Operations & systems",
+   "journal": "BMJ Open",
+   "design": "Scoping review (PRISMA-ScR)",
+   "n": "26 sources, 2016–2026",
+   "bottomLine": "Context only",
+   "finding": "Five non-mutually exclusive collaboration categories identified; reported outcomes sparse; research gaps dominate",
+   "pmid": "43149334",
+   "doi": "10.1136/bmjopen-2026-128900",
+   "url": "https://doi.org/10.1136/bmjopen-2026-128900"
+  },
+  {
+   "id": "43148030",
+   "title": "How much soft drink equals an oral glucose dose",
+   "topic": "Other",
+   "journal": "Prehospital Emergency Care",
+   "design": "Calculation study using published composition data",
+   "n": "33 commercial beverages",
+   "bottomLine": "Context only",
+   "finding": "25 g glucose required 420 mL (Super Chill Cola) to 632 mL (Dr Pepper) among soft drinks and 348 mL (Welch's Passion Fruit) to 1360 mL (Ocean Spray Light Cranberry) among juices",
+   "pmid": "43148030",
+   "doi": "10.1080/10903127.2026.2773050",
+   "url": "https://doi.org/10.1080/10903127.2026.2773050"
+  },
+  {
+   "id": "43148028",
+   "title": "Where AI fits in paramedic education",
+   "topic": "Education & training",
+   "journal": "Prehospital Emergency Care",
+   "design": "Narrative practice-oriented synthesis",
+   "n": "Not reported (narrative literature selection)",
+   "bottomLine": "Context only",
+   "finding": "Four proposed AI domains: scenario variation for prehospital simulation, structured debriefing, adaptive oral and practical exam preparation, and educator-side preparation; AI translation and pill identification reframed as teaching prompts rather than field tools",
+   "pmid": "43148028",
+   "doi": "10.1080/10903127.2026.2765890",
+   "url": "https://doi.org/10.1080/10903127.2026.2765890"
+  },
+  {
+   "id": "10.1016/j.resplu.2026.101578",
+   "title": "Students teaching BLS improved pupils' skills",
+   "topic": "Education & training",
+   "journal": "Resuscitation Plus",
+   "design": "Mixed-methods non-randomised pre–post",
+   "n": "226 pupils aged 10–16, 30 healthcare-student instructors",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "All eight self-efficacy items, nine of 10 knowledge items and all five compression-quality criteria improved post-class (all p<0.01)",
+   "pmid": "",
+   "doi": "10.1016/j.resplu.2026.101578",
+   "url": "https://doi.org/10.1016/j.resplu.2026.101578"
+  },
+  {
+   "id": "43160290",
+   "title": "Drone AEDs could shave minutes off rural response",
+   "topic": "Cardiac arrest",
+   "journal": "Resuscitation",
+   "design": "Geospatial modelling across five NSW regions",
+   "n": "Census resident populations of five NSW regions, two dispatch strategies",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Among residents reached at least 3 minutes sooner, mean time savings were 5.6–12.8 minutes; benefit was greatest in mountainous and coastal terrain and varied with dispatch strategy",
+   "pmid": "43160290",
+   "doi": "10.1016/j.resuscitation.2026.111426",
+   "url": "https://doi.org/10.1016/j.resuscitation.2026.111426"
+  },
+  {
+   "id": "43162221",
+   "title": "E-scooter trauma: half drinking, few helmeted",
+   "topic": "Trauma",
+   "journal": "Emergency Medicine Australasia",
+   "design": "Retrospective single-site ED cohort",
+   "n": "467 e-scooter injury presentations over 24 months",
+   "bottomLine": "Context only",
+   "finding": "40% arrived by ambulance; alcohol documented in 51%, helmet use in 19%; 22% hospitalised, 14% required surgery, direct hospital costs of $2.5 million",
+   "pmid": "43162221",
+   "doi": "10.1111/1742-6723.70404",
+   "url": "https://doi.org/10.1111/1742-6723.70404"
+  },
+  {
+   "id": "10.1016/j.resplu.2026.101580",
+   "title": "Infant CPR: compressing from the head wins",
+   "topic": "Paediatrics",
+   "journal": "Resuscitation Plus",
+   "design": "Randomised non-inferiority repeated-measures manikin trial",
+   "n": "206 healthcare providers, three compressor positions",
+   "bottomLine": "Supports current practice",
+   "finding": "Head position achieved 47.1% high-quality compressions versus 35.1% (side) and 37.8% (foot); side and foot missed the 10% non-inferiority margin, with recoil the main driver and fatigue greatest from the side (quit hazard ratio 2.00)",
+   "pmid": "",
+   "doi": "10.1016/j.resplu.2026.101580",
+   "url": "https://doi.org/10.1016/j.resplu.2026.101580"
+  },
+  {
+   "id": "43159089",
+   "title": "AED awareness up, willingness to act flat",
+   "topic": "Cardiac arrest",
+   "journal": "JAMA Network Open",
+   "design": "Two nationwide cross-sectional telephone surveys",
+   "n": "2156 adults (1073 in 2013; 1083 in 2021)",
+   "bottomLine": "Context only",
+   "finding": "AED awareness rose from 42.6% to 69.9%; confidence in recognising an AED and familiarity with its operation improved, but primary-analysis willingness to perform CPR (difference −1.3 pp) or use an AED (difference 0.1 pp) was unchanged",
+   "pmid": "43159089",
+   "doi": "10.1001/jamanetworkopen.2026.48045",
+   "url": "https://doi.org/10.1001/jamanetworkopen.2026.48045"
+  },
+  {
+   "id": "43164521",
+   "title": "Ambulance data valued for alcohol-harm planning",
+   "topic": "Operations & systems",
+   "journal": "Drug and Alcohol Review",
+   "design": "Co-design workshop with inductive content analysis",
+   "n": "10 stakeholders from local government, AOD research and service organisations",
+   "bottomLine": "Context only",
+   "finding": "Four data-need categories emerged: addressing alcohol harms including co-occurring issues, localised geographic data, demographic disaggregation, and alignment with state/national bodies",
+   "pmid": "43164521",
+   "doi": "10.1111/dar.70306",
+   "url": "https://doi.org/10.1111/dar.70306"
+  },
+  {
+   "id": "43159343",
+   "title": "LLMs extract structured data from EMS records",
+   "topic": "Operations & systems",
+   "journal": "JMIR Medical Informatics",
+   "design": "Retrospective evaluation against physician-created reference standard",
+   "n": "630 scanned ambulance verification records, 115,290 document-field cells per model",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Micro accuracy was 89.2% for Gemini 2.5 Pro, 84.2% for Claude Opus 4.6 and 80.0% for Qwen2.5-VL 32B, with accuracy highest for numeric fields",
+   "pmid": "43159343",
+   "doi": "10.2196/112371",
+   "url": "https://doi.org/10.2196/112371"
+  },
+  {
+   "id": "43159222",
+   "title": "Portable NT-proBNP passes analytical testing",
+   "topic": "Cardiac (non-arrest)",
+   "journal": "The Journal of Applied Laboratory Medicine",
+   "design": "Analytical method-comparison study",
+   "n": "101 plasma samples plus 25 paired plasma–whole-blood samples",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "POC versus laboratory plasma showed slope 0.774, r = 0.987; total CV was 7.7% at 497 ng/L and 6.6% at 3329 ng/L; whole-blood values ran slightly higher (slope 1.282)",
+   "pmid": "43159222",
+   "doi": "10.1093/jalm/jfag191",
+   "url": "https://doi.org/10.1093/jalm/jfag191"
+  },
+  {
+   "id": "43166672",
+   "title": "Post-ROSC anaesthesia and prehospital survival",
+   "topic": "Cardiac arrest",
+   "journal": "Anaesthesia, Critical Care & Pain Medicine",
+   "design": "Retrospective multicentre cohort with propensity score overlap weights",
+   "n": "750 adults unconscious after ROSC (520 received post-arrest anaesthesia), 2022–2024",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Post-arrest anaesthesia associated with higher odds of survived event (OR 4.30, 95% CI 2.34–7.90) and lower odds of re-arrest (OR 0.35, 95% CI 0.21–0.59)",
+   "pmid": "43166672",
+   "doi": "10.1016/j.accpm.2026.102015",
+   "url": "https://doi.org/10.1016/j.accpm.2026.102015"
+  },
+  {
+   "id": "43167601",
+   "title": "Recovery position instead of CPR: a training gap",
+   "topic": "Education & training",
+   "journal": "International Journal of Emergency Medicine",
+   "design": "Narrative review",
+   "n": "Not reported",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Inappropriate recovery position use instead of CPR occurred in more than 20% of OHCA cases in one study and was paradoxically more frequent among recently trained rescuers",
+   "pmid": "43167601",
+   "doi": "10.1186/s12245-026-01458-w",
+   "url": "https://doi.org/10.1186/s12245-026-01458-w"
+  },
+  {
+   "id": "43159012",
+   "title": "Canada's prehospital STEMI pathways, mapped",
+   "topic": "Cardiac (non-arrest)",
+   "journal": "Canadian Journal of Emergency Medicine",
+   "design": "Cross-sectional national survey",
+   "n": "130 prehospital and in-hospital STEMI partners (63.4% response rate)",
+   "bottomLine": "Context only",
+   "finding": "86.5% of prehospital services reported a STEMI bypass program, 97% could acquire or interpret ECGs, and the top barriers were ECG transmission issues (56%) and catheterisation lab staffing (46%)",
+   "pmid": "43159012",
+   "doi": "10.1007/s43678-026-01326-9",
+   "url": "https://doi.org/10.1007/s43678-026-01326-9"
+  },
+  {
+   "id": "43167821",
+   "title": "Heat and the ambulance calls that spike",
+   "topic": "Operations & systems",
+   "journal": "BMC Health Services Research",
+   "design": "Case-crossover study with distributed lag nonlinear models",
+   "n": "43,366 ambulance dispatches, Wuhan 2018–2019",
+   "bottomLine": "Context only",
+   "finding": "Extreme heat associated with more EMS demand for hypertension (OR 1.83, 95% CI 1.33–2.52), syncope (1.55), stroke (1.37), convulsion (1.33) and dyspnoea (1.26)",
+   "pmid": "43167821",
+   "doi": "10.1186/s12913-026-15611-x",
+   "url": "https://doi.org/10.1186/s12913-026-15611-x"
+  },
+  {
+   "id": "10.1016/j.resplu.2026.101584",
+   "title": "Defibrillation tied to better life after arrest",
+   "topic": "Cardiac arrest",
+   "journal": "Resuscitation Plus",
+   "design": "Cross-sectional analysis of a national OHCA registry with additive models",
+   "n": "288 OHCA survivors (244 male, 44 female), 2010–2021",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "After adjustment the sex differences in EQ-5D index and EQ VAS were non-significant; prehospital defibrillation independently predicted better HRQoL (EQ-5D β 0.224, 95% CI 0.096–0.352)",
+   "pmid": "",
+   "doi": "10.1016/j.resplu.2026.101584",
+   "url": "https://doi.org/10.1016/j.resplu.2026.101584"
+  },
+  {
+   "id": "43168935",
+   "title": "Women's OHCA outcomes lag men in China",
+   "topic": "Cardiac arrest",
+   "journal": "Frontiers in Public Health",
+   "design": "Retrospective cohort comparing pre-pandemic and pandemic periods",
+   "n": "4,704 adults with non-traumatic OHCA (3,272 pre-pandemic, 1,432 pandemic)",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Pre-pandemic, women had far lower prehospital ROSC than men (1.4% vs 7.5%; adjusted OR 0.26, 95% CI 0.13–0.53)",
+   "pmid": "43168935",
+   "doi": "10.3389/fpubh.2026.1963627",
+   "url": "https://doi.org/10.3389/fpubh.2026.1963627"
+  },
+  {
+   "id": "10.1186/s13049-026-01709-y",
+   "title": "Structured stroke call triage: mixed accuracy picture",
+   "topic": "Stroke & neuro",
+   "journal": "Scandinavian Journal of Trauma, Resuscitation and Emergency Medicine",
+   "design": "Retrospective multicentre cohort of emergency calls",
+   "n": "84,319 stroke-suspected calls (43,986 with reference priority), Andalusia 2020–2024",
+   "bottomLine": "Hypothesis-generating",
+   "finding": "Structured triage outperformed direct assignment (accuracy 68.1% vs 52.1%; undertriage 26.6% vs 49.4%) but was associated with higher adjusted odds of case-level underprioritisation (aOR 1.62, 95% CI 1.49–1.76)",
+   "pmid": "",
+   "doi": "10.1186/s13049-026-01709-y",
+   "url": "https://doi.org/10.1186/s13049-026-01709-y"
+  },
+  {
+   "id": "43169539",
+   "title": "Police first responders undertrained for CPR",
+   "topic": "Cardiac arrest",
+   "journal": "African Journal of Emergency Medicine",
+   "design": "Descriptive cross-sectional survey",
+   "n": "82 police officers, Windhoek",
+   "bottomLine": "Context only",
+   "finding": "30.5% of officers were CPR-trained (most trained 3+ years ago), none were AED-trained, and mean CPR knowledge was 41.2%",
+   "pmid": "43169539",
+   "doi": "10.1016/j.afjem.2026.101345",
+   "url": "https://doi.org/10.1016/j.afjem.2026.101345"
   }
  ]
 }
