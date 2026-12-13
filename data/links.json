@@ -1,34 +1,16 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "latest": [
   {
-   "key": "43167601",
-   "title": "Recovery position instead of CPR: a training gap",
-   "topic": "Education & training",
-   "finding": "Inappropriate recovery position use instead of CPR occurred in more than 20% of OHCA cases in one study and was paradoxically more frequent among recently trained rescuers"
-  },
-  {
-   "key": "43166672",
-   "title": "Post-ROSC anaesthesia and prehospital survival",
-   "topic": "Cardiac arrest",
-   "finding": "Post-arrest anaesthesia associated with higher odds of survived event (OR 4.30, 95% CI 2.34–7.90) and lower odds of re-arrest (OR 0.35, 95% CI 0.21–0.59)"
-  },
-  {
-   "key": "43159012",
-   "title": "Canada's prehospital STEMI pathways, mapped",
-   "topic": "Cardiac (non-arrest)",
-   "finding": "86.5% of prehospital services reported a STEMI bypass program, 97% could acquire or interpret ECGs, and the top barriers were ECG transmission issues (56%) and catheterisation lab staffing (46%)"
-  },
-  {
-   "key": "43167821",
-   "title": "Heat and the ambulance calls that spike",
-   "topic": "Operations & systems",
-   "finding": "Extreme heat associated with more EMS demand for hypertension (OR 1.83, 95% CI 1.33–2.52), syncope (1.55), stroke (1.37), convulsion (1.33) and dyspnoea (1.26)"
+   "key": "43175551",
+   "title": "Laryngeal tube most common final airway in OHCA",
+   "topic": "Airway & ventilation",
+   "finding": "Laryngeal tube was the final documented airway in 575/823 (69.9%) events, including 71.7% of basic-team events; failed ETI followed by laryngeal tube was documented in 27 events (3.3%), and laryngeal tube followed by ETI in 13/248 (5.2%) final-ETI events."
   }
  ],
  "episode": {
-  "date": "2026-12-12",
-  "title": "Post-ROSC anaesthesia and prehospital survival · 12 Dec",
-  "page": "/episodes/2026-12-12/"
+  "date": "2026-12-13",
+  "title": "Who crashes: Victorian ambulance risk factors · 13 Dec",
+  "page": "/episodes/2026-12-13/"
  }
 }
