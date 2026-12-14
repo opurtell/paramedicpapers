@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <podcast:guid>09fa3693-e2ac-527c-9d1c-f68df149b888</podcast:guid>
     <item>
+      <title>Brief BLS training linked with better bystander CPR · 15 Dec</title>
+      <link>https://paramedicpapers.com/episodes/2026-12-15/</link>
+      <description>1 paper: Brief BLS training linked with better bystander CPR</description>
+      <content:encoded><![CDATA[<p>1 paper: Brief BLS training linked with better bystander CPR</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1186/s12873-026-01792-5">Brief BLS training linked with better bystander CPR <em>(BMC Emergency Medicine)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-12-15/">Show notes and transcript</a></p>]]></content:encoded>
+      <pubDate>Tue, 15 Dec 2026 05:31:32 +1100</pubDate>
+      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-12-15.mp3</guid>
+      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-12-15.mp3" length="380396" type="audio/mpeg"/>
+      <itunes:duration>94</itunes:duration>
+      <itunes:summary>1 paper: Brief BLS training linked with better bystander CPR</itunes:summary>
+      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-12-15.txt" type="text/plain" language="en-au"/>
+    </item>
+    <item>
       <title>Prehospital tourniquets: complications uncommon despite misuse · 14 Dec</title>
       <link>https://paramedicpapers.com/episodes/2026-12-14/</link>
       <description>2 papers: Prehospital tourniquets: complications uncommon despite misuse; Blended learning for paediatric seizure training</description>
@@ -429,20 +443,6 @@
       <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-16.txt" type="text/plain" language="en-au"/>
-    </item>
-    <item>
-      <title>Airway assistant training halved sim intubation time · 15 Nov</title>
-      <link>https://paramedicpapers.com/episodes/2026-11-15/</link>
-      <description>4 papers: Airway assistant training halved sim intubation time; Numbers for when on-scene ROSC stops happening; Co-dispatch modelled to cut OHCA response times; Social support buffers the violence-to-burnout pathway</description>
-      <content:encoded><![CDATA[<p>4 papers: Airway assistant training halved sim intubation time; Numbers for when on-scene ROSC stops happening; Co-dispatch modelled to cut OHCA response times; Social support buffers the violence-to-burnout pathway</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1080/10903127.2026.2761043">Airway assistant training halved sim intubation time <em>(Prehospital Emergency Care)</em></a></li><li><a href="https://doi.org/10.3390/jcm15218484">Numbers for when on-scene ROSC stops happening <em>(Journal of Clinical Medicine)</em></a></li><li><a href="https://doi.org/10.3390/jcm15218237">Co-dispatch modelled to cut OHCA response times <em>(Journal of Clinical Medicine)</em></a></li><li><a href="https://doi.org/10.3390/healthcare14213607">Social support buffers the violence-to-burnout pathway <em>(Healthcare)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-11-15/">Show notes and transcript</a></p>]]></content:encoded>
-      <pubDate>Sun, 15 Nov 2026 05:32:41 +1100</pubDate>
-      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-11-15.mp3</guid>
-      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-11-15.mp3" length="1226348" type="audio/mpeg"/>
-      <itunes:duration>306</itunes:duration>
-      <itunes:summary>4 papers: Airway assistant training halved sim intubation time; Numbers for when on-scene ROSC stops happening; Co-dispatch modelled to cut OHCA response times; Social support buffers the violence-to-burnout pathway</itunes:summary>
-      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-15.txt" type="text/plain" language="en-au"/>
     </item>
   </channel>
 </rss>
