@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-13T18:21:00Z",
-  "lastUpdatedSydney": "2026-12-14 05:21 AEDT",
-  "lastUpdatedDate": "2026-12-14",
+  "lastUpdated": "2026-12-14T18:20:20Z",
+  "lastUpdatedSydney": "2026-12-15 05:20 AEDT",
+  "lastUpdatedDate": "2026-12-15",
   "featuredPapers": [
     {
       "id": "10.1016/j.resplu.2026.101580",
@@ -1020,32 +1020,49 @@
   ],
   "funFact": {
     "category": "weird",
-    "fact": "Your liver can regenerate from just 25% of its tissue. It's the only internal organ that can do this. Hepatocytes divide until the original mass is restored, then they just... stop. Nobody's entirely sure how they know when to stop."
+    "fact": "Maggot therapy is still used in modern wound care. Sterile maggots of the green bottle fly are placed in wounds where they eat dead tissue, secrete antimicrobial compounds, and stimulate healing. Medicare covers it in the US. It's gross. It works."
   },
   "tldr": {
-    "date": "2026-12-14",
-    "paperCount": 2,
-    "summary": "A quiet day. The standout: French trauma data showing prehospital tourniquets rarely cause harm — an 8.7% complication rate despite two-thirds being applied inappropriately.",
+    "date": "2026-12-15",
+    "paperCount": 1,
+    "summary": "A quiet day: one Thai simulation follow-up found a brief hands-on BLS session after dispatcher-assisted CPR exposure was linked with large gains in bystander compression quality and faster time to starting CPR.",
     "highlights": [
       {
-        "id": "43179665",
-        "pmid": "43179665",
-        "doi": "10.1016/j.injury.2026.113966",
-        "title": "Prehospital tourniquets: complications uncommon despite misuse",
-        "journal": "Injury",
-        "note": "8.7% complication rate (3 severe: 1 death, 2 amputations); 65.4% of tourniquets judged inappropriately applied; median ischaemia time 90 minutes; complications associated with AIS > 3, appropriate indication and vasopressor use"
-      },
-      {
-        "id": "10.5811/westjem.64633",
-        "pmid": "",
-        "doi": "10.5811/westjem.64633",
-        "title": "Blended learning for paediatric seizure training",
-        "journal": "Western Journal of Emergency Medicine",
-        "note": "89% (1,739/1,956) rated the training highly relevant to practice and 88% (1,721/1,956) reported increased self-efficacy in managing paediatric prehospital seizures; 50% picked blended learning and 37% in-person cases alone as most useful"
+        "id": "43181684",
+        "pmid": "43181684",
+        "doi": "10.1186/s12873-026-01792-5",
+        "title": "Brief BLS training linked with better bystander CPR",
+        "journal": "BMC Emergency Medicine",
+        "note": "Correct-depth compressions rose from 1% to 67%, mean depth 3.6→5.1 cm, high-quality compression fraction 0%→57%, time to CPR initiation 100→74 seconds, confidence 4/10→8/10 (all p≤0.007)"
       }
     ]
   },
   "dailyUpdates": [
+    {
+      "date": "2026-12-15",
+      "papers": [
+        {
+          "id": "43181684",
+          "title": "Incremental improvement in chest compression performance following brief BLS training after dispatcher-assisted CPR exposure",
+          "journal": "BMC Emergency Medicine",
+          "date": "2026-12-15",
+          "pmid": "43181684",
+          "doi": "10.1186/s12873-026-01792-5",
+          "summary": "A Thai quasi-experimental follow-up of 40 laypeople previously exposed to dispatcher-assisted CPR simulation found that a brief hands-on BLS session was associated with large gains in compression quality — correct-depth compressions rose from 1% to 67% — and faster time to starting CPR.",
+          "relevance": "🟡 Medium — Dispatcher-assisted CPR and bystander training are universal — the question is the same on Australian streets — but this is a small quasi-experimental manikin study with no control group, so it informs how DA-CPR follow-up training might work rather than proving it.",
+          "pubDate": "2026-09-21",
+          "topic": "Cardiac arrest",
+          "studyType": "Simulation",
+          "design": "Quasi-experimental pre-post follow-up of participants from a prior randomised dispatcher-assisted CPR simulation trial, reassessed on a manikin about six months later after brief BLS training",
+          "n": "40 adults (20 pairs), two manikin DA-CPR assessments each",
+          "finding": "Correct-depth compressions rose from 1% to 67%, mean depth 3.6→5.1 cm, high-quality compression fraction 0%→57%, time to CPR initiation 100→74 seconds, confidence 4/10→8/10 (all p≤0.007)",
+          "caveat": "No control group — every participant got the training, and post-training performance was compared with their own earlier assessment, so regression to the mean and practice effects can't be excluded",
+          "bottomLine": "Hypothesis-generating",
+          "shortTitle": "Brief BLS training linked with better bystander CPR",
+          "learningGoal": "Update my approach to supporting bystander CPR quality after dispatcher-assisted instructions."
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "papers": [
@@ -4740,151 +4757,6 @@
           "learningGoal": "Recognise terrain features and travel practices that increase the risk of head-first snow burial in backcountry settings."
         }
       ]
-    },
-    {
-      "date": "2026-11-15",
-      "papers": [
-        {
-          "id": "43024742",
-          "title": "Effect of airway assistant training on intubation time during simulated prehospital airway management: A pilot study",
-          "journal": "Prehospital Emergency Care",
-          "date": "2026-11-15",
-          "pmid": "43024742",
-          "doi": "10.1080/10903127.2026.2761043",
-          "summary": "An Australian pilot randomised simulation of 12 paramedic–ICP pairs found a one-hour airway assistant training course cut median intubation time in a continuously regurgitating airway from 102.5 to 53 seconds.",
-          "relevance": "🟡 Medium — Airway management at intubation is core business for crews across Australian services and the assistant role exists on every two-paramedic response — the open question is whether a 12-person manikin result holds on patients.",
-          "pubDate": "2026-11-13",
-          "topic": "Airway & ventilation",
-          "studyType": "Simulation",
-          "design": "Pilot randomised simulation study (SALAD manikin)",
-          "n": "12 qualified paramedics in two groups of 6, paired with intensive care paramedics",
-          "finding": "Median intubation time 53 s (IQR 19) trained vs 102.5 s (IQR 36) untrained, p = 0.009, very large effect size (Cohen's d = 1.86); no oesophageal intubations in either group",
-          "caveat": "Pilot simulation with 12 participants — no patient outcomes, and the authors call for larger studies",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "Airway assistant training halved sim intubation time",
-          "learningGoal": "Strengthen my ability to assist effectively during prehospital intubation in soiled or regurgitating airways."
-        },
-        {
-          "id": "43030628",
-          "title": "On-Scene Time-Dependent Probabilities of Return of Spontaneous Circulation and Favorable Neurological Outcome in Cases of Out-of-Hospital Cardiac Arrest with an Initial Shockable Rhythm: A Retrospective Study Using the National Utstein Data in Japan",
-          "journal": "Journal of Clinical Medicine",
-          "date": "2026-11-15",
-          "pmid": "43030628",
-          "doi": "10.3390/jcm15218484",
-          "summary": "A Japanese national Utstein cohort of 22,383 adults with shockable cardiogenic OHCA found the probability of subsequent on-scene ROSC fell from 6.97% at 10 minutes to 0.50% at 20 minutes of resuscitation, with favourable neurological outcome in 50.0% of under-75s achieving on-scene ROSC at or after 10 minutes.",
-          "relevance": "🟢 High — Shockable-rhythm resuscitation duration and transport decisions are made by paramedics across Australia, and this is a 22,383-patient national registry over six years.",
-          "pubDate": "2026-10-31",
-          "topic": "Cardiac arrest",
-          "studyType": "Registry",
-          "design": "Retrospective nationwide Utstein descriptive cohort, 2017–2022",
-          "n": "22,383 adults with cardiogenic OHCA and an initial shockable rhythm",
-          "finding": "Probability of subsequent on-scene ROSC 6.97% at 10 min and 0.50% at 20 min after EMS contact; favourable neurological outcome (CPC 1–2 at 1 month) in 50.0% of patients <75 and 20.5% of those ≥75 with on-scene ROSC at or after 10 min",
-          "caveat": "Descriptive Japanese EMS data — no causal claims, and the authors state it does not establish age-based criteria for prolonged resuscitation or transport",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "Numbers for when on-scene ROSC stops happening",
-          "learningGoal": "Weigh when ongoing on-scene resuscitation in shockable cardiac arrest remains worthwhile against early transport decisions."
-        },
-        {
-          "id": "43030381",
-          "title": "Modelled Response Times for Police and Fire Brigade Co-Dispatch to Out-of-Hospital Cardiac Arrest: A Geospatial Simulation Study in Vorarlberg, Austria",
-          "journal": "Journal of Clinical Medicine",
-          "date": "2026-11-15",
-          "pmid": "43030381",
-          "doi": "10.3390/jcm15218237",
-          "summary": "An Austrian geospatial simulation of 500 modelled OHCA locations found police and volunteer fire brigade co-dispatch cut modelled median first-unit response time from 9.81 to 5.41 minutes and lifted 10-minute coverage from 51.1% to 94.6%.",
-          "relevance": "🟡 Medium — A modelled European system with volunteer fire stations, but first-responder co-response to cardiac arrest is a live resourcing question for Australian services too.",
-          "pubDate": "2026-10-22",
-          "topic": "Cardiac arrest",
-          "studyType": "Modelling",
-          "design": "Geospatial routing simulation",
-          "n": "500 modelled OHCA locations served by 18 EMS, 28 police and 121 volunteer fire stations",
-          "finding": "Median first-unit response 9.81 min with EMS alone vs 5.45 min with police added, 7.36 min with fire added, 5.41 min with triple dispatch (paired median gain 4.34 min); locations reached within 10 min rose from 51.1% to 94.6%",
-          "caveat": "Purely modelled — fixed stations, assumed turnout times, continuous availability assumed, and the authors say operational validation is required",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "Co-dispatch modelled to cut OHCA response times",
-          "learningGoal": "Understand how co-dispatching first responders could reduce time to first unit in out-of-hospital cardiac arrest."
-        },
-        {
-          "id": "43028628",
-          "title": "Workplace Violence Exposure and Burnout Among Fire-Service-Based Paramedics in South Korea: The Indirect Association Through Post-Traumatic Stress Symptoms and the Moderating Roles of Social Support and Resilience",
-          "journal": "Healthcare",
-          "date": "2026-11-15",
-          "pmid": "43028628",
-          "doi": "10.3390/healthcare14213607",
-          "summary": "A South Korean cross-sectional study of 210 fire-service paramedics found workplace violence exposure was associated with burnout indirectly through post-traumatic stress symptoms, with social support weakening that pathway.",
-          "relevance": "🟡 Medium — South Korean fire-service paramedics, but violence exposure, PTSD symptoms and burnout are occupational realities for paramedics everywhere, and social support is something services can build.",
-          "pubDate": "2026-10-24",
-          "topic": "Workforce & wellbeing",
-          "studyType": "Cross-sectional",
-          "design": "Cross-sectional moderated mediation survey",
-          "n": "210 fire-service-based paramedics in Busan",
-          "finding": "Workplace violence exposure associated with burnout indirectly through post-traumatic stress symptoms; social support moderated the violence–PTSS (p = 0.002) and violence–burnout (p = 0.015) associations; resilience findings did not survive correction",
-          "caveat": "Cross-sectional self-report, and some social-support findings depended on excluding one influential observation",
-          "bottomLine": "Context only",
-          "shortTitle": "Social support buffers the violence-to-burnout pathway",
-          "learningGoal": "Understand how social support buffers the impact of workplace violence on my wellbeing and burnout risk."
-        },
-        {
-          "id": "43028633",
-          "title": "Associations of Secondary Traumatic Stress and Emotional Labor with Suicidal Ideation Among Emergency Dispatch Personnel in South Korea: A Cross-Sectional Moderated Mediation Analysis",
-          "journal": "Healthcare",
-          "date": "2026-11-15",
-          "pmid": "43028633",
-          "doi": "10.3390/healthcare14213612",
-          "summary": "A South Korean survey of 211 emergency dispatch personnel found secondary traumatic stress and depression were associated with suicidal ideation, with the indirect pathway through depression weakening as social support rose.",
-          "relevance": "🟡 Medium — Dispatchers sit upstream of every ambulance response, and the secondary-trauma and social-support findings speak to Australian ambulance communications centres too.",
-          "pubDate": "2026-10-26",
-          "topic": "Workforce & wellbeing",
-          "studyType": "Cross-sectional",
-          "design": "Cross-sectional moderated mediation survey",
-          "n": "211 fire-service emergency dispatch personnel in Busan and Gyeongnam",
-          "finding": "Conditional indirect association of secondary traumatic stress with suicidal ideation through depression fell from 0.191 at low social support to 0.013 at high; emotional labour pathways held only at low and mean support",
-          "caveat": "Cross-sectional, and key suicidal-ideation interaction terms were not significant in a Tobit sensitivity analysis",
-          "bottomLine": "Context only",
-          "shortTitle": "Dispatch stress, depression and suicidal ideation linked",
-          "learningGoal": "Understand how social support buffers secondary traumatic stress and depression in my emergency communication workforce."
-        },
-        {
-          "id": "43025314",
-          "title": "Apparent temperature, heat waves, and unintentional injury-related emergency medical service calls: A case-crossover study",
-          "journal": "Ecotoxicology and Environmental Safety",
-          "date": "2026-11-15",
-          "pmid": "43025314",
-          "doi": "10.1016/j.ecoenv.2026.121044",
-          "summary": "A Shanghai case-crossover study of 170,538 unintentional injury-related EMS calls found extreme apparent temperature (42.5 °C vs −2.9 °C) was associated with 21% higher odds of injury calls, peaking at 80% higher for traffic injuries.",
-          "relevance": "🟡 Medium — Shanghai demand data, but heat-driven injury call surges map straight onto Australian summers and the dispatch resourcing that comes with them.",
-          "pubDate": "2026-11-13",
-          "topic": "Operations & systems",
-          "studyType": "Case-control",
-          "design": "Time-stratified case-crossover with distributed lag models",
-          "n": "170,538 unintentional injury-related EMS calls, July 2021 – June 2025",
-          "finding": "Cumulative OR 1.21 (95% CI 1.12–1.31) comparing the 99th percentile apparent temperature (42.5 °C) with the exposure minimum; traffic injuries OR 1.80 (95% CI 1.56–2.07); adults 18–64 OR 1.38; heat waves OR 1.07",
-          "caveat": "Single Shanghai district, and comparisons across heat-wave definitions and exposure windows were exploratory",
-          "bottomLine": "Context only",
-          "shortTitle": "Hot days, more injury calls to ambulance services",
-          "learningGoal": "Understand how extreme heat drives demand surges and injury risk in Australian ambulance operations."
-        },
-        {
-          "id": "43026539",
-          "title": "The global research landscape of emergency medical services in out-of-hospital cardiac arrest",
-          "journal": "International Journal of Emergency Medicine",
-          "date": "2026-11-15",
-          "pmid": "43026539",
-          "doi": "10.1186/s12245-026-01408-6",
-          "summary": "A US-led bibliometric analysis of 3,005 Web of Science records from 1972–2026 mapped EMS-focused OHCA research, showing output above 200 papers a year since 2022 and registry-centred international collaboration.",
-          "relevance": "🟡 Medium — A map of the research field rather than a clinical result — background on where EMS-OHCA evidence comes from and how much of it flows through the big registries.",
-          "pubDate": "2026-11-13",
-          "topic": "Cardiac arrest",
-          "studyType": "Other",
-          "design": "Retrospective bibliometric analysis (Web of Science, VOSviewer)",
-          "n": "3,005 records, 1972 – June 2026",
-          "finding": "Annual output peaked at 244 publications in 2021 and stayed above 200 from 2022–2025; Resuscitation published 23.1% of records; the US led with 34.0%, then Japan 12.5% and Canada 9.4%",
-          "caveat": "Bibliometrics only — publication counts and co-citations, no clinical findings",
-          "bottomLine": "Context only",
-          "shortTitle": "Mapping 50 years of EMS cardiac arrest research",
-          "learningGoal": "Understand how international registry-based collaboration shapes the prehospital cardiac arrest evidence I apply in practice."
-        }
-      ]
     }
   ],
   "weeklyTldr": {
@@ -4980,21 +4852,21 @@
   },
   "archive": {
     "url": "data/papers-archive.json",
-    "version": "2026-12-13T18:21:00Z",
-    "days": 122,
-    "papers": 680,
+    "version": "2026-12-14T18:20:20Z",
+    "days": 123,
+    "papers": 687,
     "from": "2026-04-21",
-    "to": "2026-11-14",
+    "to": "2026-11-15",
     "topics": {
-      "Airway & ventilation": 30,
+      "Airway & ventilation": 31,
       "Cardiac (non-arrest)": 22,
-      "Cardiac arrest": 189,
+      "Cardiac arrest": 192,
       "Education & preparedness": 1,
       "Education & training": 41,
       "Mental health (patients)": 9,
       "Obstetrics": 8,
       "Older people": 5,
-      "Operations & systems": 113,
+      "Operations & systems": 114,
       "Other": 15,
       "Paediatrics": 54,
       "Pain & sedation": 14,
@@ -5003,7 +4875,7 @@
       "Stroke & neuro": 25,
       "Toxicology": 16,
       "Trauma": 86,
-      "Workforce & wellbeing": 32
+      "Workforce & wellbeing": 34
     }
   }
 }
