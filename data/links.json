@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "latest": [
   {
-   "key": "43175551",
-   "title": "Laryngeal tube most common final airway in OHCA",
-   "topic": "Airway & ventilation",
-   "finding": "Laryngeal tube was the final documented airway in 575/823 (69.9%) events, including 71.7% of basic-team events; failed ETI followed by laryngeal tube was documented in 27 events (3.3%), and laryngeal tube followed by ETI in 13/248 (5.2%) final-ETI events."
+   "key": "43179665",
+   "title": "Prehospital tourniquets: complications uncommon despite misuse",
+   "topic": "Trauma",
+   "finding": "8.7% complication rate (3 severe: 1 death, 2 amputations); 65.4% of tourniquets judged inappropriately applied; median ischaemia time 90 minutes; complications associated with AIS > 3, appropriate indication and vasopressor use"
+  },
+  {
+   "key": "doi-10-5811-westjem-64633",
+   "title": "Blended learning for paediatric seizure training",
+   "topic": "Education & training",
+   "finding": "89% (1,739/1,956) rated the training highly relevant to practice and 88% (1,721/1,956) reported increased self-efficacy in managing paediatric prehospital seizures; 50% picked blended learning and 37% in-person cases alone as most useful"
   }
  ],
  "episode": {
-  "date": "2026-12-13",
-  "title": "Who crashes: Victorian ambulance risk factors · 13 Dec",
-  "page": "/episodes/2026-12-13/"
+  "date": "2026-12-14",
+  "title": "Prehospital tourniquets: complications uncommon despite misuse · 14 Dec",
+  "page": "/episodes/2026-12-14/"
  }
 }
