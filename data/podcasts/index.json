@@ -1,5 +1,29 @@
 [
  {
+  "id": "resus-room",
+  "name": "The Resus Room",
+  "publisher": "Simon, Rob & James",
+  "focus": "UK emergency and prehospital evidence, papers of the month",
+  "region": "UK",
+  "site": "https://www.theresusroom.co.uk",
+  "art": "data/podcasts/art/resus-room.jpg",
+  "episodes": 294,
+  "latest": "2026-12-15",
+  "updated": "2026-12-15"
+ },
+ {
+  "id": "ambulance-insights",
+  "name": "Ambulance Insights",
+  "publisher": "Lindsay Mackay & Han-Wei Lee",
+  "focus": "Rural and metropolitan ambulance care: equity, access and training",
+  "region": "AU",
+  "site": "https://ambulanceinsights.buzzsprout.com",
+  "art": "data/podcasts/art/ambulance-insights.jpg",
+  "episodes": 6,
+  "latest": "2026-12-15",
+  "updated": "2026-12-15"
+ },
+ {
   "id": "prehospital-care-podcast",
   "name": "Pre-Hospital Care Podcast",
   "publisher": "Eoin Walker",
@@ -118,18 +142,6 @@
   "episodes": 268,
   "latest": "2026-12-02",
   "updated": "2026-12-03"
- },
- {
-  "id": "resus-room",
-  "name": "The Resus Room",
-  "publisher": "Simon, Rob & James",
-  "focus": "UK emergency and prehospital evidence, papers of the month",
-  "region": "UK",
-  "site": "https://www.theresusroom.co.uk",
-  "art": "data/podcasts/art/resus-room.jpg",
-  "episodes": 293,
-  "latest": "2026-12-01",
-  "updated": "2026-12-01"
  },
  {
   "id": "em-cases",
@@ -261,18 +273,6 @@
   "art": "data/podcasts/art/critical-clinician.jpg",
   "episodes": 35,
   "latest": "2026-07-29",
-  "updated": "2026-10-08"
- },
- {
-  "id": "ambulance-insights",
-  "name": "Ambulance Insights",
-  "publisher": "Lindsay Mackay & Han-Wei Lee",
-  "focus": "Rural and metropolitan ambulance care: equity, access and training",
-  "region": "AU",
-  "site": "https://ambulanceinsights.buzzsprout.com",
-  "art": "data/podcasts/art/ambulance-insights.jpg",
-  "episodes": 5,
-  "latest": "2026-05-25",
   "updated": "2026-10-08"
  },
  {
