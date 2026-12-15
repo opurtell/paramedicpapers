@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "posts": [
+  {
+   "date": "2026-12-15",
+   "type": "reel",
+   "key": "2026-12-15-reel",
+   "hook": "Lights and sirens through an intersection. Only one had higher crash odds.",
+   "permalink": "https://www.instagram.com/reel/Dg82hXAqLbz/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-15-reel.jpg",
+   "papers": [
+    "43172791"
+   ]
+  },
   {
    "date": "2026-12-14",
    "hook": "Most tourniquets were placed 'wrongly'. Complications stayed rare.",
@@ -297,15 +308,6 @@
    "cover": "https://social.paramedicpapers.com/covers/2026-11-23.jpg",
    "papers": [
     "42150044"
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "hook": "Gastric distension after OHCA similar across airways",
-   "permalink": "https://www.instagram.com/p/DgCRc-XE4hd/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-11-22.jpg",
-   "papers": [
-    "43064337"
    ]
   }
  ]
