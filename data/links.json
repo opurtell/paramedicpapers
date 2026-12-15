@@ -1,22 +1,16 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "latest": [
   {
-   "key": "43179665",
-   "title": "Prehospital tourniquets: complications uncommon despite misuse",
-   "topic": "Trauma",
-   "finding": "8.7% complication rate (3 severe: 1 death, 2 amputations); 65.4% of tourniquets judged inappropriately applied; median ischaemia time 90 minutes; complications associated with AIS > 3, appropriate indication and vasopressor use"
-  },
-  {
-   "key": "doi-10-5811-westjem-64633",
-   "title": "Blended learning for paediatric seizure training",
-   "topic": "Education & training",
-   "finding": "89% (1,739/1,956) rated the training highly relevant to practice and 88% (1,721/1,956) reported increased self-efficacy in managing paediatric prehospital seizures; 50% picked blended learning and 37% in-person cases alone as most useful"
+   "key": "43181684",
+   "title": "Brief BLS training linked with better bystander CPR",
+   "topic": "Cardiac arrest",
+   "finding": "Correct-depth compressions rose from 1% to 67%, mean depth 3.6→5.1 cm, high-quality compression fraction 0%→57%, time to CPR initiation 100→74 seconds, confidence 4/10→8/10 (all p≤0.007)"
   }
  ],
  "episode": {
-  "date": "2026-12-14",
-  "title": "Prehospital tourniquets: complications uncommon despite misuse · 14 Dec",
-  "page": "/episodes/2026-12-14/"
+  "date": "2026-12-15",
+  "title": "Brief BLS training linked with better bystander CPR · 15 Dec",
+  "page": "/episodes/2026-12-15/"
  }
 }
