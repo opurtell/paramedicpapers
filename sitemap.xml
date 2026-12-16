@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://paramedicpapers.com/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://paramedicpapers.com/about.html</loc>
@@ -12,15 +12,15 @@
   </url>
   <url>
     <loc>https://paramedicpapers.com/links.html</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://paramedicpapers.com/topics/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://paramedicpapers.com/daily/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://paramedicpapers.com/episodes/</loc>
@@ -28,11 +28,11 @@
   </url>
   <url>
     <loc>https://paramedicpapers.com/topics/airway-and-ventilation/</loc>
-    <lastmod>2026-12-13</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://paramedicpapers.com/topics/cardiac-arrest/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://paramedicpapers.com/topics/cardiac-non-arrest/</loc>
@@ -40,7 +40,7 @@
   </url>
   <url>
     <loc>https://paramedicpapers.com/topics/education-and-training/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://paramedicpapers.com/topics/mental-health-patients/</loc>
@@ -68,7 +68,7 @@
   </url>
   <url>
     <loc>https://paramedicpapers.com/topics/respiratory/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://paramedicpapers.com/topics/sepsis-and-infection/</loc>
@@ -76,19 +76,23 @@
   </url>
   <url>
     <loc>https://paramedicpapers.com/topics/stroke-and-neuro/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://paramedicpapers.com/topics/toxicology/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://paramedicpapers.com/topics/trauma/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://paramedicpapers.com/topics/workforce-and-wellbeing/</loc>
     <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
+    <loc>https://paramedicpapers.com/daily/2026-12-17/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://paramedicpapers.com/daily/2026-12-16/</loc>
@@ -629,6 +633,42 @@
   <url>
     <loc>https://paramedicpapers.com/episodes/2026-11-17/</loc>
     <lastmod>2026-11-17</lastmod>
+  </url>
+  <url>
+    <loc>https://paramedicpapers.com/papers/doi-10-1186-s13049-026-01743-w/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://paramedicpapers.com/papers/doi-10-1038-s41598-026-84438-7/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://paramedicpapers.com/papers/43196846/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://paramedicpapers.com/papers/43195885/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://paramedicpapers.com/papers/43192821/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://paramedicpapers.com/papers/43191863/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://paramedicpapers.com/papers/43191854/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://paramedicpapers.com/papers/43191405/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://paramedicpapers.com/papers/43186479/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://paramedicpapers.com/papers/doi-10-1186-s13049-026-01735-w/</loc>
