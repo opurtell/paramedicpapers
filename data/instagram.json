@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "posts": [
+  {
+   "date": "2026-12-16",
+   "hook": "Nearly one in three paramedics screened positive for depression",
+   "permalink": "https://www.instagram.com/p/DhAEjzXE_kN/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-16.jpg",
+   "papers": [
+    "43186644",
+    "43188713",
+    "10.1186/s12873-026-01851-x",
+    "10.1186/s13049-026-01735-w"
+   ]
+  },
   {
    "date": "2026-12-15",
    "hook": "Brief BLS training linked with better bystander CPR",
@@ -299,15 +311,6 @@
     "43076208",
     "43076168",
     "43075951"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "hook": "Measuring CPR ventilation rate with capnography",
-   "permalink": "https://www.instagram.com/p/DgHbC3BE9dq/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-11-24.jpg",
-   "papers": [
-    "10.1016/j.resplu.2026.101564"
    ]
   }
  ]

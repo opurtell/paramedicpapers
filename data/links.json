@@ -1,16 +1,34 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "latest": [
   {
-   "key": "43181684",
-   "title": "Brief BLS training linked with better bystander CPR",
-   "topic": "Cardiac arrest",
-   "finding": "Correct-depth compressions rose from 1% to 67%, mean depth 3.6→5.1 cm, high-quality compression fraction 0%→57%, time to CPR initiation 100→74 seconds, confidence 4/10→8/10 (all p≤0.007)"
+   "key": "43186644",
+   "title": "Gender gap in paramedics' depression and PTSD screens",
+   "topic": "Workforce & wellbeing",
+   "finding": "32% screened positive for MDD and 29% for pPTSD; rates higher in women (MDD 35% vs 30%, pPTSD 34% vs 25%); chronic disease, perceived unsafe work and worsened work demands were associated with both across genders"
+  },
+  {
+   "key": "43188713",
+   "title": "German registry tracks prehospital transfusion for trauma",
+   "topic": "Trauma",
+   "finding": "Prehospital transfusion remains rare in Germany and transfused patients present with high injury severity; a trend toward lower mortality in transfused trauma patients compared with trauma-registry comparators"
+  },
+  {
+   "key": "doi-10-1186-s12873-026-01851-x",
+   "title": "Prehospital stroke notification linked to faster thrombolysis",
+   "topic": "Stroke & neuro",
+   "finding": "Median door-to-needle time fell from 68 to 43 minutes; door-to-needle ≤60 minutes rose from 27.7% to 76.9% (RR 2.78); favourable discharge mRS 0–2 more frequent (61.5% vs 43.1%); no increase in symptomatic intracranial haemorrhage (4.6% vs 6.2%)"
+  },
+  {
+   "key": "doi-10-1186-s13049-026-01735-w",
+   "title": "Point-of-care sodium testing in severe exercise-associated hyponatraemia",
+   "topic": "Other",
+   "finding": "Prehospital arterial blood gas with electrolyte panel demonstrated profound hyponatraemia; the authors report it increased diagnostic confidence, supported avoiding further fluid, and guided prehospital hypertonic saline; no osmotic demyelination on follow-up"
   }
  ],
  "episode": {
-  "date": "2026-12-15",
-  "title": "Brief BLS training linked with better bystander CPR · 15 Dec",
-  "page": "/episodes/2026-12-15/"
+  "date": "2026-12-16",
+  "title": "Gender gap in paramedics' depression and PTSD screens · 16 Dec",
+  "page": "/episodes/2026-12-16/"
  }
 }
