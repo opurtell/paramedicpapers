@@ -1,120 +1,120 @@
 {
- "id": "2026-12-12",
- "span": "5 – 12 Dec 2026",
- "created": "2026-12-12T00:01:45Z",
+ "id": "2026-12-16",
+ "span": "9 – 16 Dec 2026",
+ "created": "2026-12-16T00:02:32Z",
  "est_minutes": 10,
  "questions": [
   {
-   "paper_id": "43152682",
-   "short_title": "Many neuro emergencies missed in 'found down' patients",
-   "topic": "Stroke & neuro",
-   "question": "In a cohort of patients transported for 'person down', which group of neurologic emergencies was missed most often by crews?",
-   "options": [
-    "All three were missed at similar rates",
-    "Seizures",
-    "Traumatic brain injury",
-    "Stroke"
-   ],
-   "answer": 3,
-   "explanation": "Stroke was missed in 37% of cases, compared with 24% of TBI and 21% of seizures. Keep in mind the outcome came from ED codes versus crew documentation, so some 'misses' may reflect paperwork rather than recognition failure."
-  },
-  {
-   "paper_id": "43160290",
-   "short_title": "Drone AEDs could shave minutes off rural response",
-   "topic": "Cardiac arrest",
-   "question": "In the drone AED modelling study, where was the benefit of drone delivery over road ambulance greatest?",
-   "options": [
-    "Dense urban centres with grid road networks",
-    "Flat inland farming regions",
-    "Areas close to major hospitals",
-    "Mountainous and coastal terrain"
-   ],
-   "answer": 3,
-   "explanation": "The biggest time savings appeared in mountainous and coastal terrain, where geography slows road response. It's a model only — no actual drone flights were flown, so results are hypothesis-generating."
-  },
-  {
-   "paper_id": "43162221",
-   "short_title": "E-scooter trauma: half drinking, few helmeted",
-   "topic": "Trauma",
-   "question": "In the e-scooter trauma study, which prehospital-relevant feature stood out among injured riders?",
-   "options": [
-    "Only 40% arrived by ambulance",
-    "Helmet use was documented in most patients",
-    "Over 60% needed surgery",
-    "Alcohol was documented in 51% of patients"
-   ],
-   "answer": 3,
-   "explanation": "Alcohol was documented in 51% of e-scooter injury presentations, which is why the authors call the burden preventable. Keep in mind it was a single regional ED using triage-note keyword searches, during COVID-era travel patterns, so it describes context rather than proving a trend."
-  },
-  {
-   "paper_id": "10.1016/j.resplu.2026.101580",
-   "short_title": "Infant CPR: compressing from the head wins",
-   "topic": "Paediatrics",
-   "question": "In the infant CPR manikin trial, what was the main reason side and foot positions fell short of the head position for compression quality?",
-   "options": [
-    "Compressor grip fatigue",
-    "Inconsistent compression depth",
-    "Poor chest recoil",
-    "Inadequate compression rate"
-   ],
-   "answer": 2,
-   "explanation": "Recoil was the principal driver of the quality gap, especially from the side. Keep in mind this was a manikin trial with healthcare providers in a neonatal context, so ambulance ergonomics and real infants may differ."
-  },
-  {
-   "paper_id": "43164521",
-   "short_title": "Ambulance data valued for alcohol-harm planning",
+   "paper_id": "43172791",
+   "short_title": "Who crashes: Victorian ambulance risk factors",
    "topic": "Operations & systems",
-   "question": "In a co-design workshop exploring local alcohol-harm planning, stakeholders saw ambulance surveillance data as valuable mainly because of what feature?",
+   "question": "The study linked lights-and-sirens response and carrying a patient to lower crash odds. What's the best read on that?",
    "options": [
-    "Its universal coverage of all drug and alcohol presentations nationwide",
-    "Its ability to replace the need for other local datasets",
-    "Its ability to predict which events will cause future harm",
-    "Its ability to pinpoint alcohol-related harms with fine geographic and temporal detail"
-   ],
-   "answer": 3,
-   "explanation": "Stakeholders valued the data's high temporal and geographic precision for locally relevant planning and advocacy. It was seen as one resource to combine with other datasets, and the finding comes from a single half-day workshop with 10 participants, not measured impact."
-  },
-  {
-   "paper_id": "43167601",
-   "short_title": "Recovery position instead of CPR: a training gap",
-   "topic": "Education & training",
-   "question": "According to the review, inappropriate recovery position use instead of CPR in out-of-hospital cardiac arrest was most frequent in which group?",
-   "options": [
-    "Rescuers with recent CPR training",
-    "Rescuers with no CPR training at all",
-    "Rescuers guided by dispatchers",
-    "Rescuers trained only in compression-only CPR"
+    "These likely reflect trip type and confounding, not real protection",
+    "Patients on board prompt more cautious driving overall",
+    "Sirens reliably warn other drivers, making responses safer",
+    "Single responder crews were the main reason for the drop"
    ],
    "answer": 0,
-   "explanation": "One study found recent training was paradoxically linked to more frequent recovery position use instead of CPR, likely because courses overemphasise it. The evidence comes from a narrative review, so this is hypothesis-generating rather than proven."
+   "explanation": "The authors caution these are observational associations with substantial missing data, and the lower odds probably reflect the kind of trips these are rather than sirens or patients being protective."
   },
   {
-   "paper_id": "43159012",
-   "short_title": "Canada's prehospital STEMI pathways, mapped",
-   "topic": "Cardiac (non-arrest)",
-   "question": "In a Canadian survey of prehospital STEMI services, what was the most commonly reported barrier to prehospital STEMI care?",
+   "paper_id": "43179665",
+   "short_title": "Prehospital tourniquets: complications uncommon despite misuse",
+   "topic": "Trauma",
+   "question": "In this cohort, what happened when tourniquets were applied inappropriately? Most complications occurred in patients with which feature?",
    "options": [
-    "Catheterisation lab staffing",
-    "ECG transmission issues",
-    "Infrastructure support",
-    "Timing and availability of PCI staff"
+    "Prolonged ischaemia times beyond 90 minutes",
+    "An appropriately indicated tourniquet use",
+    "Extremity injuries without haemorrhage",
+    "Application by a non-specialist clinician"
    ],
    "answer": 1,
-   "explanation": "ECG transmission issues were the top barrier, reported by 56% of respondents, ahead of cath lab staffing at 46%. Keep in mind these are self-reported perceptions from services, not linked patient outcomes."
+   "explanation": "Complications were actually associated with appropriate indication, along with AIS > 3 and vasopressor use, so inappropriate placement wasn't the main driver of harm. Keep in mind this was a small, retrospective study in a physician-staffed French system, so it supports current practice but doesn't prove tourniquets are risk-free when misapplied."
   },
   {
-   "paper_id": "43167821",
-   "short_title": "Heat and the ambulance calls that spike",
-   "topic": "Operations & systems",
-   "question": "Which diagnosis showed the strongest association with extreme heat in this study of ambulance demand?",
+   "paper_id": "43186644",
+   "short_title": "Gender gap in paramedics' depression and PTSD screens",
+   "topic": "Workforce & wellbeing",
+   "question": "During COVID-19, which factor was linked to positive screens for both depression and probable PTSD in paramedics of both genders?",
    "options": [
-    "Syncope",
-    "Stroke",
-    "Hypertension",
-    "Dyspnoea"
+    "Recent graduate status",
+    "Single marital status",
+    "Perceived unsafe work",
+    "Rural posting location"
    ],
    "answer": 2,
-   "explanation": "Hypertension calls had the highest odds ratio at 1.83. Keep in mind this came from two pre-pandemic years in one Chinese city, with diagnoses recorded at dispatch, so treat it as context rather than something to apply locally."
+   "explanation": "Perceived unsafe work (along with chronic disease and worsened work demands) was associated with both screens across genders. These were self-reported pandemic-era screens, not clinical diagnoses."
+  },
+  {
+   "paper_id": "43150028",
+   "short_title": "Paediatric trauma evidence skips the ambulance phase",
+   "topic": "Paediatrics",
+   "question": "Why did the authors reject a broad meta-analysis of paediatric trauma outcomes across the included studies?",
+   "options": [
+    "The risk-of-bias assessment found all included studies were too biased to pool",
+    "Too few studies were published within the search period to allow pooling",
+    "The studies used non-comparable populations and different ways of reporting mechanisms and severity",
+    "Pooling was unnecessary because all studies reported identical outcome definitions"
+   ],
+   "answer": 2,
+   "explanation": "Mechanisms, mortality, length of stay and severity were reported using non-exchangeable source populations and denominators, so pooling would be misleading. Keep in mind the evidence base was almost entirely hospital-based, with limited prehospital data."
+  },
+  {
+   "paper_id": "43155578",
+   "short_title": "Who might qualify for initial DSED in OHCA",
+   "topic": "Cardiac arrest",
+   "question": "What did this study find about the patients who needed two or more defibrillation attempts during out-of-hospital cardiac arrest?",
+   "options": [
+    "They made up 63% of all shocked patients",
+    "They rarely survived to 30 days",
+    "They had better survival than patients shocked once",
+    "They were mostly in non-shockable rhythms"
+   ],
+   "answer": 0,
+   "explanation": "Of 7,280 shocked patients, 4,591 (63%) received two or more defibrillation attempts, with 28% surviving to 30 days. This only sizes the potential DSED candidate group — DSED itself was never compared with standard shocks, so the findings are hypothesis-generating."
+  },
+  {
+   "paper_id": "43147289",
+   "short_title": "REDPEN score flags penetrating-trauma bleeding",
+   "topic": "Trauma",
+   "question": "Using the REDPEN score, what happens as you raise the threshold from ≥2 points to ≥4 points?",
+   "options": [
+    "Specificity rises sharply while sensitivity falls",
+    "Sensitivity rises while specificity falls",
+    "Both sensitivity and specificity rise",
+    "NPV rises while PPV falls"
+   ],
+   "answer": 0,
+   "explanation": "At ≥2 points the score is sensitive (0.85) for ruling out severe haemorrhage, while ≥4 points is highly specific (0.98) for ruling it in. It's a retrospective derivation from one registry, so it needs external validation before bedside use."
+  },
+  {
+   "paper_id": "43153570",
+   "short_title": "Paediatric early warning scores: patchy prehospital evidence",
+   "topic": "Paediatrics",
+   "question": "According to this systematic review, how well did prehospital paediatric early warning scores predict hospital admission?",
+   "options": [
+    "Well, but only when combined with SIPA",
+    "Strongly, especially in children under 4",
+    "Reliably, once a threshold above 7 was used",
+    "Poorly, with insufficient discrimination"
+   ],
+   "answer": 3,
+   "explanation": "PEWS performed inadequately for predicting hospital admission, though it was moderately useful for combined ICU admission or mortality. Only eight heterogeneous studies were included, so findings are hypothesis-generating rather than practice-changing."
+  },
+  {
+   "paper_id": "43148040",
+   "short_title": "Breathing-verification tool no faster to compressions",
+   "topic": "Cardiac arrest",
+   "question": "A dispatch centre used a breathing verification tool when callers described an unconscious patient with uncertain breathing. What did the study find about time to the first telecommunicator-assisted chest compression?",
+   "options": [
+    "Compressions started faster when the tool was used",
+    "The tool only helped when bystanders had already started CPR",
+    "Compressions started about 5 minutes slower with the tool",
+    "The tool made no significant difference to compression times"
+   ],
+   "answer": 3,
+   "explanation": "Time to first compression was 4.7 minutes with the tool versus 3.9 without, which was not a significant difference. Among recognised arrests, the tool was actually linked to slower recognition, and the single-centre retrospective design means this is hypothesis-generating only."
   }
  ]
 }
