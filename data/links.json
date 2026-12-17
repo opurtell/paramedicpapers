@@ -1,34 +1,28 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "latest": [
   {
-   "key": "43186644",
-   "title": "Gender gap in paramedics' depression and PTSD screens",
-   "topic": "Workforce & wellbeing",
-   "finding": "32% screened positive for MDD and 29% for pPTSD; rates higher in women (MDD 35% vs 30%, pPTSD 34% vs 25%); chronic disease, perceived unsafe work and worsened work demands were associated with both across genders"
-  },
-  {
-   "key": "43188713",
-   "title": "German registry tracks prehospital transfusion for trauma",
+   "key": "43191854",
+   "title": "Ten years of civilian prehospital tourniquets in Denmark",
    "topic": "Trauma",
-   "finding": "Prehospital transfusion remains rare in Germany and transfused patients present with high injury severity; a trend toward lower mortality in transfused trauma patients compared with trauma-registry comparators"
+   "finding": "Initial bleeding control documented in 91.0% (EMS), 95.5% (police) and 75.0% (layperson); prehospital loosening in 53.6% of layperson applications and conversion/replacement in 39.3%; 30-day survival 199/210 (94.8%)"
   },
   {
-   "key": "doi-10-1186-s12873-026-01851-x",
-   "title": "Prehospital stroke notification linked to faster thrombolysis",
-   "topic": "Stroke & neuro",
-   "finding": "Median door-to-needle time fell from 68 to 43 minutes; door-to-needle ≤60 minutes rose from 27.7% to 76.9% (RR 2.78); favourable discharge mRS 0–2 more frequent (61.5% vs 43.1%); no increase in symptomatic intracranial haemorrhage (4.6% vs 6.2%)"
+   "key": "43186479",
+   "title": "A quarter of first-responder alerts aren't arrests",
+   "topic": "Cardiac arrest",
+   "finding": "24.4% of alerts involved non-OHCA; leading diagnoses were syncope (18.4%) and unspecified diseases (14.6%); severe distress reported after 2.3% of OHCA attendances vs 1.5% of non-OHCA"
   },
   {
-   "key": "doi-10-1186-s13049-026-01735-w",
-   "title": "Point-of-care sodium testing in severe exercise-associated hyponatraemia",
-   "topic": "Other",
-   "finding": "Prehospital arterial blood gas with electrolyte panel demonstrated profound hyponatraemia; the authors report it increased diagnostic confidence, supported avoiding further fluid, and guided prehospital hypertonic saline; no osmotic demyelination on follow-up"
+   "key": "doi-10-1186-s13049-026-01743-w",
+   "title": "Early clot changes seen in prehospital severe TBI",
+   "topic": "Trauma",
+   "finding": "FIBTEM A5 below the 9 mm critical threshold in 7/12 patients (58.3%), median 8 mm; EXTEM clotting time prolonged in 3/13 (23.1%); samples drawn before tranexamic acid"
   }
  ],
  "episode": {
-  "date": "2026-12-16",
-  "title": "Gender gap in paramedics' depression and PTSD screens · 16 Dec",
-  "page": "/episodes/2026-12-16/"
+  "date": "2026-12-17",
+  "title": "Ten years of civilian prehospital tourniquets in Denmark · 17 Dec",
+  "page": "/episodes/2026-12-17/"
  }
 }
