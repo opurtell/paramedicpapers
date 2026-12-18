@@ -60,6 +60,18 @@
   "updated": "2026-12-14"
  },
  {
+  "id": "st-emlyns",
+  "name": "St Emlyn's",
+  "publisher": "St Emlyn's",
+  "focus": "Emergency medicine evidence, education and critical appraisal",
+  "region": "UK",
+  "site": "https://www.stemlynspodcast.org",
+  "art": "data/podcasts/art/st-emlyns.jpg",
+  "episodes": 356,
+  "latest": "2026-12-12",
+  "updated": "2026-12-18"
+ },
+ {
   "id": "emcrit",
   "name": "EMCrit",
   "publisher": "Dr Scott Weingart",
@@ -106,18 +118,6 @@
   "episodes": 111,
   "latest": "2026-12-09",
   "updated": "2026-12-10"
- },
- {
-  "id": "st-emlyns",
-  "name": "St Emlyn's",
-  "publisher": "St Emlyn's",
-  "focus": "Emergency medicine evidence, education and critical appraisal",
-  "region": "UK",
-  "site": "https://www.stemlynspodcast.org",
-  "art": "data/podcasts/art/st-emlyns.jpg",
-  "episodes": 355,
-  "latest": "2026-12-08",
-  "updated": "2026-12-09"
  },
  {
   "id": "rebel-cast",
