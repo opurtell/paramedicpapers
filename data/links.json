@@ -1,28 +1,34 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "latest": [
   {
-   "key": "43191854",
-   "title": "Ten years of civilian prehospital tourniquets in Denmark",
-   "topic": "Trauma",
-   "finding": "Initial bleeding control documented in 91.0% (EMS), 95.5% (police) and 75.0% (layperson); prehospital loosening in 53.6% of layperson applications and conversion/replacement in 39.3%; 30-day survival 199/210 (94.8%)"
-  },
-  {
-   "key": "43186479",
-   "title": "A quarter of first-responder alerts aren't arrests",
+   "key": "43197151",
+   "title": "Anatomical site of first adrenaline dose and ROSC",
    "topic": "Cardiac arrest",
-   "finding": "24.4% of alerts involved non-OHCA; leading diagnoses were syncope (18.4%) and unspecified diseases (14.6%); severe distress reported after 2.3% of OHCA attendances vs 1.5% of non-OHCA"
+   "finding": "Compared with IV antecubital, lower ROSC with IV foot/leg (OR 0.57), IO distal tibia (OR 0.62), IO femoral (OR 0.65), IO proximal tibia (OR 0.70), IO humeral (OR 0.75); hand/wrist and external jugular IV no different; similar pattern for survival to admission"
   },
   {
-   "key": "doi-10-1186-s13049-026-01743-w",
-   "title": "Early clot changes seen in prehospital severe TBI",
-   "topic": "Trauma",
-   "finding": "FIBTEM A5 below the 9 mm critical threshold in 7/12 patients (58.3%), median 8 mm; EXTEM clotting time prolonged in 3/13 (23.1%); samples drawn before tranexamic acid"
+   "key": "doi-10-1016-j-ajem-2026-11-041",
+   "title": "RSI and sedation-assisted intubation complication rates",
+   "topic": "Airway & ventilation",
+   "finding": "First-pass success 85.8% (RSI) vs 70.5% (SAI); new/worsening hypoxaemia aRR 0.93 and hypotension aRR 1.01, with roughly half the posterior probability in the equivalence region"
+  },
+  {
+   "key": "doi-10-1080-10903127-2026-2759768",
+   "title": "Agency analgesia delivery linked to trauma pain relief",
+   "topic": "Pain & sedation",
+   "finding": "Median agency-level rate of >2-point pain relief 34%; each 10% increase in analgesia administration associated with +6.6% (pharmacologic) and +11.8% (non-pharmacologic, e.g. splinting) absolute pain relief"
+  },
+  {
+   "key": "43192621",
+   "title": "CPR before EMS arrival and OHCA survival",
+   "topic": "Cardiac arrest",
+   "finding": "Survival after OHCA linked to whether and by whom resuscitation started before EMS arrival; effect sizes not in the available abstract"
   }
  ],
  "episode": {
-  "date": "2026-12-17",
-  "title": "Ten years of civilian prehospital tourniquets in Denmark · 17 Dec",
-  "page": "/episodes/2026-12-17/"
+  "date": "2026-12-18",
+  "title": "Anatomical site of first adrenaline dose and ROSC · 18 Dec",
+  "page": "/episodes/2026-12-18/"
  }
 }
