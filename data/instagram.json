@@ -3,6 +3,15 @@
  "posts": [
   {
    "date": "2026-12-19",
+   "hook": "Severely injured children often arrive late",
+   "permalink": "https://www.instagram.com/p/DhHy6l5k6E8/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-19.jpg",
+   "papers": [
+    "43205638"
+   ]
+  },
+  {
+   "date": "2026-12-19",
    "type": "reel",
    "key": "2026-12-19-reel",
    "hook": "Tourniquet's on. The clock's ticking. What happens to the limb?",
@@ -304,17 +313,6 @@
     "43103573",
     "43103574",
     "43103577"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "type": "reel",
-   "key": "2026-11-29-reel",
-   "hook": "Sepsis. Antibiotics early. Does the ambulance dose help?",
-   "permalink": "https://www.instagram.com/reel/DgTp3qXTubK/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-11-29-reel.jpg",
-   "papers": [
-    "43076168"
    ]
   }
  ]

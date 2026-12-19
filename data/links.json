@@ -1,34 +1,16 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "latest": [
   {
-   "key": "43197151",
-   "title": "Anatomical site of first adrenaline dose and ROSC",
-   "topic": "Cardiac arrest",
-   "finding": "Compared with IV antecubital, lower ROSC with IV foot/leg (OR 0.57), IO distal tibia (OR 0.62), IO femoral (OR 0.65), IO proximal tibia (OR 0.70), IO humeral (OR 0.75); hand/wrist and external jugular IV no different; similar pattern for survival to admission"
-  },
-  {
-   "key": "doi-10-1016-j-ajem-2026-11-041",
-   "title": "RSI and sedation-assisted intubation complication rates",
-   "topic": "Airway & ventilation",
-   "finding": "First-pass success 85.8% (RSI) vs 70.5% (SAI); new/worsening hypoxaemia aRR 0.93 and hypotension aRR 1.01, with roughly half the posterior probability in the equivalence region"
-  },
-  {
-   "key": "doi-10-1080-10903127-2026-2759768",
-   "title": "Agency analgesia delivery linked to trauma pain relief",
-   "topic": "Pain & sedation",
-   "finding": "Median agency-level rate of >2-point pain relief 34%; each 10% increase in analgesia administration associated with +6.6% (pharmacologic) and +11.8% (non-pharmacologic, e.g. splinting) absolute pain relief"
-  },
-  {
-   "key": "43192621",
-   "title": "CPR before EMS arrival and OHCA survival",
-   "topic": "Cardiac arrest",
-   "finding": "Survival after OHCA linked to whether and by whom resuscitation started before EMS arrival; effect sizes not in the available abstract"
+   "key": "43205638",
+   "title": "Severely injured children often arrive late",
+   "topic": "Trauma",
+   "finding": "22.8% of severe TBI, 40.4% of firearm and 39.7% of penetrating injuries were transported within 30 minutes; interfacility transfers had a median transport time of 282 minutes; helicopter transport (OR 20.78) and blunt mechanism (OR 4.4) were associated with transports exceeding 60 minutes"
   }
  ],
  "episode": {
-  "date": "2026-12-18",
-  "title": "Anatomical site of first adrenaline dose and ROSC · 18 Dec",
-  "page": "/episodes/2026-12-18/"
+  "date": "2026-12-19",
+  "title": "Severely injured children often arrive late · 19 Dec",
+  "page": "/episodes/2026-12-19/"
  }
 }
