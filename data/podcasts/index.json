@@ -1,5 +1,29 @@
 [
  {
+  "id": "ecritcare",
+  "name": "eCritCare",
+  "publisher": "Dr Swapnil Pawar & Dr Jose Chacko",
+  "focus": "Critical care trials and evidence, one topic per episode",
+  "region": "AU",
+  "site": "http://ecritcarepodcast.libsyn.com/website",
+  "art": "data/podcasts/art/ecritcare.jpg",
+  "episodes": 112,
+  "latest": "2026-12-18",
+  "updated": "2026-12-19"
+ },
+ {
+  "id": "core-em",
+  "name": "Core EM",
+  "publisher": "Core EM",
+  "focus": "Core emergency medicine topics, concise and practical",
+  "region": "US",
+  "site": "https://coreem.net",
+  "art": "data/podcasts/art/core-em.jpg",
+  "episodes": 237,
+  "latest": "2026-12-18",
+  "updated": "2026-12-19"
+ },
+ {
   "id": "prehospital-care-podcast",
   "name": "Pre-Hospital Care Podcast",
   "publisher": "Eoin Walker",
@@ -108,18 +132,6 @@
   "updated": "2026-12-10"
  },
  {
-  "id": "ecritcare",
-  "name": "eCritCare",
-  "publisher": "Dr Swapnil Pawar & Dr Jose Chacko",
-  "focus": "Critical care trials and evidence, one topic per episode",
-  "region": "AU",
-  "site": "http://ecritcarepodcast.libsyn.com/website",
-  "art": "data/podcasts/art/ecritcare.jpg",
-  "episodes": 111,
-  "latest": "2026-12-09",
-  "updated": "2026-12-10"
- },
- {
   "id": "rebel-cast",
   "name": "REBEL Cast",
   "publisher": "Dr Salim Rezaie",
@@ -152,18 +164,6 @@
   "site": "https://emergencymedicinecases.com",
   "art": "data/podcasts/art/em-cases.jpg",
   "episodes": 407,
-  "latest": "2026-12-01",
-  "updated": "2026-12-02"
- },
- {
-  "id": "core-em",
-  "name": "Core EM",
-  "publisher": "Core EM",
-  "focus": "Core emergency medicine topics, concise and practical",
-  "region": "US",
-  "site": "https://coreem.net",
-  "art": "data/podcasts/art/core-em.jpg",
-  "episodes": 236,
   "latest": "2026-12-01",
   "updated": "2026-12-02"
  },
