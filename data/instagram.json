@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "posts": [
+  {
+   "date": "2026-12-19",
+   "type": "reel",
+   "key": "2026-12-19-reel",
+   "hook": "Tourniquet's on. The clock's ticking. What happens to the limb?",
+   "permalink": "https://www.instagram.com/reel/DhHJslvTa3a/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-19-reel.jpg",
+   "papers": [
+    "43179665"
+   ]
+  },
   {
    "date": "2026-12-18",
    "hook": "Where you push the adrenaline may matter more than the route",
@@ -304,15 +315,6 @@
    "cover": "https://social.paramedicpapers.com/covers/2026-11-29-reel.jpg",
    "papers": [
     "43076168"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "hook": "Electronic prehospital records far more complete than paper",
-   "permalink": "https://www.instagram.com/p/DgRuOfXk6Ky/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-11-28.jpg",
-   "papers": [
-    "43099338"
    ]
   }
  ]
