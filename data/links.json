@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "latest": [
   {
-   "key": "43205638",
-   "title": "Severely injured children often arrive late",
-   "topic": "Trauma",
-   "finding": "22.8% of severe TBI, 40.4% of firearm and 39.7% of penetrating injuries were transported within 30 minutes; interfacility transfers had a median transport time of 282 minutes; helicopter transport (OR 20.78) and blunt mechanism (OR 4.4) were associated with transports exceeding 60 minutes"
+   "key": "doi-10-1186-s13049-026-01724-z",
+   "title": "Girls received less paediatric prehospital analgesia",
+   "topic": "Pain & sedation",
+   "finding": "56.6% of girls vs 60.1% of boys received any analgesia and 36.6% vs 41.7% opioids; the opioid gap persisted after adjustment (aOR 1.17 for boys, 95% CI 1.08-1.28), most pronounced at ages 12-17, with no effect of physician sex"
   }
  ],
  "episode": {
-  "date": "2026-12-19",
-  "title": "Severely injured children often arrive late · 19 Dec",
-  "page": "/episodes/2026-12-19/"
+  "date": "2026-12-20",
+  "title": "NZEWS predicted 2-day mortality better than Status Codes · 20 Dec",
+  "page": "/episodes/2026-12-20/"
  }
 }
