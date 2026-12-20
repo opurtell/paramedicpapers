@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <podcast:guid>09fa3693-e2ac-527c-9d1c-f68df149b888</podcast:guid>
     <item>
+      <title>AED data retrieval after OHCA changes management · 21 Dec</title>
+      <link>https://paramedicpapers.com/episodes/2026-12-21/</link>
+      <description>3 papers: AED data retrieval after OHCA changes management; Not conveying a child: the doubt that lingers; What UK ambulance decarbonisation actually looks like</description>
+      <content:encoded><![CDATA[<p>3 papers: AED data retrieval after OHCA changes management; Not conveying a child: the doubt that lingers; What UK ambulance decarbonisation actually looks like</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1016/j.resuscitation.2026.111441">AED data retrieval after OHCA changes management <em>(Resuscitation)</em></a></li><li><a href="https://doi.org/10.1016/j.ienj.2026.101956">Not conveying a child: the doubt that lingers <em>(International Emergency Nursing)</em></a></li><li><a href="https://doi.org/10.1016/j.joclim.2026.100785">What UK ambulance decarbonisation actually looks like <em>(The Journal of Climate Change and Health)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-12-21/">Show notes and transcript</a></p>]]></content:encoded>
+      <pubDate>Mon, 21 Dec 2026 05:32:17 +1100</pubDate>
+      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-12-21.mp3</guid>
+      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-12-21.mp3" length="933548" type="audio/mpeg"/>
+      <itunes:duration>233</itunes:duration>
+      <itunes:summary>3 papers: AED data retrieval after OHCA changes management; Not conveying a child: the doubt that lingers; What UK ambulance decarbonisation actually looks like</itunes:summary>
+      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-12-21.txt" type="text/plain" language="en-au"/>
+    </item>
+    <item>
       <title>NZEWS predicted 2-day mortality better than Status Codes · 20 Dec</title>
       <link>https://paramedicpapers.com/episodes/2026-12-20/</link>
       <description>4 papers: NZEWS predicted 2-day mortality better than Status Codes; Rural bradycardia waits longer for atropine; Girls received less paediatric prehospital analgesia; No prehospital evidence at all on BPPV care</description>
@@ -429,20 +443,6 @@
       <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-22.txt" type="text/plain" language="en-au"/>
-    </item>
-    <item>
-      <title>Rescue breaths linked to better paediatric arrest survival · 21 Nov</title>
-      <link>https://paramedicpapers.com/episodes/2026-11-21/</link>
-      <description>4 papers: Rescue breaths linked to better paediatric arrest survival; Incomplete on-scene care in paediatric cardiac arrest; Blood stored on ambulances stays within limits to day 42; Blood biomarker assay fits inside an EMS transport window</description>
-      <content:encoded><![CDATA[<p>4 papers: Rescue breaths linked to better paediatric arrest survival; Incomplete on-scene care in paediatric cardiac arrest; Blood stored on ambulances stays within limits to day 42; Blood biomarker assay fits inside an EMS transport window</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1001/jamanetworkopen.2026.44991">Rescue breaths linked to better paediatric arrest survival <em>(JAMA Network Open)</em></a></li><li><a href="https://doi.org/10.1080/10903127.2026.2761025">Incomplete on-scene care in paediatric cardiac arrest <em>(Prehospital Emergency Care)</em></a></li><li><a href="https://doi.org/10.1080/10903127.2026.2755973">Blood stored on ambulances stays within limits to day 42 <em>(Prehospital Emergency Care)</em></a></li><li><a href="https://doi.org/10.1136/tsaco-2026-002383">Blood biomarker assay fits inside an EMS transport window <em>(Trauma Surgery &amp; Acute Care Open)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-11-21/">Show notes and transcript</a></p>]]></content:encoded>
-      <pubDate>Sat, 21 Nov 2026 05:32:37 +1100</pubDate>
-      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-11-21.mp3</guid>
-      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-11-21.mp3" length="1028588" type="audio/mpeg"/>
-      <itunes:duration>257</itunes:duration>
-      <itunes:summary>4 papers: Rescue breaths linked to better paediatric arrest survival; Incomplete on-scene care in paediatric cardiac arrest; Blood stored on ambulances stays within limits to day 42; Blood biomarker assay fits inside an EMS transport window</itunes:summary>
-      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-21.txt" type="text/plain" language="en-au"/>
     </item>
   </channel>
 </rss>
