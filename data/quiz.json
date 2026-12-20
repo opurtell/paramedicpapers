@@ -1,120 +1,120 @@
 {
- "id": "2026-12-16",
- "span": "9 – 16 Dec 2026",
- "created": "2026-12-16T00:02:32Z",
+ "id": "2026-12-20",
+ "span": "13 – 20 Dec 2026",
+ "created": "2026-12-20T00:01:35Z",
  "est_minutes": 10,
  "questions": [
   {
-   "paper_id": "43172791",
-   "short_title": "Who crashes: Victorian ambulance risk factors",
-   "topic": "Operations & systems",
-   "question": "The study linked lights-and-sirens response and carrying a patient to lower crash odds. What's the best read on that?",
-   "options": [
-    "These likely reflect trip type and confounding, not real protection",
-    "Patients on board prompt more cautious driving overall",
-    "Sirens reliably warn other drivers, making responses safer",
-    "Single responder crews were the main reason for the drop"
-   ],
-   "answer": 0,
-   "explanation": "The authors caution these are observational associations with substantial missing data, and the lower odds probably reflect the kind of trips these are rather than sirens or patients being protective."
-  },
-  {
-   "paper_id": "43179665",
-   "short_title": "Prehospital tourniquets: complications uncommon despite misuse",
+   "paper_id": "43191854",
+   "short_title": "Ten years of civilian prehospital tourniquets in Denmark",
    "topic": "Trauma",
-   "question": "In this cohort, what happened when tourniquets were applied inappropriately? Most complications occurred in patients with which feature?",
+   "question": "In this Danish civilian cohort, what stood out about layperson-applied tourniquets compared with EMS or police applications?",
    "options": [
-    "Prolonged ischaemia times beyond 90 minutes",
-    "An appropriately indicated tourniquet use",
-    "Extremity injuries without haemorrhage",
-    "Application by a non-specialist clinician"
+    "No difference in any measured outcome across applier groups",
+    "Lower documented initial bleeding control and more frequent prehospital loosening",
+    "More frequent complications, but equal documented initial bleeding control",
+    "Higher documented initial bleeding control but lower 30-day survival"
    ],
    "answer": 1,
-   "explanation": "Complications were actually associated with appropriate indication, along with AIS > 3 and vasopressor use, so inappropriate placement wasn't the main driver of harm. Keep in mind this was a small, retrospective study in a physician-staffed French system, so it supports current practice but doesn't prove tourniquets are risk-free when misapplied."
+   "explanation": "Layperson applications had documented initial bleeding control in 75.0% versus 91.0% (EMS) and 95.5% (police), with loosening in 53.6% of cases. Comparisons were exploratory and unadjusted, and there was no clear difference in bleeding control once all tourniquet interventions were accounted for."
   },
   {
-   "paper_id": "43186644",
-   "short_title": "Gender gap in paramedics' depression and PTSD screens",
-   "topic": "Workforce & wellbeing",
-   "question": "During COVID-19, which factor was linked to positive screens for both depression and probable PTSD in paramedics of both genders?",
-   "options": [
-    "Recent graduate status",
-    "Single marital status",
-    "Perceived unsafe work",
-    "Rural posting location"
-   ],
-   "answer": 2,
-   "explanation": "Perceived unsafe work (along with chronic disease and worsened work demands) was associated with both screens across genders. These were self-reported pandemic-era screens, not clinical diagnoses."
-  },
-  {
-   "paper_id": "43150028",
-   "short_title": "Paediatric trauma evidence skips the ambulance phase",
-   "topic": "Paediatrics",
-   "question": "Why did the authors reject a broad meta-analysis of paediatric trauma outcomes across the included studies?",
-   "options": [
-    "The risk-of-bias assessment found all included studies were too biased to pool",
-    "Too few studies were published within the search period to allow pooling",
-    "The studies used non-comparable populations and different ways of reporting mechanisms and severity",
-    "Pooling was unnecessary because all studies reported identical outcome definitions"
-   ],
-   "answer": 2,
-   "explanation": "Mechanisms, mortality, length of stay and severity were reported using non-exchangeable source populations and denominators, so pooling would be misleading. Keep in mind the evidence base was almost entirely hospital-based, with limited prehospital data."
-  },
-  {
-   "paper_id": "43155578",
-   "short_title": "Who might qualify for initial DSED in OHCA",
+   "paper_id": "43186479",
+   "short_title": "A quarter of first-responder alerts aren't arrests",
    "topic": "Cardiac arrest",
-   "question": "What did this study find about the patients who needed two or more defibrillation attempts during out-of-hospital cardiac arrest?",
+   "question": "What was the most common diagnosis among community first responder patients who turned out not to be in cardiac arrest?",
    "options": [
-    "They made up 63% of all shocked patients",
-    "They rarely survived to 30 days",
-    "They had better survival than patients shocked once",
-    "They were mostly in non-shockable rhythms"
+    "Syncope",
+    "Seizure",
+    "Stroke",
+    "Respiratory distress"
    ],
    "answer": 0,
-   "explanation": "Of 7,280 shocked patients, 4,591 (63%) received two or more defibrillation attempts, with 28% surviving to 30 days. This only sizes the potential DSED candidate group — DSED itself was never compared with standard shocks, so the findings are hypothesis-generating."
+   "explanation": "Syncope accounted for 18.4% of non-OHCA alerts, the largest single diagnosis. This shows OHCA recognition by call takers is imperfect, supporting early activation with alert cancellation options, though register data likely under-captures the volunteers' true psychological impact."
   },
   {
-   "paper_id": "43147289",
-   "short_title": "REDPEN score flags penetrating-trauma bleeding",
-   "topic": "Trauma",
-   "question": "Using the REDPEN score, what happens as you raise the threshold from ≥2 points to ≥4 points?",
+   "paper_id": "43197151",
+   "short_title": "Anatomical site of first adrenaline dose and ROSC",
+   "topic": "Cardiac arrest",
+   "question": "According to this registry analysis, which first adrenaline route showed no difference in ROSC compared with antecubital IV access?",
    "options": [
-    "Specificity rises sharply while sensitivity falls",
-    "Sensitivity rises while specificity falls",
-    "Both sensitivity and specificity rise",
-    "NPV rises while PPV falls"
+    "Foot/leg IV",
+    "Distal tibia IO",
+    "Femoral IO",
+    "External jugular IV"
+   ],
+   "answer": 3,
+   "explanation": "External jugular IV (like hand/wrist IV) showed no difference in ROSC odds versus antecubital IV, while all IO sites and foot/leg IV fared worse. It's retrospective, so site choice likely reflects access difficulty and patient factors — association, not causation."
+  },
+  {
+   "paper_id": "10.1016/j.ajem.2026.11.041",
+   "short_title": "RSI and sedation-assisted intubation complication rates",
+   "topic": "Airway & ventilation",
+   "question": "In this large cohort of prehospital drug-assisted intubations, how did rapid sequence intubation compare with sedation-assisted intubation on peri-intubation complications?",
+   "options": [
+    "No meaningful difference in new or worsening hypoxaemia or hypotension",
+    "SAI had fewer complications only in cardiac arrest patients",
+    "RSI halved the rate of peri-intubation hypoxaemia",
+    "RSI caused significantly more hypotension than SAI"
    ],
    "answer": 0,
-   "explanation": "At ≥2 points the score is sensitive (0.85) for ruling out severe haemorrhage, while ≥4 points is highly specific (0.98) for ruling it in. It's a retrospective derivation from one registry, so it needs external validation before bedside use."
+   "explanation": "RSI had higher first-pass success (85.8% vs 70.5%) but rates of new or worsening hypoxaemia and hypotension were essentially the same. Bayesian analysis put roughly half the probability within the equivalence region, and the retrospective documentation data mean some misclassification is possible."
   },
   {
-   "paper_id": "43153570",
-   "short_title": "Paediatric early warning scores: patchy prehospital evidence",
-   "topic": "Paediatrics",
-   "question": "According to this systematic review, how well did prehospital paediatric early warning scores predict hospital admission?",
+   "paper_id": "10.1080/10903127.2026.2759768",
+   "short_title": "Agency analgesia delivery linked to trauma pain relief",
+   "topic": "Pain & sedation",
+   "question": "In the study of EMS agencies treating trauma patients with severe pain, which intervention showed the larger association with pain relief per 10% increase in delivery?",
    "options": [
-    "Well, but only when combined with SIPA",
-    "Strongly, especially in children under 4",
-    "Reliably, once a threshold above 7 was used",
-    "Poorly, with insufficient discrimination"
+    "Pharmacologic analgesia, linked to a 6.6% absolute increase in pain relief",
+    "Pain reassessment documentation, linked to a 12% absolute increase",
+    "Non-pharmacologic measures like splinting, linked to an 11.8% absolute increase",
+    "Opioids specifically, linked to a 15% absolute increase"
    ],
-   "answer": 3,
-   "explanation": "PEWS performed inadequately for predicting hospital admission, though it was moderately useful for combined ICU admission or mortality. Only eight heterogeneous studies were included, so findings are hypothesis-generating rather than practice-changing."
+   "answer": 2,
+   "explanation": "Non-pharmacologic analgesia such as splinting was associated with an 11.8% absolute increase in clinically significant pain relief per 10% increase in delivery, compared with 6.6% for pharmacologic analgesia. Because the design was ecological, these agency-level associations can't tell us what happened to individual patients."
   },
   {
-   "paper_id": "43148040",
-   "short_title": "Breathing-verification tool no faster to compressions",
-   "topic": "Cardiac arrest",
-   "question": "A dispatch centre used a breathing verification tool when callers described an unconscious patient with uncertain breathing. What did the study find about time to the first telecommunicator-assisted chest compression?",
+   "paper_id": "43213395",
+   "short_title": "NZEWS predicted 2-day mortality better than Status Codes",
+   "topic": "Operations & systems",
+   "question": "What trade-off came with lowering the NZEWS threshold below the usual high-risk cutoff of 6?",
    "options": [
-    "Compressions started faster when the tool was used",
-    "The tool only helped when bystanders had already started CPR",
-    "Compressions started about 5 minutes slower with the tool",
-    "The tool made no significant difference to compression times"
+    "It increased over-triage by flagging more at-risk patients",
+    "It removed the advantage ofNZEWS over Status Codes",
+    "It only worked for younger patients",
+    "It missed more patients who died within 2 days"
    ],
-   "answer": 3,
-   "explanation": "Time to first compression was 4.7 minutes with the tool versus 3.9 without, which was not a significant difference. Among recognised arrests, the tool was actually linked to slower recognition, and the single-centre retrospective design means this is hypothesis-generating only."
+   "answer": 0,
+   "explanation": "A lower threshold identified more at-risk patients, but at the cost of increased over-triage. Keep in mind the NZEWS was applied retrospectively to recorded vitals, not trialled in the field, so this is hypothesis-generating."
+  },
+  {
+   "paper_id": "43213427",
+   "short_title": "Rural bradycardia waits longer for atropine",
+   "topic": "Cardiac (non-arrest)",
+   "question": "Patients in remote areas got atropine roughly how much later than metropolitan patients after the call was received?",
+   "options": [
+    "About 30 minutes later",
+    "About 16 minutes later",
+    "About the same time",
+    "About 5 minutes later"
+   ],
+   "answer": 1,
+   "explanation": "Median call-to-atropine was 67.6 min in remote areas versus 51.3 min in metropolitan areas, a gap of about 16 minutes. Interestingly, ambulance response times were actually shorter remotely, so the delay came later in the episode. The data came from report forms only, with no link to patient outcomes."
+  },
+  {
+   "paper_id": "43213425",
+   "short_title": "What bereaved families need from ambulance crews",
+   "topic": "Operations & systems",
+   "question": "In the New Zealand interviews, what did families say about being present during a resuscitation or death?",
+   "options": [
+    "Families wanted meaningful presence and shared decision-making, not just being there",
+    "Presence alone was enough, as long as families were allowed in the room",
+    "Families preferred to wait outside and be updated afterwards",
+    "Presence helped only when a cultural support worker was involved"
+   ],
+   "answer": 0,
+   "explanation": "The theme 'making space for family' was about meaningful presence and shared decision-making. The paper cautions that equating family presence with family support falls short, and its findings come from a small volunteer sample in one country."
   }
  ]
 }

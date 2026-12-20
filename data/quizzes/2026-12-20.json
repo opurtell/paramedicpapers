@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-20",
+ "span": "13 – 20 Dec 2026",
+ "created": "2026-12-20T00:01:35Z",
+ "est_minutes": 10,
+ "questions": [
+  {
+   "paper_id": "43191854",
+   "short_title": "Ten years of civilian prehospital tourniquets in Denmark",
+   "topic": "Trauma",
+   "question": "In this Danish civilian cohort, what stood out about layperson-applied tourniquets compared with EMS or police applications?",
+   "options": [
+    "No difference in any measured outcome across applier groups",
+    "Lower documented initial bleeding control and more frequent prehospital loosening",
+    "More frequent complications, but equal documented initial bleeding control",
+    "Higher documented initial bleeding control but lower 30-day survival"
+   ],
+   "answer": 1,
+   "explanation": "Layperson applications had documented initial bleeding control in 75.0% versus 91.0% (EMS) and 95.5% (police), with loosening in 53.6% of cases. Comparisons were exploratory and unadjusted, and there was no clear difference in bleeding control once all tourniquet interventions were accounted for."
+  },
+  {
+   "paper_id": "43186479",
+   "short_title": "A quarter of first-responder alerts aren't arrests",
+   "topic": "Cardiac arrest",
+   "question": "What was the most common diagnosis among community first responder patients who turned out not to be in cardiac arrest?",
+   "options": [
+    "Syncope",
+    "Seizure",
+    "Stroke",
+    "Respiratory distress"
+   ],
+   "answer": 0,
+   "explanation": "Syncope accounted for 18.4% of non-OHCA alerts, the largest single diagnosis. This shows OHCA recognition by call takers is imperfect, supporting early activation with alert cancellation options, though register data likely under-captures the volunteers' true psychological impact."
+  },
+  {
+   "paper_id": "43197151",
+   "short_title": "Anatomical site of first adrenaline dose and ROSC",
+   "topic": "Cardiac arrest",
+   "question": "According to this registry analysis, which first adrenaline route showed no difference in ROSC compared with antecubital IV access?",
+   "options": [
+    "Foot/leg IV",
+    "Distal tibia IO",
+    "Femoral IO",
+    "External jugular IV"
+   ],
+   "answer": 3,
+   "explanation": "External jugular IV (like hand/wrist IV) showed no difference in ROSC odds versus antecubital IV, while all IO sites and foot/leg IV fared worse. It's retrospective, so site choice likely reflects access difficulty and patient factors — association, not causation."
+  },
+  {
+   "paper_id": "10.1016/j.ajem.2026.11.041",
+   "short_title": "RSI and sedation-assisted intubation complication rates",
+   "topic": "Airway & ventilation",
+   "question": "In this large cohort of prehospital drug-assisted intubations, how did rapid sequence intubation compare with sedation-assisted intubation on peri-intubation complications?",
+   "options": [
+    "No meaningful difference in new or worsening hypoxaemia or hypotension",
+    "SAI had fewer complications only in cardiac arrest patients",
+    "RSI halved the rate of peri-intubation hypoxaemia",
+    "RSI caused significantly more hypotension than SAI"
+   ],
+   "answer": 0,
+   "explanation": "RSI had higher first-pass success (85.8% vs 70.5%) but rates of new or worsening hypoxaemia and hypotension were essentially the same. Bayesian analysis put roughly half the probability within the equivalence region, and the retrospective documentation data mean some misclassification is possible."
+  },
+  {
+   "paper_id": "10.1080/10903127.2026.2759768",
+   "short_title": "Agency analgesia delivery linked to trauma pain relief",
+   "topic": "Pain & sedation",
+   "question": "In the study of EMS agencies treating trauma patients with severe pain, which intervention showed the larger association with pain relief per 10% increase in delivery?",
+   "options": [
+    "Pharmacologic analgesia, linked to a 6.6% absolute increase in pain relief",
+    "Pain reassessment documentation, linked to a 12% absolute increase",
+    "Non-pharmacologic measures like splinting, linked to an 11.8% absolute increase",
+    "Opioids specifically, linked to a 15% absolute increase"
+   ],
+   "answer": 2,
+   "explanation": "Non-pharmacologic analgesia such as splinting was associated with an 11.8% absolute increase in clinically significant pain relief per 10% increase in delivery, compared with 6.6% for pharmacologic analgesia. Because the design was ecological, these agency-level associations can't tell us what happened to individual patients."
+  },
+  {
+   "paper_id": "43213395",
+   "short_title": "NZEWS predicted 2-day mortality better than Status Codes",
+   "topic": "Operations & systems",
+   "question": "What trade-off came with lowering the NZEWS threshold below the usual high-risk cutoff of 6?",
+   "options": [
+    "It increased over-triage by flagging more at-risk patients",
+    "It removed the advantage ofNZEWS over Status Codes",
+    "It only worked for younger patients",
+    "It missed more patients who died within 2 days"
+   ],
+   "answer": 0,
+   "explanation": "A lower threshold identified more at-risk patients, but at the cost of increased over-triage. Keep in mind the NZEWS was applied retrospectively to recorded vitals, not trialled in the field, so this is hypothesis-generating."
+  },
+  {
+   "paper_id": "43213427",
+   "short_title": "Rural bradycardia waits longer for atropine",
+   "topic": "Cardiac (non-arrest)",
+   "question": "Patients in remote areas got atropine roughly how much later than metropolitan patients after the call was received?",
+   "options": [
+    "About 30 minutes later",
+    "About 16 minutes later",
+    "About the same time",
+    "About 5 minutes later"
+   ],
+   "answer": 1,
+   "explanation": "Median call-to-atropine was 67.6 min in remote areas versus 51.3 min in metropolitan areas, a gap of about 16 minutes. Interestingly, ambulance response times were actually shorter remotely, so the delay came later in the episode. The data came from report forms only, with no link to patient outcomes."
+  },
+  {
+   "paper_id": "43213425",
+   "short_title": "What bereaved families need from ambulance crews",
+   "topic": "Operations & systems",
+   "question": "In the New Zealand interviews, what did families say about being present during a resuscitation or death?",
+   "options": [
+    "Families wanted meaningful presence and shared decision-making, not just being there",
+    "Presence alone was enough, as long as families were allowed in the room",
+    "Families preferred to wait outside and be updated afterwards",
+    "Presence helped only when a cultural support worker was involved"
+   ],
+   "answer": 0,
+   "explanation": "The theme 'making space for family' was about meaningful presence and shared decision-making. The paper cautions that equating family presence with family support falls short, and its findings come from a small volunteer sample in one country."
+  }
+ ]
+}
