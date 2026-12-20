@@ -1,5 +1,17 @@
 [
  {
+  "id": "sgem",
+  "name": "The Skeptics' Guide to EM",
+  "publisher": "Dr Ken Milne",
+  "focus": "Critical appraisal of recent emergency medicine papers",
+  "region": "Canada",
+  "site": "https://thesgem.com",
+  "art": "data/podcasts/art/sgem.jpg",
+  "episodes": 118,
+  "latest": "2026-12-19",
+  "updated": "2026-12-20"
+ },
+ {
   "id": "ecritcare",
   "name": "eCritCare",
   "publisher": "Dr Swapnil Pawar & Dr Jose Chacko",
@@ -22,6 +34,18 @@
   "episodes": 237,
   "latest": "2026-12-18",
   "updated": "2026-12-19"
+ },
+ {
+  "id": "st-emlyns",
+  "name": "St Emlyn's",
+  "publisher": "St Emlyn's",
+  "focus": "Emergency medicine evidence, education and critical appraisal",
+  "region": "UK",
+  "site": "https://www.stemlynspodcast.org",
+  "art": "data/podcasts/art/st-emlyns.jpg",
+  "episodes": 357,
+  "latest": "2026-12-17",
+  "updated": "2026-12-20"
  },
  {
   "id": "prehospital-care-podcast",
@@ -84,18 +108,6 @@
   "updated": "2026-12-14"
  },
  {
-  "id": "st-emlyns",
-  "name": "St Emlyn's",
-  "publisher": "St Emlyn's",
-  "focus": "Emergency medicine evidence, education and critical appraisal",
-  "region": "UK",
-  "site": "https://www.stemlynspodcast.org",
-  "art": "data/podcasts/art/st-emlyns.jpg",
-  "episodes": 356,
-  "latest": "2026-12-12",
-  "updated": "2026-12-18"
- },
- {
   "id": "emcrit",
   "name": "EMCrit",
   "publisher": "Dr Scott Weingart",
@@ -104,18 +116,6 @@
   "site": "https://emcrit.org",
   "art": "data/podcasts/art/emcrit.jpg",
   "episodes": 170,
-  "latest": "2026-12-12",
-  "updated": "2026-12-13"
- },
- {
-  "id": "sgem",
-  "name": "The Skeptics' Guide to EM",
-  "publisher": "Dr Ken Milne",
-  "focus": "Critical appraisal of recent emergency medicine papers",
-  "region": "Canada",
-  "site": "https://thesgem.com",
-  "art": "data/podcasts/art/sgem.jpg",
-  "episodes": 117,
   "latest": "2026-12-12",
   "updated": "2026-12-13"
  },
