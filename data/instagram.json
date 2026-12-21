@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "posts": [
+  {
+   "date": "2026-12-21",
+   "hook": "That bystander AED holds the answer to why they arrested",
+   "permalink": "https://www.instagram.com/p/DhM8h5IE1gz/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-21.jpg",
+   "papers": [
+    "43205812",
+    "43216347",
+    "43214541"
+   ]
+  },
   {
    "date": "2026-12-20",
    "hook": "Girls received less paediatric prehospital analgesia",
@@ -301,15 +312,6 @@
    "cover": "https://social.paramedicpapers.com/covers/2026-12-01-reel.jpg",
    "papers": [
     "10.1016/j.resuscitation.2026.111401"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "hook": "Dispatcher training + volunteer app: more CPR, no outcome gain · from the archive",
-   "permalink": "https://www.instagram.com/p/DgW30ehE6wM/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-11-30.jpg",
-   "papers": [
-    "42901186"
    ]
   }
  ]

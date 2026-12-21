@@ -1,16 +1,28 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "latest": [
   {
-   "key": "doi-10-1186-s13049-026-01724-z",
-   "title": "Girls received less paediatric prehospital analgesia",
-   "topic": "Pain & sedation",
-   "finding": "56.6% of girls vs 60.1% of boys received any analgesia and 36.6% vs 41.7% opioids; the opioid gap persisted after adjustment (aOR 1.17 for boys, 95% CI 1.08-1.28), most pronounced at ages 12-17, with no effect of physician sex"
+   "key": "43205812",
+   "title": "AED data retrieval after OHCA changes management",
+   "topic": "Cardiac arrest",
+   "finding": "Not quantified in the retrieved abstract — the paper reports clinical consequences and cost implications of systematic AED data retrieval after OHCA"
+  },
+  {
+   "key": "43216347",
+   "title": "Not conveying a child: the doubt that lingers",
+   "topic": "Paediatrics",
+   "finding": "Non-conveyance of children involved structured medical assessment plus social and geographical context, team collaboration and parent communication; persistent uncertainty remained despite confidence in the decisions"
+  },
+  {
+   "key": "43214541",
+   "title": "What UK ambulance decarbonisation actually looks like",
+   "topic": "Operations & systems",
+   "finding": "Six operational themes emerged (fleet, estates, clinical care, waste, supply chain, culture); academic literature proposed strategies with limited implementation or evaluation, and evidence on effectiveness, feasibility and scalability was limited"
   }
  ],
  "episode": {
-  "date": "2026-12-20",
-  "title": "NZEWS predicted 2-day mortality better than Status Codes · 20 Dec",
-  "page": "/episodes/2026-12-20/"
+  "date": "2026-12-21",
+  "title": "AED data retrieval after OHCA changes management · 21 Dec",
+  "page": "/episodes/2026-12-21/"
  }
 }
