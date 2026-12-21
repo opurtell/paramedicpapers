@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-20T18:20:34Z",
-  "lastUpdatedSydney": "2026-12-21 05:20 AEDT",
-  "lastUpdatedDate": "2026-12-21",
+  "lastUpdated": "2026-12-21T18:20:34Z",
+  "lastUpdatedSydney": "2026-12-22 05:20 AEDT",
+  "lastUpdatedDate": "2026-12-22",
   "featuredPapers": [
     {
       "id": "43196846",
@@ -23,27 +23,6 @@
       "bottomLine": "Context only",
       "shortTitle": "SGA-first trauma airway trial: protocol",
       "learningGoal": "Strengthen my judgement on airway strategy for trauma patients when supraglottic devices may outperform intubation."
-    },
-    {
-      "id": "43191854",
-      "title": "Prehospital Tourniquets in Civilian Trauma Care: Ten Years of Experience from the Central Denmark Region, a Scandinavian EMS System",
-      "journal": "Prehospital Emergency Care",
-      "date": "2026-12-17",
-      "pmid": "43191854",
-      "doi": "10.1080/10903127.2026.2780112",
-      "summary": "A ten-year Danish regional cohort of 211 civilian prehospital tourniquet applications for extremity haemorrhage found initial bleeding control documented in 91.0% of EMS, 95.5% of police and 75.0% of layperson applications, with prehospital loosening in 53.6% of layperson cases and 30-day survival of 94.8%.",
-      "relevance": "🟢 High — Tourniquets are standard prehospital trauma kit across Australian services, and Denmark runs a paramedic-model EMS system much like ours — the applier mix (bystanders, police, crews) is the same on our roads.",
-      "featuredReason": "Tourniquets are standard prehospital trauma kit across Australian services, and Denmark runs a paramedic-model EMS system much like ours — the applier mix (bystanders, police, crews) is the same on our roads.",
-      "pubDate": "2026-12-15",
-      "topic": "Trauma",
-      "studyType": "Cohort",
-      "design": "Retrospective regional cohort (2015–2024)",
-      "n": "211 patients with prehospital tourniquet application",
-      "finding": "Initial bleeding control documented in 91.0% (EMS), 95.5% (police) and 75.0% (layperson); prehospital loosening in 53.6% of layperson applications and conversion/replacement in 39.3%; 30-day survival 199/210 (94.8%)",
-      "caveat": "Exploratory, unadjusted group comparisons; identification relied on prehospital and hospital records",
-      "bottomLine": "Supports current practice",
-      "shortTitle": "Ten years of civilian prehospital tourniquets in Denmark",
-      "learningGoal": "Strengthen my judgement on when prehospital tourniquet application and reassessment are warranted for extremity haemorrhage."
     },
     {
       "id": "43076208",
@@ -106,6 +85,27 @@
       "bottomLine": "Context only",
       "shortTitle": "DSED use rising but still low after DOSE VF",
       "learningGoal": "Weigh the emerging evidence for double sequential defibrillation in refractory ventricular fibrillation cardiac arrest."
+    },
+    {
+      "id": "43205812",
+      "title": "When AED Data Change Clinical Management: Clinical Consequences and Cost Implications of Systematic AED data retrieval After Out-of-Hospital Cardiac Arrest",
+      "journal": "Resuscitation",
+      "date": "2026-12-21",
+      "pmid": "43205812",
+      "doi": "10.1016/j.resuscitation.2026.111441",
+      "summary": "Danish study of the clinical consequences and cost implications of systematically retrieving bystander AED data after out-of-hospital cardiac arrest, building on the established survival benefit of AED defibrillation before EMS arrival in shockable rhythms.",
+      "relevance": "🟢 High — AEDs are standard equipment everywhere and crews already collect bystander defibrillators — this is about using the data already on them, not new kit.",
+      "featuredReason": "AEDs are standard equipment everywhere and crews already collect bystander defibrillators — this is about using the data already on them, not new kit.",
+      "pubDate": "2026-12",
+      "topic": "Cardiac arrest",
+      "studyType": "Other",
+      "design": "Not reported in the retrieved abstract",
+      "n": "Not reported",
+      "finding": "Not quantified in the retrieved abstract — the paper reports clinical consequences and cost implications of systematic AED data retrieval after OHCA",
+      "caveat": "Abstract retrieved covers background only, so the results could not be checked",
+      "bottomLine": "Hypothesis-generating",
+      "shortTitle": "AED data retrieval after OHCA changes management",
+      "learningGoal": "Understand how systematic AED data retrieval shapes post-arrest care decisions and resource use across systems."
     }
   ],
   "funFacts": [
@@ -1020,38 +1020,13 @@
   ],
   "funFact": {
     "category": "weird",
-    "fact": "Your gut produces about 95% of your body's serotonin — not your brain. The enteric nervous system is so complex it's sometimes called the 'second brain.' When you have a gut feeling, it's not entirely a metaphor."
+    "fact": "In the 16th century, Paracelsus dosed patients with mercury to treat syphilis. It sort of worked — mercury does kill the bacteria — but it also caused terrible toxicity. Patients died from the cure almost as often as the disease."
   },
   "tldr": {
-    "date": "2026-12-21",
-    "paperCount": 3,
-    "summary": "Quiet day, three papers: a Danish study of what systematic AED data retrieval after out-of-hospital cardiac arrest changes clinically (and what it costs), a Swedish look at the lingering doubt after deciding not to convey a child, and a UK scoping review finding ambulance decarbonisation running well ahead of its evidence base.",
-    "highlights": [
-      {
-        "id": "43205812",
-        "pmid": "43205812",
-        "doi": "10.1016/j.resuscitation.2026.111441",
-        "title": "AED data retrieval after OHCA changes management",
-        "journal": "Resuscitation",
-        "note": "Not quantified in the retrieved abstract — the paper reports clinical consequences and cost implications of systematic AED data retrieval after OHCA"
-      },
-      {
-        "id": "43216347",
-        "pmid": "43216347",
-        "doi": "10.1016/j.ienj.2026.101956",
-        "title": "Not conveying a child: the doubt that lingers",
-        "journal": "International Emergency Nursing",
-        "note": "Non-conveyance of children involved structured medical assessment plus social and geographical context, team collaboration and parent communication; persistent uncertainty remained despite confidence in the decisions"
-      },
-      {
-        "id": "43214541",
-        "pmid": "43214541",
-        "doi": "10.1016/j.joclim.2026.100785",
-        "title": "What UK ambulance decarbonisation actually looks like",
-        "journal": "The Journal of Climate Change and Health",
-        "note": "Six operational themes emerged (fleet, estates, clinical care, waste, supply chain, culture); academic literature proposed strategies with limited implementation or evaluation, and evidence on effectiveness, feasibility and scalability was limited"
-      }
-    ]
+    "date": "2026-12-22",
+    "paperCount": 0,
+    "summary": "No new papers today.",
+    "highlights": []
   },
   "dailyUpdates": [
     {
@@ -5108,7 +5083,7 @@
   },
   "archive": {
     "url": "data/papers-archive.json",
-    "version": "2026-12-20T18:20:34Z",
+    "version": "2026-12-21T18:20:34Z",
     "days": 129,
     "papers": 737,
     "from": "2026-04-21",
