@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <podcast:guid>09fa3693-e2ac-527c-9d1c-f68df149b888</podcast:guid>
     <item>
+      <title>CPR quality steady across eight years of arrests · 23 Dec</title>
+      <link>https://paramedicpapers.com/episodes/2026-12-23/</link>
+      <description>4 papers: CPR quality steady across eight years; low 20-minute ETCO2 linked to no ROSC; high first-pass intubation success in South African trauma; paediatric OHCA survival at its lowest in 2023</description>
+      <content:encoded><![CDATA[<p>4 papers: CPR quality steady across eight years; low 20-minute ETCO2 linked to no ROSC; high first-pass intubation success in South African trauma; paediatric OHCA survival at its lowest in 2023</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1016/j.resuscitation.2026.111443">CPR quality steady across eight years of arrests <em>(Resuscitation)</em></a></li><li><a href="https://doi.org/10.1016/j.resuscitation.2026.111444">Low 20-minute ETCO2 linked to no ROSC <em>(Resuscitation)</em></a></li><li><a href="https://doi.org/10.1177/27536386261518138">High first-pass intubation success in South African trauma <em>(Paramedicine)</em></a></li><li><a href="https://doi.org/10.1017/S1047951126125530">Paediatric OHCA survival at its lowest in 2023 <em>(Cardiology in the Young)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-12-23/">Show notes and transcript</a></p>]]></content:encoded>
+      <pubDate>Wed, 23 Dec 2026 05:33:23 +1100</pubDate>
+      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-12-23.mp3</guid>
+      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-12-23.mp3" length="1091276" type="audio/mpeg"/>
+      <itunes:duration>272</itunes:duration>
+      <itunes:summary>4 papers: CPR quality steady across eight years; low 20-minute ETCO2 linked to no ROSC; high first-pass intubation success in South African trauma; paediatric OHCA survival at its lowest in 2023</itunes:summary>
+      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-12-23.txt" type="text/plain" language="en-au"/>
+    </item>
+    <item>
       <title>From the archive: Community and EMS Interventions to Improve Survival in Cardiac Arrest · 22 Dec</title>
       <link>https://paramedicpapers.com/episodes/2026-12-22/</link>
       <description>From the archive: Big community arrest programme didn't change survival (NEJM, 2026)</description>
@@ -429,20 +443,6 @@
       <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-24.txt" type="text/plain" language="en-au"/>
-    </item>
-    <item>
-      <title>From the archive: Prehospital Resuscitation with Type O Whole Blood for Trauma and Hemorrhage · 23 Nov</title>
-      <link>https://paramedicpapers.com/episodes/2026-11-23/</link>
-      <description>From the archive: Prehospital whole blood no better than components (New England Journal of Medicine, 2026)</description>
-      <content:encoded><![CDATA[<p>From the archive: Prehospital whole blood no better than components (New England Journal of Medicine, 2026)</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1056/nejmoa2602167">Prehospital Resuscitation with Type O Whole Blood for Trauma and Hemorrhage <em>(New England Journal of Medicine)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-11-23/">Show notes and transcript</a></p>]]></content:encoded>
-      <pubDate>Mon, 23 Nov 2026 05:32:43 +1100</pubDate>
-      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-11-23.mp3</guid>
-      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-11-23.mp3" length="341228" type="audio/mpeg"/>
-      <itunes:duration>85</itunes:duration>
-      <itunes:summary>From the archive: Prehospital whole blood no better than components (New England Journal of Medicine, 2026)</itunes:summary>
-      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
-      <itunes:episodeType>bonus</itunes:episodeType>
-      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-23.txt" type="text/plain" language="en-au"/>
     </item>
   </channel>
 </rss>
