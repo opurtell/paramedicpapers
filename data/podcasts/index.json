@@ -12,6 +12,30 @@
   "updated": "2026-12-21"
  },
  {
+  "id": "rcem-learning",
+  "name": "RCEM Learning",
+  "publisher": "Royal College of Emergency Medicine",
+  "focus": "Emergency medicine literature reviews and guideline updates",
+  "region": "UK",
+  "site": "https://www.rcemlearning.co.uk",
+  "art": "data/podcasts/art/rcem-learning.jpg",
+  "episodes": 298,
+  "latest": "2026-12-21",
+  "updated": "2026-12-22"
+ },
+ {
+  "id": "rebel-cast",
+  "name": "REBEL Cast",
+  "publisher": "Dr Salim Rezaie",
+  "focus": "Evidence-based evaluation of emergency medicine literature",
+  "region": "US",
+  "site": "https://rebelem.com",
+  "art": "data/podcasts/art/rebel-cast.jpg",
+  "episodes": 52,
+  "latest": "2026-12-21",
+  "updated": "2026-12-22"
+ },
+ {
   "id": "sgem",
   "name": "The Skeptics' Guide to EM",
   "publisher": "Dr Ken Milne",
@@ -130,30 +154,6 @@
   "episodes": 35,
   "latest": "2026-12-09",
   "updated": "2026-12-10"
- },
- {
-  "id": "rebel-cast",
-  "name": "REBEL Cast",
-  "publisher": "Dr Salim Rezaie",
-  "focus": "Evidence-based evaluation of emergency medicine literature",
-  "region": "US",
-  "site": "https://rebelem.com",
-  "art": "data/podcasts/art/rebel-cast.jpg",
-  "episodes": 51,
-  "latest": "2026-12-07",
-  "updated": "2026-12-08"
- },
- {
-  "id": "rcem-learning",
-  "name": "RCEM Learning",
-  "publisher": "Royal College of Emergency Medicine",
-  "focus": "Emergency medicine literature reviews and guideline updates",
-  "region": "UK",
-  "site": "https://www.rcemlearning.co.uk",
-  "art": "data/podcasts/art/rcem-learning.jpg",
-  "episodes": 297,
-  "latest": "2026-12-04",
-  "updated": "2026-12-05"
  },
  {
   "id": "em-cases",
