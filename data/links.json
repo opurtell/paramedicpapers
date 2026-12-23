@@ -1,16 +1,34 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "latest": [
   {
-   "key": "43001758",
-   "title": "Big community arrest programme didn't change survival",
+   "key": "43223443",
+   "title": "CPR quality steady across eight years of arrests",
    "topic": "Cardiac arrest",
-   "finding": "Survival to discharge with good neurological outcome 9.0% (intervention) vs 9.4% (usual care), adjusted OR 0.97, 95% CI 0.75–1.26, P = 0.80"
+   "finding": "Mean compression fraction 0.80, rate 109/min, depth 5.48 cm; small but clinically negligible declines over eight years (CCF −0.0026/year)"
+  },
+  {
+   "key": "43223444",
+   "title": "Low 20-minute ETCO2 linked to no ROSC",
+   "topic": "Cardiac arrest",
+   "finding": "ETCO2 <10 mmHg at 20 minutes: 0 of 66 achieved ROSC (95% CI 0–5.4%); unadjusted AUCs rose from 0.748 at 10 minutes to 0.899 at 30 minutes"
+  },
+  {
+   "key": "doi-10-1177-27536386261518138",
+   "title": "High first-pass intubation success in South African trauma",
+   "topic": "Airway & ventilation",
+   "finding": "First-pass success 80.9%, overall success 99.3%; difficult airway classification (OR 6.80) and intubation complications (OR 9.30) associated with first-pass failure, while trauma was not"
+  },
+  {
+   "key": "43226037",
+   "title": "Paediatric OHCA survival at its lowest in 2023",
+   "topic": "Paediatrics",
+   "finding": "Survival to ED discharge lowest at 13.04% in 2023; pandemic-period trends not statistically significant; asphyxia associated with higher survival, falls and transport injuries with lower survival"
   }
  ],
  "episode": {
-  "date": "2026-12-22",
-  "title": "From the archive: Community and EMS Interventions to Improve Survival in Cardiac Arrest · 22 Dec",
-  "page": "/episodes/2026-12-22/"
+  "date": "2026-12-23",
+  "title": "CPR quality steady across eight years of arrests · 23 Dec",
+  "page": "/episodes/2026-12-23/"
  }
 }
