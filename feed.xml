@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <podcast:guid>09fa3693-e2ac-527c-9d1c-f68df149b888</podcast:guid>
     <item>
+      <title>Faster firefighter defibrillation linked to better outcomes · 24 Dec</title>
+      <link>https://paramedicpapers.com/episodes/2026-12-24/</link>
+      <description>4 papers: firefighter defibrillation timing; bystander CPR in drowning; paediatric OHCA survival in Japan; cardiac arrest recognition evidence gap</description>
+      <content:encoded><![CDATA[<p>4 papers: firefighter defibrillation timing; bystander CPR in drowning; paediatric OHCA survival in Japan; cardiac arrest recognition evidence gap</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1016/j.resplu.2026.101593">Faster firefighter defibrillation linked to better outcomes <em>(Resuscitation Plus)</em></a></li><li><a href="https://doi.org/10.1155/emmi/2622008">Bystander CPR in drowning: ventilations may matter <em>(Emergency Medicine International)</em></a></li><li><a href="https://doi.org/10.1016/j.resplu.2026.101591">Paediatric OHCA survival near 11% in Japan <em>(Resuscitation Plus)</em></a></li><li><a href="https://doi.org/10.1016/j.resplu.2026.101588">How clinicians recognise cardiac arrest is barely studied <em>(Resuscitation Plus)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-12-24/">Show notes and transcript</a></p>]]></content:encoded>
+      <pubDate>Thu, 24 Dec 2026 05:32:40 +1100</pubDate>
+      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-12-24.mp3</guid>
+      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-12-24.mp3" length="1223468" type="audio/mpeg"/>
+      <itunes:duration>305</itunes:duration>
+      <itunes:summary>4 papers: firefighter defibrillation timing; bystander CPR in drowning; paediatric OHCA survival in Japan; cardiac arrest recognition evidence gap</itunes:summary>
+      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-12-24.txt" type="text/plain" language="en-au"/>
+    </item>
+    <item>
       <title>CPR quality steady across eight years of arrests · 23 Dec</title>
       <link>https://paramedicpapers.com/episodes/2026-12-23/</link>
       <description>4 papers: CPR quality steady across eight years; low 20-minute ETCO2 linked to no ROSC; high first-pass intubation success in South African trauma; paediatric OHCA survival at its lowest in 2023</description>
@@ -429,20 +443,6 @@
       <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-25.txt" type="text/plain" language="en-au"/>
-    </item>
-    <item>
-      <title>Measuring CPR ventilation rate with capnography · 24 Nov</title>
-      <link>https://paramedicpapers.com/episodes/2026-11-24/</link>
-      <description>2 papers: Measuring CPR ventilation rate with capnography; AED data retrieval is fragmented across Europe</description>
-      <content:encoded><![CDATA[<p>2 papers: Measuring CPR ventilation rate with capnography; AED data retrieval is fragmented across Europe</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1016/j.resplu.2026.101564">Measuring CPR ventilation rate with capnography <em>(Resuscitation Plus)</em></a></li><li><a href="https://doi.org/10.1016/j.resplu.2026.101562">AED data retrieval is fragmented across Europe <em>(Resuscitation Plus)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-11-24/">Show notes and transcript</a></p>]]></content:encoded>
-      <pubDate>Tue, 24 Nov 2026 05:32:53 +1100</pubDate>
-      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-11-24.mp3</guid>
-      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-11-24.mp3" length="824972" type="audio/mpeg"/>
-      <itunes:duration>206</itunes:duration>
-      <itunes:summary>2 papers: Measuring CPR ventilation rate with capnography; AED data retrieval is fragmented across Europe</itunes:summary>
-      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-24.txt" type="text/plain" language="en-au"/>
     </item>
   </channel>
 </rss>
