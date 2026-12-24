@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-24",
+ "span": "17 – 24 Dec 2026",
+ "created": "2026-12-24T00:01:00Z",
+ "est_minutes": 10,
+ "questions": [
+  {
+   "paper_id": "43213451",
+   "short_title": "Paramedic trust shapes aged-care transport decisions",
+   "topic": "Operations & systems",
+   "question": "In this qualitative study, what happened when aged-care staff fell short of paramedics' expectations of an ideal encounter?",
+   "options": [
+    "Professional trust eroded, sometimes prompting transport regardless of clinical need",
+    "Paramedics escalated to on-call clinical advisors more often",
+    "Paramedics delayed transport until staff provided a full medication history",
+    "Paramedics generally refused to transport residents to hospital"
+   ],
+   "answer": 0,
+   "explanation": "Unmet expectations around valid calls, acute management and accurate handover caused a loss of professional trust and sometimes default hospital transport irrespective of clinical need. With only seven participants, this is hypothesis-generating rather than established practice."
+  },
+  {
+   "paper_id": "43205812",
+   "short_title": "AED data retrieval after OHCA changes management",
+   "topic": "Cardiac arrest",
+   "question": "According to this Danish study's background, what happens when a bystander AED is used before EMS arrival in a shockable cardiac arrest?",
+   "options": [
+    "Outcomes are no better than defibrillation by EMS",
+    "Survival improves but neurological outcomes are unchanged",
+    "Survival and neurological outcomes improve substantially",
+    "Only survival to hospital discharge improves, not neurological outcomes"
+   ],
+   "answer": 2,
+   "explanation": "Early defibrillation before EMS arrival substantially improves both survival and neurological outcomes in shockable rhythms. Note the results of this specific paper on AED data retrieval weren't available in the abstract, so its findings stay hypothesis-generating."
+  },
+  {
+   "paper_id": "10.59690/dh14728",
+   "short_title": "Care across a language barrier",
+   "topic": "Operations & systems",
+   "question": "What did the review identify as a key concern when paramedics relied on informal interpreters?",
+   "options": [
+    "Sensitive information had to pass through a third party",
+    "Interpreter fees added to the patient's hospital bill",
+    "Family members usually translated important details wrongly",
+    "Bystanders declined to travel with the patient"
+   ],
+   "answer": 0,
+   "explanation": "Language barriers frustrated paramedics when conveying sensitive information through a third party, leaving them uneasy about informal interpreting. Only four studies met the inclusion criteria, so this thin evidence base doesn't support firm conclusions."
+  },
+  {
+   "paper_id": "43223443",
+   "short_title": "CPR quality steady across eight years of arrests",
+   "topic": "Cardiac arrest",
+   "question": "The eight-year Canadian OHCA registry study found compression depth averaged what?",
+   "options": [
+    "7.02 cm",
+    "6.10 cm",
+    "5.48 cm",
+    "4.25 cm"
+   ],
+   "answer": 2,
+   "explanation": "Mean depth was 5.48 cm, staying within guideline targets alongside stable rate and compression fraction. Changes over time were clinically negligible, and the registry-level averages were not linked to survival."
+  },
+  {
+   "paper_id": "10.1016/j.resplu.2026.101591",
+   "short_title": "Paediatric OHCA survival near 11% in Japan",
+   "topic": "Paediatrics",
+   "question": "Which factor was linked to better one-month survival after paediatric OHCA in the Japanese registry study?",
+   "options": [
+    "Advanced airway placement",
+    "Bystander CPR",
+    "Older age at arrest",
+    "Female sex"
+   ],
+   "answer": 1,
+   "explanation": "Bystander CPR, along with witnessed arrest, initial VF, public place and shorter EMS response time, was associated with higher odds of one-month survival. It's a retrospective registry study, so these are associations rather than proven causal effects, and some cause-specific groups were very small."
+  },
+  {
+   "paper_id": "43196846",
+   "short_title": "SGA-first trauma airway trial: protocol",
+   "topic": "Airway & ventilation",
+   "question": "In the PACT trial protocol, what was chosen as the primary outcome for comparing an SGA-first strategy with standard invasive airway management in trauma patients?",
+   "options": [
+    "Need for a rescue airway",
+    "Survival to hospital discharge",
+    "Rates of hypoxia and hypotension",
+    "24-hour survival"
+   ],
+   "answer": 3,
+   "explanation": "The primary outcome is 24-hour survival, with survival to discharge, airway performance and adverse events as secondaries. It's a protocol paper only, so there are no results yet to guide practice."
+  },
+  {
+   "paper_id": "10.1186/s13049-026-01743-w",
+   "short_title": "Early clot changes seen in prehospital severe TBI",
+   "topic": "Trauma",
+   "question": "In this prehospital pilot in suspected severe TBI, which clotting abnormality was most commonly detected before any tranexamic acid was given?",
+   "options": [
+    "Low FIBTEM A5 on thromboelastometry",
+    "Elevated IL-6 with prolonged clotting",
+    "Prolonged EXTEM clotting time",
+    "Low total serum calcium"
+   ],
+   "answer": 0,
+   "explanation": "FIBTEM A5 was below the 9 mm threshold in 7 of 12 patients (58.3%), the most frequent abnormality, pointing to early fibrinogen-dependent clot impairment. With around a dozen patients, no outcome data and an observational design, this is hypothesis-generating only."
+  },
+  {
+   "paper_id": "43191405",
+   "short_title": "Higher prehospital BP, smaller stroke infarcts",
+   "topic": "Stroke & neuro",
+   "question": "In this cohort of large-vessel occlusion stroke patients, the association between higher prehospital blood pressure and smaller infarcts was strongest in which group?",
+   "options": [
+    "Patients who received general anaesthesia",
+    "Patients with posterior-circulation strokes",
+    "Patients aged over 71 years",
+    "Patients with favourable collaterals"
+   ],
+   "answer": 3,
+   "explanation": "The link between higher prehospital BP and smaller infarct core appeared mainly in patients with favourable collateral status. It was a retrospective cohort of successfully reperfused patients with no link to 90-day functional outcome, so it's hypothesis-generating only."
+  }
+ ]
+}
