@@ -3,6 +3,18 @@
  "posts": [
   {
    "date": "2026-12-24",
+   "hook": "Only 3% were shocked within five minutes",
+   "permalink": "https://www.instagram.com/p/DhUq7c_k_pF/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-24.jpg",
+   "papers": [
+    "10.1016/j.resplu.2026.101593",
+    "43229892",
+    "10.1016/j.resplu.2026.101591",
+    "10.1016/j.resplu.2026.101588"
+   ]
+  },
+  {
+   "date": "2026-12-24",
    "type": "reel",
    "key": "2026-12-24-reel",
    "hook": "Bradycardic, symptomatic, a long way from town. Atropine's the same. The time to it isn't.",
@@ -303,18 +315,6 @@
     "43129103",
     "43129965",
     "43128641"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "hook": "Nearly half of confirmed STEMIs miss the full prehospital drug bundle",
-   "permalink": "https://www.instagram.com/p/DgemOqtk-_C/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-12-03.jpg",
-   "papers": [
-    "43117731",
-    "10.1016/j.injury.2026.113958",
-    "43120325",
-    "43120341"
    ]
   }
  ]

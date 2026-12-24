@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "latest": [
   {
-   "key": "43223443",
-   "title": "CPR quality steady across eight years of arrests",
+   "key": "doi-10-1016-j-resplu-2026-101593",
+   "title": "Faster firefighter defibrillation linked to better outcomes",
    "topic": "Cardiac arrest",
-   "finding": "Mean compression fraction 0.80, rate 109/min, depth 5.48 cm; small but clinically negligible declines over eight years (CCF −0.0026/year)"
+   "finding": "Each extra minute of call-to-defibrillation time was associated with 13% lower odds of favourable neurological outcome at 1 month (aOR 0.87, 95% CI 0.81–0.92); defibrillation time peaked at 7–9 minutes and only 3% were defibrillated within 5 minutes"
   },
   {
-   "key": "43223444",
-   "title": "Low 20-minute ETCO2 linked to no ROSC",
+   "key": "43229892",
+   "title": "Bystander CPR in drowning: ventilations may matter",
    "topic": "Cardiac arrest",
-   "finding": "ETCO2 <10 mmHg at 20 minutes: 0 of 66 achieved ROSC (95% CI 0–5.4%); unadjusted AUCs rose from 0.748 at 10 minutes to 0.899 at 30 minutes"
+   "finding": "Any bystander CPR was associated with better neurological outcomes than none; in subgroups (children aged 5–15, younger nonmedical drowning patients), conventional CPR was linked to better outcomes than compression-only in two of three comparative studies, while one found no significant difference"
   },
   {
-   "key": "doi-10-1177-27536386261518138",
-   "title": "High first-pass intubation success in South African trauma",
-   "topic": "Airway & ventilation",
-   "finding": "First-pass success 80.9%, overall success 99.3%; difficult airway classification (OR 6.80) and intubation complications (OR 9.30) associated with first-pass failure, while trauma was not"
-  },
-  {
-   "key": "43226037",
-   "title": "Paediatric OHCA survival at its lowest in 2023",
+   "key": "doi-10-1016-j-resplu-2026-101591",
+   "title": "Paediatric OHCA survival near 11% in Japan",
    "topic": "Paediatrics",
-   "finding": "Survival to ED discharge lowest at 13.04% in 2023; pandemic-period trends not statistically significant; asphyxia associated with higher survival, falls and transport injuries with lower survival"
+   "finding": "One-month survival was 11.4% overall, ranging from 16.4% for cardiac causes to 4.0% for traffic injury; bystander CPR, witnessed arrest, first documented VF, public places including school and shorter EMS response time were associated with survival"
+  },
+  {
+   "key": "doi-10-1016-j-resplu-2026-101588",
+   "title": "How clinicians recognise cardiac arrest is barely studied",
+   "topic": "Cardiac arrest",
+   "finding": "Recognition approaches were pulse assessment (9 studies), rhythm recognition (8) and breathing assessment (3); the only human studies involved pulse assessment in ECMO or bypass patients or with ultrasound; only four studies covered prehospital clinicians"
   }
  ],
  "episode": {
-  "date": "2026-12-23",
-  "title": "CPR quality steady across eight years of arrests · 23 Dec",
-  "page": "/episodes/2026-12-23/"
+  "date": "2026-12-24",
+  "title": "Faster firefighter defibrillation linked to better outcomes · 24 Dec",
+  "page": "/episodes/2026-12-24/"
  }
 }
