@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "posts": [
+  {
+   "date": "2026-12-24",
+   "type": "reel",
+   "key": "2026-12-24-reel",
+   "hook": "Bradycardic, symptomatic, a long way from town. Atropine's the same. The time to it isn't.",
+   "permalink": "https://www.instagram.com/reel/DhUBw5Vh6zQ/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-24-reel.jpg",
+   "papers": [
+    "43213427"
+   ]
+  },
   {
    "date": "2026-12-23",
    "hook": "30,000 arrests over eight years — has CPR quality slipped?",
@@ -304,17 +315,6 @@
     "10.1016/j.injury.2026.113958",
     "43120325",
     "43120341"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "type": "reel",
-   "key": "2026-12-03-reel",
-   "hook": "You arrive. Someone's already on the chest. The whole chain came down to that.",
-   "permalink": "https://www.instagram.com/reel/Dgd8-lIAVsB/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-12-03-reel.jpg",
-   "papers": [
-    "10.3390/medicina62122290"
    ]
   }
  ]
