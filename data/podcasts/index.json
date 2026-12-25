@@ -1,5 +1,29 @@
 [
  {
+  "id": "emcrit",
+  "name": "EMCrit",
+  "publisher": "Dr Scott Weingart",
+  "focus": "Resuscitation and emergency critical care",
+  "region": "US",
+  "site": "https://emcrit.org",
+  "art": "data/podcasts/art/emcrit.jpg",
+  "episodes": 171,
+  "latest": "2026-12-24",
+  "updated": "2026-12-25"
+ },
+ {
+  "id": "em-cases",
+  "name": "Emergency Medicine Cases",
+  "publisher": "Dr Anton Helman",
+  "focus": "Case-based emergency medicine with expert panels",
+  "region": "Canada",
+  "site": "https://emergencymedicinecases.com",
+  "art": "data/podcasts/art/em-cases.jpg",
+  "episodes": 409,
+  "latest": "2026-12-24",
+  "updated": "2026-12-25"
+ },
+ {
   "id": "prehospital-care-podcast",
   "name": "Pre-Hospital Care Podcast",
   "publisher": "Eoin Walker",
@@ -24,18 +48,6 @@
   "updated": "2026-12-24"
  },
  {
-  "id": "em-cases",
-  "name": "Emergency Medicine Cases",
-  "publisher": "Dr Anton Helman",
-  "focus": "Case-based emergency medicine with expert panels",
-  "region": "Canada",
-  "site": "https://emergencymedicinecases.com",
-  "art": "data/podcasts/art/em-cases.jpg",
-  "episodes": 408,
-  "latest": "2026-12-22",
-  "updated": "2026-12-23"
- },
- {
   "id": "rcem-learning",
   "name": "RCEM Learning",
   "publisher": "Royal College of Emergency Medicine",
@@ -58,6 +70,18 @@
   "episodes": 52,
   "latest": "2026-12-21",
   "updated": "2026-12-22"
+ },
+ {
+  "id": "st-emlyns",
+  "name": "St Emlyn's",
+  "publisher": "St Emlyn's",
+  "focus": "Emergency medicine evidence, education and critical appraisal",
+  "region": "UK",
+  "site": "https://www.stemlynspodcast.org",
+  "art": "data/podcasts/art/st-emlyns.jpg",
+  "episodes": 358,
+  "latest": "2026-12-19",
+  "updated": "2026-12-25"
  },
  {
   "id": "sgem",
@@ -96,18 +120,6 @@
   "updated": "2026-12-19"
  },
  {
-  "id": "st-emlyns",
-  "name": "St Emlyn's",
-  "publisher": "St Emlyn's",
-  "focus": "Emergency medicine evidence, education and critical appraisal",
-  "region": "UK",
-  "site": "https://www.stemlynspodcast.org",
-  "art": "data/podcasts/art/st-emlyns.jpg",
-  "episodes": 357,
-  "latest": "2026-12-17",
-  "updated": "2026-12-20"
- },
- {
   "id": "resus-room",
   "name": "The Resus Room",
   "publisher": "Simon, Rob & James",
@@ -142,18 +154,6 @@
   "episodes": 52,
   "latest": "2026-12-13",
   "updated": "2026-12-14"
- },
- {
-  "id": "emcrit",
-  "name": "EMCrit",
-  "publisher": "Dr Scott Weingart",
-  "focus": "Resuscitation and emergency critical care",
-  "region": "US",
-  "site": "https://emcrit.org",
-  "art": "data/podcasts/art/emcrit.jpg",
-  "episodes": 170,
-  "latest": "2026-12-12",
-  "updated": "2026-12-13"
  },
  {
   "id": "sydney-hems",
