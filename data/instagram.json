@@ -1,6 +1,18 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "posts": [
+  {
+   "date": "2026-12-25",
+   "hook": "After the first shock, what came next mattered",
+   "permalink": "https://www.instagram.com/p/DhXPtnWk5Ke/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-25.jpg",
+   "papers": [
+    "43233390",
+    "10.1016/j.resplu.2026.101590",
+    "10.1080/10903127.2026.2783653",
+    "43235064"
+   ]
+  },
   {
    "date": "2026-12-24",
    "hook": "Only 3% were shocked within five minutes",
@@ -303,18 +315,6 @@
    "cover": "https://social.paramedicpapers.com/covers/2026-12-05-reel.jpg",
    "papers": [
     "43117731"
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "hook": "How often does a paramedic's anaphylaxis call match the hospital's?",
-   "permalink": "https://www.instagram.com/p/DghLBq8k9Cv/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-12-04.jpg",
-   "papers": [
-    "43129890",
-    "43129103",
-    "43129965",
-    "43128641"
    ]
   }
  ]
