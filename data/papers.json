@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-25T18:20:34Z",
-  "lastUpdatedSydney": "2026-12-26 05:20 AEDT",
-  "lastUpdatedDate": "2026-12-26",
+  "lastUpdated": "2026-12-26T18:20:34Z",
+  "lastUpdatedSydney": "2026-12-27 05:20 AEDT",
+  "lastUpdatedDate": "2026-12-27",
   "featuredPapers": [
     {
       "id": "10.1016/j.resplu.2026.101590",
@@ -1021,56 +1021,77 @@
   ],
   "funFact": {
     "category": "weird",
-    "fact": "In 2013, surgeons in Pakistan removed a bullet from a man's heart that had been sitting there for 12 years. He'd been shot in the chest at age 16 and didn't know the bullet was lodged in his myocardium. He found out when he went to hospital with chest pain over a decade later."
+    "fact": "A woman named December Levy (yes, really) went to hospital with a headache and was found to have a nail in her brain — from an incident where a nail gun had been fired near her a year earlier. She didn't remember it. The brain has no pain receptors. She literally never felt it go in."
   },
   "tldr": {
-    "date": "2026-12-26",
-    "paperCount": 5,
-    "summary": "Two paediatric papers stand out: a systematic review finds trauma analgesia for children consistently safe across prehospital and ED settings, and a 33,739-radiograph study questions US centimetre-based CPR depth targets. Plus a novel Australian lactate prognostic marker after OHCA and UK evidence that registered defibrillator coverage is lowest in the most deprived areas.",
+    "date": "2026-12-27",
+    "paperCount": 2,
+    "summary": "A quiet day: Australian data linkage shows a nurse-led domestic violence service linked to sharply lower ambulance and ED use among 30 women, plus a Swiss discussion paper on degree pathways for paramedic education.",
     "highlights": [
       {
-        "id": "43239643",
-        "pmid": "43239643",
-        "doi": "10.1097/PEC.0000000000003766",
-        "title": "Paediatric trauma analgesia safe, evidence base thin",
-        "journal": "Pediatric Emergency Care",
-        "note": "Across 14 studies, ketamine, fentanyl and morphine were effective to varying degrees with relatively common minor side effects; no serious adverse events were reported."
+        "id": "43242212",
+        "pmid": "43242212",
+        "doi": "10.1111/jan.70873",
+        "title": "Nurse-led DV clinic linked to less ambulance use",
+        "journal": "Journal of Advanced Nursing",
+        "note": "In the 12 months after engaging the service, ED attendances were 55% lower (264 vs 119), length of stay nearly halved, and total ambulance, ED and inpatient use was significantly lower, with an estimated $749,699 cost reduction."
       },
       {
-        "id": "43240466",
-        "pmid": "43240466",
-        "doi": "10.1016/j.aucc.2026.101740",
-        "title": "24-hour lactate burden flags OHCA mortality",
-        "journal": "Australian Critical Care",
-        "note": "Lactate AUC0-24 was associated with in-hospital mortality (aOR 1.94 per SD, 95% CI 1.07–3.58) whereas admission lactate was not; 36.2% died in hospital, and higher lactate burden was strongly associated with circulatory rather than neurological death (RRR 4.06 vs 1.11)."
-      },
-      {
-        "id": "10.1016/j.resplu.2026.101595",
+        "id": "10.1177/27536386261519392",
         "pmid": "",
-        "doi": "10.1016/j.resplu.2026.101595",
-        "title": "Paediatric chest size diverges from CPR depth targets",
-        "journal": "Resuscitation Plus",
-        "note": "Median one-third anteroposterior chest diameter was 3.94 cm in infants under 1 year and 5.26 cm in children 1–8 years; using it as the anatomic target, 58% of infants and 55% of children would meet current AHA centimetre-based depth recommendations."
-      },
-      {
-        "id": "10.1016/j.resplu.2026.101596",
-        "pmid": "",
-        "doi": "10.1016/j.resplu.2026.101596",
-        "title": "UK defibrillator coverage lowest in deprived areas",
-        "journal": "Resuscitation Plus",
-        "note": "Small-area registered AED coverage ranged from 52.3% (Scotland) to 91.0% (Northern Ireland); coverage was lower in the most deprived areas of England and Scotland, and adjusted availability was higher in less deprived areas across all four UK nations."
-      },
-      {
-        "id": "10.1016/j.resuscitation.2026.111445",
-        "pmid": "",
-        "doi": "10.1016/j.resuscitation.2026.111445",
-        "title": "Defib pad polarity doesn't change chest impedance",
-        "journal": "Resuscitation",
-        "note": "Mean transthoracic impedance was 58.7 Ω with conventional and 58.9 Ω with reversed polarity, with per-animal differences ranging from −0.3 to +0.5 Ω."
+        "doi": "10.1177/27536386261519392",
+        "title": "Three models for Swiss paramedic degrees",
+        "journal": "Paramedicine",
+        "note": "No data — the paper sets out three models and their implications for educational access, preparation and workforce development, noting that degrees alone do not define advanced professional roles."
       }
     ]
   },
   "dailyUpdates": [
+    {
+      "date": "2026-12-27",
+      "papers": [
+        {
+          "id": "43242212",
+          "title": "A Longitudinal Data Linkage Study Comparing Hospital and Ambulance Use, 12 Months Pre-Post Women's Access to a Nurse-Led Domestic Violence Service",
+          "journal": "Journal of Advanced Nursing",
+          "date": "2026-12-27",
+          "pmid": "43242212",
+          "doi": "10.1111/jan.70873",
+          "summary": "A Queensland longitudinal data-linkage study of 30 women found that in the 12 months after engaging a nurse-led domestic violence service, ED attendances were 55% lower (264 vs 119) and combined ambulance, ED and inpatient use dropped, with an estimated $749,699 cost reduction.",
+          "relevance": "🟡 Medium — The intervention sits in a community nurse-led service rather than ambulance care, but the linked data include Australian ambulance attendances and speak directly to referral pathways for patients experiencing domestic violence.",
+          "pubDate": "2026-12-25",
+          "topic": "Operations & systems",
+          "studyType": "Cohort",
+          "design": "Longitudinal pre-post data-linkage study",
+          "n": "30 women, 1,193 occasions of service",
+          "finding": "In the 12 months after engaging the service, ED attendances were 55% lower (264 vs 119), length of stay nearly halved, and total ambulance, ED and inpatient use was significantly lower, with an estimated $749,699 cost reduction.",
+          "caveat": "Tiny single-site sample (n=30) and a pre-post design without a control group — regression to the mean can't be excluded.",
+          "bottomLine": "Hypothesis-generating",
+          "shortTitle": "Nurse-led DV clinic linked to less ambulance use",
+          "learningGoal": "Understand how nurse-led domestic violence services reduce avoidable ambulance and emergency demand for at-risk women."
+        },
+        {
+          "id": "10.1177/27536386261519392",
+          "title": "Academic development in Swiss paramedicine: Three proposed models for integrating higher education",
+          "journal": "Paramedicine",
+          "date": "2026-12-27",
+          "pmid": "",
+          "doi": "10.1177/27536386261519392",
+          "summary": "A Swiss discussion paper proposes three models for adding university degree pathways to paramedic education — a shortened bachelor for qualified paramedics, a parallel academic entry route, or replacing professional entry with a degree altogether.",
+          "relevance": "🟡 Medium — Australian paramedicine already qualifies through university degrees, so this maps onto the next-stage debate here — postgraduate and advanced-practice pathways — rather than entry-level education.",
+          "pubDate": "2026-12-26",
+          "topic": "Education & training",
+          "studyType": "Other",
+          "design": "Discussion paper proposing three education models",
+          "n": "Not reported",
+          "finding": "No data — the paper sets out three models and their implications for educational access, preparation and workforce development, noting that degrees alone do not define advanced professional roles.",
+          "caveat": "A position piece with no outcome data, written for a Swiss regulatory context that differs from Australian arrangements.",
+          "bottomLine": "Context only",
+          "shortTitle": "Three models for Swiss paramedic degrees",
+          "learningGoal": "Understand how degree-based entry pathways shape paramedic professional identity, workforce capability and clinical practice."
+        }
+      ]
+    },
     {
       "date": "2026-12-26",
       "papers": [
@@ -5230,151 +5251,6 @@
           "learningGoal": "Understand how wearable cardiac alert systems integrate with EMS dispatch and the barriers to patient adherence."
         }
       ]
-    },
-    {
-      "date": "2026-11-27",
-      "papers": [
-        {
-          "id": "43085292",
-          "title": "Prehospital whole blood warming and trauma-induced coagulopathy in combat casualties: A retrospective cohort study",
-          "journal": "The American Journal of Emergency Medicine",
-          "date": "2026-11-27",
-          "pmid": "43085292",
-          "doi": "10.1016/j.ajem.2026.11.030",
-          "summary": "An Israeli military registry cohort of 209 combat casualties given prehospital low-titre group O whole blood tested whether active blood warming reduced coagulopathy on ED arrival — it made no difference (aOR 1.07) and didn't shift massive transfusion or survival.",
-          "relevance": "🟡 Medium — Prehospital blood is limited to a handful of Australian services, most don't carry it — and this is a young military combat population, so it informs the civilian debate more than current practice.",
-          "pubDate": "2026-11-20",
-          "topic": "Trauma",
-          "studyType": "Cohort",
-          "design": "Retrospective military registry cohort (linked prehospital trauma and national trauma registries)",
-          "n": "209 combat casualties (61 warmed, 148 cold whole blood)",
-          "finding": "Trauma-induced coagulopathy on ED arrival in 21.3% (warmed) vs 27.7% (cold); adjusted OR 1.07 (95% CI 0.45–2.49), with no association with massive transfusion or 24-hour or 30-day survival.",
-          "caveat": "Retrospective with non-randomised warming allocation, and combat casualties are young with largely penetrating injury — hard to generalise to civilian road trauma.",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "Warming prehospital whole blood: no coagulopathy difference",
-          "learningGoal": "Weigh the benefits and limitations of warming prehospital whole blood when managing traumatic haemorrhage in civilian practice."
-        },
-        {
-          "id": "43086026",
-          "title": "Evaluating the Role of Ten Second Triage in Mass‐Casualty Incidents: A Rapid Review of Early Major‐Incident Triage Tools",
-          "journal": "Emergency Medicine Australasia",
-          "date": "2026-11-27",
-          "pmid": "43086026",
-          "doi": "10.1111/1742-6723.70402",
-          "summary": "An Australian-led rapid review of 38 studies and 30 mass-casualty triage tools assessed whether Ten Second Triage works as an early screening tool — no tool consistently won, but TST showed 80.3% accuracy at roughly 10 seconds per casualty.",
-          "relevance": "🟡 Medium — MCI triage is core business for every Australian service, but this is a rapid review over heterogeneous evidence with no real-world MCI outcome data behind it.",
-          "pubDate": "2026-11-25",
-          "topic": "Operations & systems",
-          "studyType": "Systematic review",
-          "design": "Rapid review (Cochrane Rapid Review guidance, PRISMA 2020, PROSPERO-registered)",
-          "n": "38 studies evaluating 30 triage tools",
-          "finding": "No single triage system consistently outperformed others; reported accuracy ranged from 42.4% to 94.2%, with TST at 80.3% accuracy, ~10 seconds per casualty and less reliance on physiological measurements.",
-          "caveat": "Marked heterogeneity in study designs and outcome measures, and no evaluation of TST in real mass-casualty environments.",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "Ten Second Triage review: fast, promising, unproven",
-          "learningGoal": "Strengthen my judgement on selecting and applying rapid triage tools in Australian mass-casualty response."
-        },
-        {
-          "id": "43096098",
-          "title": "Post-traumatic stress, distress, coping and sleep quality in early-career paramedics",
-          "journal": "Occupational Medicine",
-          "date": "2026-11-27",
-          "pmid": "43096098",
-          "doi": "10.1093/occmed/kqag134",
-          "summary": "An Australian longitudinal study followed 21 intern paramedics across five timepoints in their first year and found PTSD symptoms rose significantly, with poorer average sleep quality tracking both PTSD and psychological distress.",
-          "relevance": "🟡 Medium — An Australian intern cohort — first-year crews and sleep are the same issue in every service — though 21 participants is a very small sample.",
-          "pubDate": "2026-11-26",
-          "topic": "Workforce & wellbeing",
-          "studyType": "Cohort",
-          "design": "Longitudinal cohort, five timepoints over 12 months",
-          "n": "21 intern paramedics",
-          "finding": "PTSD symptoms increased over the first year (B 0.9, 95% CI 0.2–1.6); between-person sleep quality was associated with both PTSD symptoms and distress (p < 0.001), while coping style and within-person sleep quality were not.",
-          "caveat": "Only 21 interns with no control group, and 12-month associations can't establish what drives what.",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "PTSD symptoms climb in the first year on road",
-          "learningGoal": "Understand how sleep quality relates to PTSD symptoms and distress during my early years of practice."
-        },
-        {
-          "id": "43084081",
-          "title": "Localised geographic and socioeconomic inequalities in prehospital trauma care access for road traffic collisions in England: a spatial autocorrelation analysis",
-          "journal": "European Journal of Trauma and Emergency Surgery",
-          "date": "2026-11-27",
-          "pmid": "43084081",
-          "doi": "10.1007/s00068-026-03400-4",
-          "summary": "An English spatial analysis of 33,755 small areas modelled drive and flight times to major trauma centres and HEMS bases against deprivation and serious-collision rates — no national deprivation gradient, but 1,101 areas were both deprived and access-poor.",
-          "relevance": "🟡 Medium — The geography and HEMS network are England's, but the method for finding access-poor, high-collision areas is one Australian services could run on their own data.",
-          "pubDate": "2026-11-25",
-          "topic": "Operations & systems",
-          "studyType": "Cross-sectional",
-          "design": "Spatial autocorrelation analysis of national area-level data",
-          "n": "33,755 English small areas (LSOAs), 2022–2024 collision data",
-          "finding": "No national deprivation–access gradient, but 1,101 areas (3.4%) were simultaneously more deprived and access-poor, with median drive times of 56.8 minutes to a major trauma centre and higher killed-or-seriously-injured collision rates.",
-          "caveat": "Modelled drive and flight times rather than actual ambulance response, and England-only road and deprivation data.",
-          "bottomLine": "Context only",
-          "shortTitle": "Deprived areas wait longest for major trauma access",
-          "learningGoal": "Understand how geographic and socioeconomic access to major trauma care shapes prehospital decision-making and retrieval pathways."
-        },
-        {
-          "id": "43094267",
-          "title": "Expert-Selected Camera Viewpoints for Dispatcher-Assisted BLS: A Delphi Consensus Study",
-          "journal": "Journal of Evaluation in Clinical Practice",
-          "date": "2026-11-27",
-          "pmid": "43094267",
-          "doi": "10.1111/jep.70746",
-          "summary": "A Spanish modified Delphi study asked 30 resuscitation experts to rank fixed camera viewpoints, simulated as AED-integrated cameras, for dispatcher-assisted BLS — two viewpoints reached strong consensus for breathing assessment, compressions and ventilation.",
-          "relevance": "🟡 Medium — Expert opinion on simulated footage rather than measured performance, but dispatcher-assisted CPR coaching is the same question for every ambulance service.",
-          "pubDate": "2026-12",
-          "topic": "Cardiac arrest",
-          "studyType": "Qualitative",
-          "design": "Modified Delphi consensus, two online questionnaire rounds",
-          "n": "30 life support experts",
-          "finding": "Strong consensus (≥85%) for two AED-integrated camera viewpoints for breathing assessment, chest compressions and ventilation; consensus on AED-use items was weak (54–77%).",
-          "caveat": "Expert-perceived suitability in a simulated setting only — no measured dispatcher or rescuer performance, let alone clinical outcomes.",
-          "bottomLine": "Context only",
-          "shortTitle": "Experts pick camera angles for dispatcher-guided CPR",
-          "learningGoal": "Understand how camera-assisted dispatcher guidance shapes the quality of bystander CPR during cardiac arrest."
-        },
-        {
-          "id": "43086945",
-          "title": "Preparedness of primary health care practices for out-of-hospital cardiac arrest: a cross-sectional study of training, equipment, and cardiac arrest experience in a large Polish metropolitan area",
-          "journal": "BMC Health Services Research",
-          "date": "2026-11-27",
-          "pmid": "43086945",
-          "doi": "10.1186/s12913-026-15490-2",
-          "summary": "A Polish cross-sectional survey of 177 primary care practices in Poznań found OHCA preparedness was poor — recent BLS training in as few as 5% of practices, AEDs in 32–44%, and supraglottic airways in 2–13%.",
-          "relevance": "🟡 Medium — Polish GP clinics rather than ambulance crews, but a practice near a collapse is part of the chain of survival anywhere — the equipment gaps would likely look similar here.",
-          "pubDate": "2026-09-01",
-          "topic": "Cardiac arrest",
-          "studyType": "Cross-sectional",
-          "design": "Cross-sectional survey with structured interviews and partial visual equipment checks",
-          "n": "177 primary care practices (81.6% response) in a Polish metropolitan area",
-          "finding": "40% of county and 28.9% of urban practices had an OHCA in the last 10 years; BLS training within two years in 10.0% and 5.2%; practices reporting BLS training had more AEDs and supraglottic airway devices.",
-          "caveat": "Cross-sectional, so whether training drives equipment or the reverse can't be established.",
-          "bottomLine": "Context only",
-          "shortTitle": "GP clinics under-equipped for cardiac arrest",
-          "learningGoal": "Recognise the gaps in community-based primary care readiness that shape early cardiac arrest response before paramedic arrival."
-        },
-        {
-          "id": "43084864",
-          "title": "Alterations of resting arterial spin labeling perfusion in veterans and first responders with post-traumatic stress disorder following an open-label eTMS treatment protocol",
-          "journal": "Psychiatry Research. Neuroimaging",
-          "date": "2026-11-27",
-          "pmid": "43084864",
-          "doi": "10.1016/j.pscychresns.2026.112396",
-          "summary": "A US open-label pre-post study gave veterans and first responders with PTSD 20 sessions of EEG-guided transcranial magnetic stimulation and found symptoms fell ~30 points on average, with improvement correlated with increased amygdala and hippocampal perfusion on MRI.",
-          "relevance": "🟡 Medium — Open-label with no control group, small imaging subsample, and eTMS is a clinic-based treatment — useful context for first-responder mental health rather than something crews act on.",
-          "pubDate": "2026-11-19",
-          "topic": "Workforce & wellbeing",
-          "studyType": "Cohort",
-          "design": "Open-label pre-post treatment study with MRI arterial spin labeling substudy",
-          "n": "16 with MRI perfusion imaging (subsample of an eTMS-treated cohort), vs 28 healthy comparisons",
-          "finding": "PTSD symptoms fell nearly 30 points on average after 20 eTMS treatments (three times the 10-point response threshold), and symptom improvement correlated with perfusion increases in the left amygdala and hippocampus.",
-          "caveat": "Open-label, no control group, and a small imaging subsample — placebo and regression to the mean aren't excluded.",
-          "bottomLine": "Context only",
-          "shortTitle": "eTMS tied to lower PTSD in first responders",
-          "learningGoal": "Understand how emerging neuromodulation therapies may support first responders experiencing post-traumatic stress disorder."
-        }
-      ]
     }
   ],
   "weeklyTldr": {
@@ -5470,21 +5346,21 @@
   },
   "archive": {
     "url": "data/papers-archive.json",
-    "version": "2026-12-25T18:20:34Z",
-    "days": 133,
-    "papers": 754,
+    "version": "2026-12-26T18:20:34Z",
+    "days": 134,
+    "papers": 761,
     "from": "2026-04-21",
-    "to": "2026-11-26",
+    "to": "2026-11-27",
     "topics": {
       "Airway & ventilation": 31,
       "Cardiac (non-arrest)": 23,
-      "Cardiac arrest": 210,
+      "Cardiac arrest": 212,
       "Education & preparedness": 1,
       "Education & training": 49,
       "Mental health (patients)": 9,
       "Obstetrics": 8,
       "Older people": 5,
-      "Operations & systems": 128,
+      "Operations & systems": 130,
       "Other": 16,
       "Paediatrics": 59,
       "Pain & sedation": 14,
@@ -5492,8 +5368,8 @@
       "Sepsis & infection": 13,
       "Stroke & neuro": 26,
       "Toxicology": 16,
-      "Trauma": 99,
-      "Workforce & wellbeing": 36
+      "Trauma": 100,
+      "Workforce & wellbeing": 38
     }
   }
 }
