@@ -1,0 +1,18 @@
+{
+  "_about": "paramedicpapers.com's site settings: the same shape as each Journal Club site's site.json. The shared page frame (tools/siteframe.py) reads name, kicker, features, instagram and foot_note.",
+  "slug": "paramedic",
+  "domain": "paramedicpapers.com",
+  "name": "Paramedic Papers",
+  "kicker": "Prehospital research scan",
+  "instagram": "https://www.instagram.com/paramedicpapers/",
+  "foot_note": "Summaries are written with AI assistance from each paper's abstract. Not clinical advice: follow your service's guidelines and check the original paper.",
+  "features": {
+    "pd": true,
+    "podcast": true,
+    "support": true,
+    "cpd": true
+  },
+  "frame": {
+    "cpd_tab": false
+  }
+}
