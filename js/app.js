@@ -775,7 +775,7 @@
     var items;
     if (t.highlights && t.highlights.length) {
       items = t.highlights.map(function (h) {
-        return { text: h.note || h.title, ref: h.id, refTitle: h.title };
+        return { text: h.note || h.title, ref: h.id, title: h.title };
       });
     } else {
       items = lines.slice(1).map(function (l) { return { text: l, ref: null }; });
@@ -859,7 +859,10 @@
       return '<div class="bullet' + (weekly ? ' is-weekly' : '') + '">' +
         '<span class="dot"></span>' +
         '<span class="bullet-body">' +
-          '<span class="bullet-text">' + esc(it.text) + '</span>' + link +
+          '<span class="bullet-text">' +
+            /* The paper's short title in bold, then the note (Oscar, 26 Dec 2026). */
+            (it.title && it.title !== it.text ? '<b>' + esc(it.title) + '.</b> ' : '') +
+            esc(it.text) + '</span>' + link +
         '</span></div>';
     }).join('');
   }

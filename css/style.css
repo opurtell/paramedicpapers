@@ -334,6 +334,7 @@ main { padding-bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); }
 .bullet.is-weekly .dot { background: var(--muted); }
 .bullet-body { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; }
 .bullet-text { font-size: .84375rem; line-height: 1.5; color: var(--ink-2b); text-wrap: pretty; }
+.bullet-text b { font-weight: 600; color: var(--ink); }
 .bullet-link {
   background: none; border: 0; border-bottom: 1px solid var(--accent-line); padding: 0; cursor: pointer;
   text-align: left; font-family: var(--mono); font-size: .6875rem; letter-spacing: .06em; color: var(--accent);
