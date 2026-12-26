@@ -84,6 +84,8 @@
   /* The small surface js/cpd.js uses, so it doesn't reach into this file. */
   window.PP = {
     state: state,
+    /* This site's settings (site-config; none = Paramedic Papers). */
+    site: SITE,
     setTab: function (t, silent) { setTab(t, silent); },
     esc: function (s) { return esc(s); },
     ico: function (n, c) { return ico(n, c); },
@@ -103,8 +105,8 @@
     install: function (btn) { return runInstall(btn); }
   };
 
-  /* The Journal Club sites' CPD script (until it merges with js/cpd.js)
-     looks for the same surface under window.JC. */
+  /* Older Journal Club builds' CPD script looked for window.JC. Remove
+     once every site serves the shared js/cpd.js (phase 4, Dec 2026). */
   window.JC = window.PP;
 
   document.addEventListener('DOMContentLoaded', init);

@@ -1,13 +1,19 @@
 /* ============================================================
-   Paramedic Papers — CPD tracker
+   CPD tracker for every site (one front end, phase 4, Dec 2026).
    Sign-in, the "More" menu, the CPD tab, manual PD entries, learning
    goals, exports, the Account page, "Log PD" on paper cards
    (phase 2), the PD quiz (phase 3), Log PD on other podcasts'
    episodes (phase 5; js/podcasts.js browses) and saved papers that
-   follow the account (phase 6). Talks to the API Worker at
-   api.paramedicpapers.com (repo: cpd/, plan: cpd/plan/phase-1).
-   Uses only window.PP from app.js. Behind /#cpd-beta until the
-   launch (plan phase 4, Oct 2026).
+   follow the account (phase 6).
+   Paramedic Papers (no site-config, or slug "paramedic"; MAIN below)
+   talks to api.paramedicpapers.com (repo: cpd/, plan: cpd/plan/).
+   The Journal Club sites (physio., nursing.journalclub.au) talk to the
+   journalclub-cpd Worker, same-origin at /api/* and /auth/*: the
+   board's rules (hours, registration year, activity types, nursing
+   registrations) come from its /api/config, the wording from
+   /data/site.json. They have no PD quiz, saved-paper sync, PD strip
+   or launch card, and log podcasts from their own data/podcasts/.
+   Uses only window.PP from app.js.
    ============================================================ */
 
 (function () {
@@ -16,19 +22,30 @@
   var PP = window.PP;
   if (!PP) return;
 
-  var API = (location.hostname === 'localhost' || location.hostname === '127.0.0.1')
-    ? 'http://localhost:8787' : 'https://api.paramedicpapers.com';
-  var DRAFT_KEY = 'pp:cpd-draft';
-  var PAPER_DRAFT_KEY = 'pp:cpd-paper:';   /* + paper id */
-  var RESUME_KEY = 'pp:cpd-resume';        /* paper id to reopen after sign-in */
+  /* Which site: Paramedic Papers is the main site; the rest are Journal
+     Club sites with a board-specific Worker. */
+  var SITECFG = PP.site || {};
+  var MAIN = !SITECFG.slug || SITECFG.slug === 'paramedic';
+  /* Wording that differs: the main site's text first, then the other sites'. */
+  function w(main, other) { return MAIN ? main : other; }
+
+  var LOCAL = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+  /* Journal Club: same-origin (the Worker has routes on each site). */
+  var API = LOCAL ? 'http://localhost:8787' : MAIN ? 'https://api.paramedicpapers.com' : '';
+  /* sessionStorage keys are per origin, so each site keeps its own. */
+  var KP = MAIN ? 'pp:' : 'jc:';
+  var DRAFT_KEY = KP + 'cpd-draft';
+  var PAPER_DRAFT_KEY = KP + 'cpd-paper:';   /* + paper id */
+  var RESUME_KEY = KP + 'cpd-resume';        /* paper id to reopen after sign-in */
   var PROMO_KEY = 'pp:cpd-promo-closed';   /* the home launch card was dismissed */
-  var EPISODE_DRAFT_KEY = 'pp:cpd-episode:';  /* + episode id (phase 5) */
-  var EP_RESUME_KEY = 'pp:cpd-resume-ep';     /* { p: podcast id, e: episode id } to reopen after sign-in */
+  var EPISODE_DRAFT_KEY = KP + 'cpd-episode:';  /* + episode id (phase 5) */
+  var EP_RESUME_KEY = KP + 'cpd-resume-ep';     /* { p: podcast id, e: episode id } to reopen after sign-in */
   var SAVED_BASE_KEY = 'pp:saved-base';       /* { user, ids }: the saved list this device last agreed with the account */
   var SAVED_SYNC_DELAY = 1000;                /* ms; a burst of Save taps goes as one request */
   var SAVED_STALE = 5 * 60 * 1000;            /* re-sync when the tab comes back after this long */
 
-  /* Copied from cpd/src/cpd.js — keep the two in step. */
+  /* Copied from cpd/src/cpd.js — keep the two in step. Journal Club sites
+     replace these with their board's list from /api/config. */
   var ACTIVITY_TYPES = {
     reading: { label: 'Reading a paper', interactive: false },
     quiz: { label: 'PD quiz', interactive: false },
@@ -51,6 +68,34 @@
     return list.filter(function (p) { return HIDDEN_PROVIDERS.indexOf(p) === -1; });
   }
   var MONTHS = ['Dec', 'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov'];
+  var MONTH_NAMES = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+  /* The board (from /api/config) and the site (from /data/site.json). Until
+     the config answers, a 1 Dec year and 20 h are assumed. */
+  var BOARD = MAIN
+    ? { board: 'paramedicine', name: 'Paramedicine Board', year_start_month: 12, target_hours: 30, target_interactive_hours: 8, registrations: null, endorsements: null }
+    : { board: '', name: 'the Board', year_start_month: 12, target_hours: 20, target_interactive_hours: 0, registrations: null, endorsements: null };
+  var SITE = { name: SITECFG.name || document.body.getAttribute('data-site-name') || 'Journal Club', cpd: SITECFG.cpd || {} };
+
+  function applyConfig(c) {
+    if (MAIN || !c || !c.activity_types) return;
+    BOARD = c;
+    ACTIVITY_TYPES = c.activity_types;
+    MANUAL_TYPES = Object.keys(ACTIVITY_TYPES).filter(function (k) { return k !== 'reading' && k !== 'quiz'; });
+    var first = (c.year_start_month || 12) - 1;
+    MONTHS = MONTH_NAMES.slice(first).concat(MONTH_NAMES.slice(0, first));
+    st.year = cpdYear(todayISO());
+  }
+
+  /* "20 h" for the board, as used in sentences. */
+  function boardHours() {
+    if (userRegs().length > 1) return 'CPD hours';   /* nurse + midwife: hours per registration */
+    return (st.user ? st.user.target_hours : BOARD.target_hours) + ' hours';
+  }
+  function hasInteractive() { return !!(st.user ? st.user.target_interactive_hours : BOARD.target_interactive_hours); }
+  function regLabel(k) { return BOARD.registrations && BOARD.registrations[k] ? BOARD.registrations[k].label : k; }
+  /* Nursing with two registrations: entries say which they count toward. */
+  function userRegs() { return st.user && st.user.registration_targets ? Object.keys(st.user.registration_targets) : []; }
   /* Bar colours, validated with the dataviz palette checker (both pass on
      the light surface; the lighter one is below 3:1, so the chart has a
      legend, tooltips and a table view). */
@@ -80,15 +125,44 @@
   var $ = function (id) { return document.getElementById(id); };
   var esc = PP.esc, ico = PP.ico, setHTML = window.ppSetHTML;
 
+  /* Icons the cards and sheets use that the site's sprite may not have
+     (check, log, podcast; copied from the main site's sprite). Built with
+     createElementNS, since the CSP's Trusted Types rule bars innerHTML. */
+  var EXTRA_ICONS = [{"id": "hi-podcast", "viewBox": "0 0 24 24", "kids": [["path", {"d": "M4.51555 17C3.55827 15.5699 3 13.8501 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12C21 13.8501 20.4417 15.5699 19.4845 17", "stroke": "currentColor", "stroke-linecap": "round", "stroke-linejoin": "round"}], ["path", {"d": "M9 11C9 9.34315 10.3431 8 12 8C13.6569 8 15 9.34315 15 11V13C15 14.6569 13.6569 16 12 16C10.3431 16 9 14.6569 9 13V11Z", "stroke": "currentColor", "stroke-linecap": "round", "stroke-linejoin": "round"}], ["path", {"d": "M12 16L12 20", "stroke": "currentColor", "stroke-linecap": "round", "stroke-linejoin": "round"}], ["path", {"d": "M10 21L12 19L14 21H10Z", "stroke": "currentColor", "stroke-linecap": "round", "stroke-linejoin": "round"}]]}, {"id": "hi-log", "viewBox": "0 0 24 24", "kids": [["path", {"d": "M8 4.5H7C5.11438 4.5 4.17157 4.5 3.58579 5.08579C3 5.67157 3 6.61438 3 8.5V17.5C3 19.3856 3 20.3284 3.58579 20.9142C4.17157 21.5 5.11438 21.5 7 21.5H17C18.8856 21.5 19.8284 21.5 20.4142 20.9142C21 20.3284 21 19.3856 21 17.5V8.5C21 6.61438 21 5.67157 20.4142 5.08579C19.8284 4.5 18.8856 4.5 17 4.5H16", "stroke": "currentColor", "stroke-linecap": "round", "stroke-linejoin": "round"}], ["path", {"d": "M8 4C8 3.17157 8.67157 2.5 9.5 2.5H14.5C15.3284 2.5 16 3.17157 16 4C16 4.82843 15.3284 5.5 14.5 5.5H9.5C8.67157 5.5 8 4.82843 8 4Z", "stroke": "currentColor", "stroke-linejoin": "round"}], ["path", {"d": "M8.5 13.5L11 16L15.5 11", "stroke": "currentColor", "stroke-linecap": "round", "stroke-linejoin": "round"}]]}, {"id": "hi-check", "viewBox": "0 0 24 24", "kids": [["path", {"d": "M5 14L8.5 17.5L19 6.5", "stroke": "currentColor", "stroke-linecap": "round", "stroke-linejoin": "round"}]]}];
+  function addIcons() {
+    var first = document.querySelector('svg symbol');
+    if (!first) return;
+    var NS = 'http://www.w3.org/2000/svg';
+    EXTRA_ICONS.forEach(function (ic) {
+      if (document.getElementById(ic.id)) return;
+      var sym = document.createElementNS(NS, 'symbol');
+      sym.setAttribute('id', ic.id);
+      sym.setAttribute('viewBox', ic.viewBox);
+      ic.kids.forEach(function (k) {
+        var el = document.createElementNS(NS, k[0]);
+        Object.keys(k[1]).forEach(function (a) { el.setAttribute(a, k[1][a]); });
+        sym.appendChild(el);
+      });
+      first.parentNode.appendChild(sym);
+    });
+  }
+
   /* ── boot ───────────────────────────────────────────── */
 
   readLoginError();
-  PP.hooks.openMenu = openMenu;
+  if (MAIN) PP.hooks.openMenu = openMenu;
+  /* Elsewhere app.js draws the More menu, with these rows. */
+  else PP.hooks.menuItems = function () {
+    return [
+      { tab: 'cpd', icon: 'cpd', title: 'CPD', sub: cpdLine() },
+      { tab: 'account', icon: 'user', title: 'Account', sub: st.user ? (st.user.name || st.user.email || 'Signed in') : 'Sign in to log your CPD' }
+    ];
+  };
   PP.hooks.kicker = kicker;
   PP.hooks.onShow = function (tab) {
-    if (tab !== 'quiz') pauseClock();
-    if (tab === 'quiz') showQuiz();
-    if (tab === 'weekly') renderQuizCard();
+    if (MAIN && tab !== 'quiz') pauseClock();
+    if (MAIN && tab === 'quiz') showQuiz();
+    if (MAIN && tab === 'weekly') renderQuizCard();
     if (tab === 'cpd' || tab === 'account') render();
     if (tab === 'cpd' && st.user && !st.entries && !st.loading) loadYear();
   };
@@ -102,10 +176,13 @@
   PP.hooks.podcastStats = podcastStats;
   PP.hooks.openAdd = openAdd;
   PP.hooks.installChanged = function () { if (st.sheet && st.sheet.type === 'menu') renderMenu(); };
-  PP.hooks.savedChanged = savedChanged;
-  PP.hooks.savedStatus = savedStatus;
+  if (MAIN) {
+    PP.hooks.savedChanged = savedChanged;
+    PP.hooks.savedStatus = savedStatus;
+  }
 
   document.addEventListener('DOMContentLoaded', function () {
+    if (!MAIN) addIcons();
     /* Esc, the back gesture and a tap outside (closedby="any") close the
        native dialog without going through closeSheet: treat that as a
        soft close, so an unsaved entry keeps its draft. */
@@ -114,10 +191,10 @@
       if (st.sheet && !this.open) { st.sheet = null; emptySheetSoon(); }
     });
     boot();
-    loadQuizIndex();
+    if (MAIN) loadQuizIndex();
   });
   var hiddenAt = 0;
-  document.addEventListener('visibilitychange', function () {
+  if (MAIN) document.addEventListener('visibilitychange', function () {
     if (document.hidden) { pauseClock(); hiddenAt = Date.now(); return; }
     resumeClock();
     if (hiddenAt && Date.now() - hiddenAt > SAVED_STALE) syncSaved();
@@ -126,8 +203,25 @@
 
   function boot() {
     /* Never blocks the rest of the site: papers.json loads in parallel. */
-    api('/api/config').then(function (c) { if (c && c.providers) st.providers = visibleProviders(c.providers); }).catch(function () {});
-    api('/api/me').then(function (me) {
+    if (MAIN) {
+      api('/api/config').then(function (c) { if (c && c.providers) st.providers = visibleProviders(c.providers); }).catch(function () {});
+      bootMe(api('/api/me'));
+      return;
+    }
+    /* Journal Club: the board's rules come first so years and labels are right. */
+    fetch('/data/site.json', { cache: 'no-cache' }).then(function (r) { return r.ok ? r.json() : {}; })
+      .then(function (j) { if (j && j.name) SITE = j; SITE.cpd = SITE.cpd || {}; }).catch(function () {});
+    bootMe(api('/api/config').then(function (c) {
+      if (c && c.providers) st.providers = visibleProviders(c.providers);
+      applyConfig(c);
+    }).catch(function () {}).then(function () {
+      pods.loadIndex().catch(function () { pods.index = []; });
+      return api('/api/me');
+    }));
+  }
+
+  function bootMe(req) {
+    req.then(function (me) {
       st.user = me;
       st.checked = true;
       st.apiDown = false;
@@ -136,8 +230,7 @@
       resumeEpisode();
       loadLogged();
       loadLoggedEps();
-      loadAttempts();
-      syncSaved();
+      if (MAIN) { loadAttempts(); syncSaved(); }
       return loadYear();
     }).catch(function (err) {
       st.checked = true;
@@ -176,7 +269,7 @@
       });
     }, function (e) {
       st.apiDown = true;
-      var err = new Error('The CPD tracker is unavailable right now.');
+      var err = new Error(w('The CPD tracker is unavailable right now.', 'The CPD log is unavailable right now.'));
       err.status = 0;
       throw err;
     });
@@ -230,7 +323,7 @@
   var savedTimer = null, savedBusy = false, savedAgain = false;
 
   function savedChanged() {
-    if (!st.user) return;
+    if (!MAIN || !st.user) return;
     clearTimeout(savedTimer);
     savedTimer = setTimeout(syncSaved, SAVED_SYNC_DELAY);
   }
@@ -256,7 +349,7 @@
   }
 
   function syncSaved() {
-    if (!st.user || !PP.savedIds) return;
+    if (!MAIN || !st.user || !PP.savedIds) return;
     if (savedBusy) { savedAgain = true; return; }
     clearTimeout(savedTimer);
     savedBusy = true;
@@ -323,6 +416,13 @@
   var toastTimer = null;
   function toast(text) {
     var el = $('pp-toast');
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'pp-toast';
+      el.className = 'toast';
+      el.setAttribute('popover', 'manual');
+      document.body.appendChild(el);
+    }
     var pop = typeof el.showPopover === 'function';
     el.textContent = text;
     if (pop && el.matches(':popover-open')) el.hidePopover();  /* re-raise above a sheet opened since */
@@ -348,10 +448,21 @@
     d.setDate(d.getDate() + n);
     return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
   }
-  /* The registration year runs 1 Dec – 30 Nov, stored as its ending year. */
+  /* The registration year (1 Dec – 30 Nov for physios, 1 Jun – 31 May for
+     nurses), stored as its ending year. Same rule as cpd/src/cpd.js. */
   function cpdYear(iso) {
-    var y = +iso.slice(0, 4), m = +iso.slice(5, 7);
-    return m === 12 ? y + 1 : y;
+    var y = +iso.slice(0, 4), m = +iso.slice(5, 7), start = BOARD.year_start_month || 12;
+    return start > 1 && m >= start ? y + 1 : y;
+  }
+  /* { start, end } ISO dates of registration year y. */
+  function yearRange(y) {
+    var mm = pad(BOARD.year_start_month || 12);
+    if (mm === '01') return { start: y + '-01-01', end: y + '-12-31' };
+    return { start: (y - 1) + '-' + mm + '-01', end: addDays(y + '-' + mm + '-01', -1) };
+  }
+  function shortDate(iso) {
+    var d = new Date(iso + 'T00:00:00');
+    return d.toLocaleDateString('en-AU', { day: 'numeric', month: 'short', year: 'numeric' });
   }
   function yearLabel(y) { return (y - 1) + '–' + pad(y % 100); }
   function niceDate(iso, withYear) {
@@ -367,18 +478,27 @@
     return (h ? h + ' h' : '') + (h && m ? ' ' : '') + (m || !h ? m + ' min' : '');
   }
   function daysLeft(y) {
-    var end = new Date(y + '-11-30T23:59:59');
+    var end = new Date(yearRange(y).end + 'T23:59:59');
     return Math.max(0, Math.ceil((end - new Date()) / 86400000));
   }
 
   /* ── chrome: menu subtitles, sidebar chip, kicker ───── */
 
   function cpdLine() {
+    if (!MAIN) return cpdLineBoard();
     if (!st.user) return 'Track your PD hours';
     var s = st.summary;
     if (!s || st.year !== cpdYear(todayISO())) return 'Your PD hours';
     return hrs(s.minutes).replace(' h', '') + ' of ' + st.user.target_hours + ' h · ' +
       hrs(s.interactive_minutes).replace(' h', '') + ' of ' + st.user.target_interactive_hours + ' h interactive';
+  }
+
+  function cpdLineBoard() {
+    if (!st.user) return 'Track your CPD hours';
+    var s = st.summary;
+    if (!s || st.year !== cpdYear(todayISO())) return 'Your CPD hours';
+    return hrs(s.minutes).replace(' h', '') + ' of ' + st.user.target_hours + ' h this year' +
+      (hasInteractive() ? ' · ' + hrs(s.interactive_minutes).replace(' h', '') + ' of ' + st.user.target_interactive_hours + ' h interactive' : '');
   }
 
   function kicker(tab) {
@@ -438,8 +558,7 @@
     if (tab === 'cpd') renderCpd();
     if (tab === 'account') renderAccount();
     if (tab === 'quiz') renderQuiz();
-    renderQuizCard();
-    renderPromo();
+    if (MAIN) { renderQuizCard(); renderPromo(); }
     PP.renderKicker();
     if (PP.renderSavedStatus) PP.renderSavedStatus();
   }
@@ -564,16 +683,19 @@
         providerLogo(p) + 'Continue with ' + esc(PROVIDER_NAMES[p] || p) + '</a>';
     }).join('');
     return '<article class="panel signin">' +
-      '<span class="panel-kicker panel-kicker-accent">CPD tracker</span>' +
+      '<span class="panel-kicker panel-kicker-accent">' + w('CPD tracker', 'CPD log') + '</span>' +
       '<h2 class="signin-title">' + esc(lead) + '</h2>' +
-      '<p class="panel-lead">Log your PD as you go, see your hours against the Paramedicine Board’s 30 h (8 h interactive), and export a portfolio you can hand to an auditor. Free, no ads.</p>' +
+      (MAIN ? '<p class="panel-lead">Log your PD as you go, see your hours against the Paramedicine Board’s 30 h (8 h interactive), and export a portfolio you can hand to an auditor. Free, no ads.</p>'
+        : '<p class="panel-lead">Log your CPD as you go: papers you read here, podcasts, courses, in-services and journal clubs. See your hours against the ' + esc(BOARD.name) + '’s ' + esc(boardHours()) +
+          ' with your learning goals and reflections, and export a portfolio you can hand to an auditor. Free, no ads.</p>') +
       loginErrorHTML() +
       '<div class="signin-btns">' + buttons + '</div>' +
       /* Microsoft's "Need admin approval" page doesn't always send people
          back here, so warn before they try (plan README, decision 4). */
       (st.providers.indexOf('microsoft') !== -1
         ? '<p class="hint">Work or health service Microsoft accounts are often blocked from outside apps. If yours is, use a personal Microsoft or Google account.</p>' : '') +
-      '<p class="fine">We keep your name, email, what you log and the papers you save — nothing else. <a href="privacy.html">Privacy</a></p>' +
+      w('<p class="fine">We keep your name, email, what you log and the papers you save — nothing else. <a href="privacy.html">Privacy</a></p>',
+        '<p class="fine">We keep your name, email and what you log, nothing else. <a href="/privacy.html">Privacy</a></p>') +
       '</article>';
   }
 
@@ -607,8 +729,9 @@
   }
 
   function downHTML() {
-    return '<div class="empty-state"><h2>CPD tracker unavailable</h2>' +
-      '<p>The CPD tracker is unavailable right now. Your data is safe. Try again in a few minutes.</p></div>';
+    var name = w('CPD tracker', 'CPD log');
+    return '<div class="empty-state"><h2>' + name + ' unavailable</h2>' +
+      '<p>The ' + name + ' is unavailable right now. Your data is safe. Try again in a few minutes.</p></div>';
   }
 
   function loadingHTML() { return '<p class="empty">Loading…</p>'; }
@@ -624,7 +747,7 @@
 
     setHTML(root, yearBarHTML() +
       ringsHTML() +
-      '<button class="btn btn-primary btn-add" id="cpd-add" type="button">' + ico('plus') + 'Add PD</button>' +
+      '<button class="btn btn-primary btn-add" id="cpd-add" type="button">' + ico('plus') + w('Add PD', 'Add CPD') + '</button>' +
       monthsHTML() +
       goalsHTML() +
       entriesHTML() +
@@ -651,7 +774,8 @@
     var left = st.year === now ? daysLeft(st.year) : 0;
     return '<div class="year-bar">' +
       '<button class="icon-btn" data-year="-1" type="button" aria-label="Previous year"' + (st.year <= now - 6 ? ' disabled' : '') + '>' + ico('chev-left') + '</button>' +
-      '<div class="year-text"><span class="year-range">1 Dec ' + (st.year - 1) + ' – 30 Nov ' + st.year + '</span>' +
+      '<div class="year-text"><span class="year-range">' + (MAIN ? '1 Dec ' + (st.year - 1) + ' – 30 Nov ' + st.year
+        : esc(shortDate(yearRange(st.year).start) + ' – ' + shortDate(yearRange(st.year).end))) + '</span>' +
       '<span class="year-sub">' + (st.year === now ? left + ' days left' : (st.year < now ? 'Past year' : 'Next year')) + '</span></div>' +
       '<button class="icon-btn" data-year="1" type="button" aria-label="Next year"' + (st.year >= now ? ' disabled' : '') + '>' + ico('chev-right') + '</button>' +
       '</div>';
@@ -685,6 +809,7 @@
   }
 
   function ringsHTML() {
+    if (!MAIN) return ringsHTMLBoard();
     var s = st.summary, u = st.user;
     var toGo = Math.max(0, u.target_hours * 60 - s.minutes);
     var line;
@@ -702,6 +827,42 @@
       '<div class="rings">' + ring(s.minutes, u.target_hours, 'Total CPD') + ring(s.interactive_minutes, u.target_interactive_hours, 'Interactive') + '</div>' +
       '<p class="rings-line">' + esc(line) + '</p>' +
       (s.incomplete ? '<p class="rings-warn">' + s.incomplete + ' entr' + (s.incomplete === 1 ? 'y needs' : 'ies need') + ' a reflection to pass an audit.</p>' : '') +
+      '</article>';
+  }
+
+  /* Journal Club: rings per registration (nursing) and the targets link. */
+  function ringsHTMLBoard() {
+    var s = st.summary, u = st.user;
+    var regs = s.registration_targets || null;
+    var rings, toGo;
+    if (regs) {
+      /* Nursing: one ring per registration (20 h each, plus endorsements). */
+      var keys = Object.keys(regs);
+      rings = keys.map(function (k) { return ring((s.by_registration || {})[k] || 0, regs[k], keys.length > 1 ? regLabel(k) : 'Total CPD'); });
+      toGo = keys.reduce(function (n, k) { return n + Math.max(0, regs[k] * 60 - ((s.by_registration || {})[k] || 0)); }, 0);
+    } else {
+      rings = [ring(s.minutes, u.target_hours, 'Total CPD')];
+      toGo = Math.max(0, u.target_hours * 60 - s.minutes);
+    }
+    if (u.target_interactive_hours) rings.push(ring(s.interactive_minutes, u.target_interactive_hours, 'Interactive'));
+    var line;
+    if (!toGo) {
+      line = 'You’ve met this year’s hours.';
+    } else if (st.year === cpdYear(todayISO())) {
+      var months = Math.max(1, Math.ceil(daysLeft(st.year) / 30.4));
+      line = hrs(toGo) + ' to go · about ' + hrs(Math.ceil(toGo / months / 30) * 30) + ' a month';
+    } else {
+      line = hrs(toGo) + ' short of the target';
+    }
+    var interToGo = Math.max(0, u.target_interactive_hours * 60 - s.interactive_minutes);
+    if (toGo && interToGo) line += ' · ' + hrs(interToGo) + ' of it interactive';
+    return '<article class="panel rings-panel">' +
+      '<div class="rings">' + rings.join('') + '</div>' +
+      '<p class="rings-line">' + esc(line) + '</p>' +
+      (regs && Object.keys(regs).length > 1 ? '<p class="hint">An activity relevant to both registrations counts toward each.</p>' : '') +
+      (s.incomplete ? '<p class="rings-warn">' + s.incomplete + ' entr' + (s.incomplete === 1 ? 'y needs' : 'ies need') + ' a reflection to pass an audit.</p>' : '') +
+      '<p class="rings-acct">' + esc(regs ? Object.keys(regs).map(regLabel).join(' + ') : 'Target ' + u.target_hours + ' h a year') +
+        ' · <a href="#account">' + (regs ? 'Registrations and targets' : 'Change targets') + '</a></p>' +
       '</article>';
   }
 
@@ -736,7 +897,7 @@
         '<button class="link-btn" id="cpd-table-toggle" type="button" aria-expanded="' + st.showTable + '">' + (st.showTable ? 'Chart' : 'Table') + '</button></div>' +
       '<div class="legend"><span><i style="background:' + C_INTERACTIVE + '"></i>Interactive</span><span><i style="background:' + C_OTHER + '"></i>Other</span></div>' +
       (st.showTable ? table :
-        '<div class="chart-wrap"><svg class="months" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Hours logged each month, December to November">' + grid + bars + '</svg>' +
+        '<div class="chart-wrap"><svg class="months" viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + w('Hours logged each month, December to November', esc('Hours logged each month, ' + MONTHS[0] + ' to ' + MONTHS[11])) + '">' + grid + bars + '</svg>' +
         '<div class="chart-tip" id="chart-tip" hidden></div></div>') +
       '</article>';
   }
@@ -800,7 +961,8 @@
 
     var body;
     if (!all.length) {
-      body = '<div class="empty-state">' + ico('cpd', 'empty-ico') + '<h2>No PD logged yet</h2><p>Tap Add PD after a journal club, sim, course or case review.</p></div>';
+      body = '<div class="empty-state">' + ico('cpd', 'empty-ico') + w('<h2>No PD logged yet</h2><p>Tap Add PD after a journal club, sim, course or case review.</p>',
+        '<h2>No CPD logged yet</h2><p>Tap Log CPD on a paper you’ve read, or Add CPD after a course, in-service, journal club or podcast.</p>') + '</div>';
     } else if (!list.length) {
       body = '<p class="empty">Nothing matches that filter.</p>';
     } else {
@@ -837,6 +999,7 @@
         '<span class="entry-meta">' + esc(meta) + ' · ' + dur(e.minutes) + '</span>' +
         '<span class="entry-tags">' +
           (e.interactive ? '<span class="pill pill-inter">Interactive</span>' : '') +
+          (e.counts_for && userRegs().length > 1 ? '<span class="pill">' + esc(e.counts_for.split(',').map(regLabel).join(', ')) + ' only</span>' : '') +
           (e.complete ? '' : '<span class="pill pill-warn">Needs reflection</span>') +
         '</span>' +
       '</span>' + ico('chev-right', 'entry-chev') + '</button>';
@@ -850,7 +1013,8 @@
         '<a class="btn" href="' + esc(API + '/api/export?year=' + y) + '" target="_blank" rel="noopener">Portfolio (print / PDF)</a>' +
         '<a class="btn" href="' + esc(API + '/api/export.csv?year=' + y) + '">' + ico('download') + 'CSV</a>' +
       '</div>' +
-      '<p class="fine">Keep each year’s export for 5 years after the registration period ends. AHPRA can audit any of them.</p>' +
+      w('<p class="fine">Keep each year’s export for 5 years after the registration period ends. AHPRA can audit any of them.</p>',
+        '<p class="fine">Keep each year’s export for 5 years. Ahpra can audit any of them.</p>') +
       '</article>';
   }
 
@@ -866,8 +1030,28 @@
     return {
       activity_type: '', title: '', summary: '', date: todayISO(), minutes: 60,
       interactive: false, with_whom: '', goal_id: '', learning_goal: '',
-      reflection_learned: '', reflection_practice: '', reflection_next: ''
+      reflection_learned: '', reflection_practice: '', reflection_next: '', counts_for: ''
     };
+  }
+
+  /* Nursing, nurse + midwife: which registration(s) an activity counts toward.
+     '' = both (the default). */
+  function countsForHTML(v) {
+    var regs = userRegs();
+    if (regs.length < 2) return '';
+    var opts = [['', 'Both']].concat(regs.map(function (k) { return [k, regLabel(k) + ' only']; }));
+    return '<fieldset><legend>Counts toward</legend><div class="chips">' + opts.map(function (o) {
+      var on = (v.counts_for || '') === o[0];
+      return '<button class="chip' + (on ? ' is-on' : '') + '" data-counts="' + o[0] + '" type="button" aria-pressed="' + on + '">' + esc(o[1]) + '</button>';
+    }).join('') + '</div></fieldset>';
+  }
+  function bindCountsFor(s, ctl) {
+    $('sheet').querySelectorAll('[data-counts]').forEach(function (b) {
+      b.addEventListener('click', function () { ctl.collect(); s.v.counts_for = b.getAttribute('data-counts'); ctl.saveDraft(); ctl.render(); });
+    });
+  }
+  function countsForBody(v) {
+    return userRegs().length > 1 ? (v.counts_for || null) : undefined;
   }
 
   function readDraft() {
@@ -897,7 +1081,7 @@
       date: existing.date, minutes: existing.minutes, interactive: existing.interactive,
       with_whom: existing.with_whom || '', goal_id: existing.goal_id || '', learning_goal: existing.learning_goal || '',
       reflection_learned: existing.reflection_learned || '', reflection_practice: existing.reflection_practice || '',
-      reflection_next: existing.reflection_next || ''
+      reflection_next: existing.reflection_next || '', counts_for: existing.counts_for || ''
     } : Object.assign(blankEntry(), preset || {}));
     if (!restored) clearDraft();
     openSheet({ type: 'entry', id: id, v: v, kind: existing ? existing.kind : 'manual', restored: restored, error: '' }, '');
@@ -911,11 +1095,10 @@
     var goalOpts = '<option value="">Write my own…</option>' + activeGoals.map(function (g) {
       return '<option value="' + esc(g.id) + '"' + (g.id === v.goal_id ? ' selected' : '') + '>' + esc(g.text) + '</option>';
     }).join('');
-    /* Same bounds as the API: from 1 Dec six years ago to tomorrow. */
-    var lim = { min: (+todayISO().slice(0, 4) - 6) + '-12-01', max: addDays(todayISO(), 1) };
+    var lim = dateLimits();
 
     setHTML($('sheet'), '<div class="sheet-grip" aria-hidden="true"></div>' +
-      '<div class="sheet-head"><h2 id="sheet-title">' + (s.id ? 'Edit PD' : 'Add PD') + '</h2>' +
+      '<div class="sheet-head"><h2 id="sheet-title">' + (s.id ? w('Edit PD', 'Edit CPD') : w('Add PD', 'Add CPD')) + '</h2>' +
         '<button class="icon-btn" data-close type="button" aria-label="Close">' + ico('plus', 'rot45') + '</button></div>' +
       (s.restored ? '<p class="notice">Draft restored. <button class="link-inline" data-discard type="button">Discard it</button></p>' : '') +
       '<form class="form" id="entry-form" novalidate>' +
@@ -927,7 +1110,7 @@
         (v.activity_type === 'media' && s.kind === 'manual' && podcastNames()
           ? '<p class="hint">Listening to ' + esc(/^\d/.test(podcastNames()) ? 'one of our ' + podcastNames() : podcastNames()) + '? <button class="link-inline" data-pick-podcast type="button">Pick the episode from the list instead</button>.</p>' : '') +
         reqField('Title', 'title', '<input name="title" maxlength="200" enterkeyhint="next" value="' + esc(v.title) + '" placeholder="' +
-          (v.activity_type === 'media' ? 'e.g. Podcast name: episode title' : 'e.g. Station journal club: paediatric sepsis') + '">',
+          (v.activity_type === 'media' ? 'e.g. Podcast name: episode title' : w('e.g. Station journal club: paediatric sepsis', 'e.g. Journal club: falls prevention')) + '">',
           'Give it a title.') +
         field('Short summary <span class="opt">optional</span>', '<textarea name="summary" rows="2" maxlength="4000" placeholder="' +
           (v.activity_type === 'media' ? 'e.g. podcast name, episode and length, what it covered' : 'What it covered') + '">' + esc(v.summary) + '</textarea>') +
@@ -937,11 +1120,13 @@
             stepper('h', Math.floor(v.minutes / 60) + ' h', 'hours') + stepper('m', (v.minutes % 60) + ' min', 'minutes') +
           '</div></div>' +
         '</div>' +
-        '<p class="hint">Activity time only — reflection time doesn’t count toward the Board’s 30 hours.</p>' +
+        w('<p class="hint">Activity time only — reflection time doesn’t count toward the Board’s 30 hours.</p>',
+          '<p class="hint">Activity time only. Planning and reflecting don’t count toward your ' + esc(boardHours()) + '.</p>') +
+        countsForHTML(v) +
         '<label class="switch-row"><input type="checkbox" name="interactive" role="switch"' + (v.interactive ? ' checked' : '') + '>' +
           '<span class="switch" aria-hidden="true"></span><span><b>Interactive with other practitioners?</b>' +
           '<span class="hint">A two-way exchange with other practitioners, face to face or live online.</span></span></label>' +
-        (v.interactive ? reqField('Who with? <span class="opt">roles, not names</span>', 'with_whom', '<input name="with_whom" maxlength="200" enterkeyhint="next" value="' + esc(v.with_whom) + '" placeholder="e.g. crew partner, station journal club">', WHO_MSG) : '') +
+        (v.interactive ? reqField('Who with? <span class="opt">roles, not names</span>', 'with_whom', '<input name="with_whom" maxlength="200" enterkeyhint="next" value="' + esc(v.with_whom) + '" placeholder="' + WHO_EG + '">', WHO_MSG) : '') +
         '<fieldset><legend><label for="' + (activeGoals.length ? 'f-goal_id' : 'f-learning_goal') + '">Learning goal</label></legend>' +
           (activeGoals.length ? '<select name="goal_id" id="f-goal_id">' + goalOpts + '</select>' : '') +
           (v.goal_id ? '' : (activeGoals.length ? '<label class="label label-sub" for="f-learning_goal">My own goal</label>' : '') +
@@ -974,6 +1159,7 @@
     }
   }
 
+  var WHO_EG = w('e.g. crew partner, station journal club', 'e.g. colleagues, ward journal club');
   var WHO_MSG = 'Say who it was with (roles, not names). That’s your audit evidence.';
   function dateMsg(lim) {
     return 'Pick a date from ' + niceDate(lim.min, true) + ' to tomorrow.';
@@ -1077,6 +1263,7 @@
     if (discard) discard.addEventListener('click', function () { clearDraft(); var id = s.id; closeSheet(false); openEntry(id); });
     var pick = el.querySelector('[data-pick-podcast]');
     if (pick) pick.addEventListener('click', function () { closeSheet(false); openAdd('pick'); });
+    bindCountsFor(s, { collect: collect, saveDraft: saveDraft, render: renderEntrySheet });
 
     el.querySelectorAll('[data-type]').forEach(function (b) {
       b.addEventListener('click', function () {
@@ -1158,7 +1345,8 @@
       activity_type: v.activity_type, title: v.title, summary: v.summary, date: v.date, minutes: v.minutes,
       interactive: !!v.interactive, with_whom: v.interactive ? v.with_whom : null,
       goal_id: v.goal_id || null, learning_goal: goal ? goal.text : v.learning_goal,
-      reflection_learned: v.reflection_learned, reflection_practice: v.reflection_practice, reflection_next: v.reflection_next
+      reflection_learned: v.reflection_learned, reflection_practice: v.reflection_practice, reflection_next: v.reflection_next,
+      counts_for: countsForBody(v)
     };
     if (!s.id) body.kind = 'manual';
     s.saving = true; s.error = '';
@@ -1174,7 +1362,7 @@
       .catch(function (err) {
         if (!st.sheet) return;
         s.saving = false;
-        s.error = err.status === 401 ? 'You’ve been signed out. Your draft is kept — sign in again and reopen Add PD.' : err.message;
+        s.error = err.status === 401 ? w('You’ve been signed out. Your draft is kept — sign in again and reopen Add PD.', 'You’ve been signed out. Your draft is kept: sign in again and reopen Add CPD.') : err.message;
         renderEntrySheet();
         if (err.status === 401) render();
       });
@@ -1229,8 +1417,8 @@
     var list = loggedFor(p.id);
     var mins = list.reduce(function (n, x) { return n + x.minutes; }, 0);
     return '<button class="act act-log' + (list.length ? ' is-logged' : '') + '" data-log="' + esc(p.id) + '" type="button"' +
-      (list.length ? ' aria-label="Logged as PD, ' + esc(dur(mins)) + '. Edit"' : '') + '>' +
-      ico('log') + '<span class="lbl">' + (list.length ? 'Logged · ' + esc(dur(mins)) : 'Log PD') + '</span></button>';
+      (list.length ? ' aria-label="Logged as ' + w('PD', 'CPD') + ', ' + esc(dur(mins)) + '. Edit"' : '') + '>' +
+      ico('log') + '<span class="lbl">' + (list.length ? 'Logged · ' + esc(dur(mins)) : w('Log PD', 'Log CPD')) + '</span></button>';
   }
 
   function logPaper(paperId) {
@@ -1246,7 +1434,7 @@
       '<div class="sheet-head"><h2 id="sheet-title" class="sr-only">Sign in</h2><span></span>' +
         '<button class="icon-btn" data-close type="button" aria-label="Close">' + ico('plus', 'rot45') + '</button></div>' +
       (note ? '<p class="notice notice-warn" role="alert">' + esc(note) + '</p>' : '') +
-      (!st.checked ? loadingHTML() : st.apiDown ? downHTML() : signInHTML('Log this paper toward your 30 CPD hours', '#paper=' + encodeURIComponent(paperId))));
+      (!st.checked ? loadingHTML() : st.apiDown ? downHTML() : signInHTML(w('Log this paper toward your 30 CPD hours', 'Log this paper toward your CPD hours'), '#paper=' + encodeURIComponent(paperId))));
     el.querySelectorAll('[data-close]').forEach(function (b) { b.addEventListener('click', function () { closeSheet(true); }); });
     el.querySelectorAll('.btn-provider').forEach(function (a) {
       a.addEventListener('click', function () { try { sessionStorage.setItem(RESUME_KEY, paperId); } catch (e) {} });
@@ -1308,11 +1496,11 @@
         read: e.minutes === READ_SUMMARY ? 'summary' : e.minutes === fullMinutes(p) ? 'full' : '', minutes: e.minutes, date: e.date, interactive: e.interactive, with_whom: e.with_whom || '',
         learning_goal: e.learning_goal || '', goal_id: e.goal_id || '',
         reflection_learned: e.reflection_learned || '', reflection_practice: e.reflection_practice || '',
-        reflection_next: e.reflection_next || ''
+        reflection_next: e.reflection_next || '', counts_for: e.counts_for || ''
       } : {
         read: 'summary', minutes: READ_SUMMARY, date: todayISO(), interactive: !!opts.discussed, with_whom: '',
         learning_goal: (p && p.learningGoal) || '', goal_id: '',
-        reflection_learned: '', reflection_practice: '', reflection_next: ''
+        reflection_learned: '', reflection_practice: '', reflection_next: '', counts_for: ''
       };
       if (!restored) clearPaperDraft(paperId);
       st.sheet = {
@@ -1336,11 +1524,11 @@
     var doi = (p && p.doi) || (e && e.paper_doi) || '';
     var when = p && p.date ? niceDate(p.date, true) : '';
     return '<div class="paper-sheet-head">' +
-      '<span class="panel-kicker panel-kicker-accent">' + (s.entryId ? 'Edit PD · paper' : 'Log PD · paper') + '</span>' +
+      '<span class="panel-kicker panel-kicker-accent">' + (s.entryId ? w('Edit PD', 'Edit CPD') : w('Log PD', 'Log CPD')) + ' · paper' + '</span>' +
       '<h2 id="sheet-title">' + esc(title) + '</h2>' +
       '<p class="paper-sheet-meta">' + esc([journal, when].filter(Boolean).join(' · ')) +
         (doi ? ' · <a href="https://doi.org/' + esc(encodeURIComponent(doi).replace(/%2F/g, '/')) + '" target="_blank" rel="noopener">DOI</a>' : '') +
-        (s.entryId && p ? ' · <a href="#paper=' + esc(encodeURIComponent(p.id)) + '" data-close-soft>Read on the dashboard</a>' : '') +
+        (s.entryId && p ? ' · <a href="#paper=' + esc(encodeURIComponent(p.id)) + '" data-close-soft>' + w('Read on the dashboard', 'Read the summary') + '</a>' : '') +
       '</p></div>';
   }
 
@@ -1373,11 +1561,13 @@
           '</div></div>' +
           reqField('Date', 'date', '<input type="date" name="date" value="' + esc(v.date) + '" min="' + lim.min + '" max="' + lim.max + '">', dateMsg(lim)) +
         '</div>' +
-        '<p class="hint">Reading time only. Reflection doesn’t count toward the 30 hours.</p>' +
+        w('<p class="hint">Reading time only. Reflection doesn’t count toward the 30 hours.</p>',
+          '<p class="hint">Reading time only. Reflecting doesn’t count toward your ' + esc(boardHours()) + '.</p>') +
+        countsForHTML(v) +
         '<label class="switch-row"><input type="checkbox" name="interactive" role="switch"' + (v.interactive ? ' checked' : '') + '>' +
           '<span class="switch" aria-hidden="true"></span><span><b>Discussed it with other practitioners?</b>' +
-          '<span class="hint">Logs it as journal club, which counts toward your 8 interactive hours.</span></span></label>' +
-        (v.interactive ? reqField('Who with? <span class="opt">roles, not names</span>', 'with_whom', '<input name="with_whom" maxlength="200" enterkeyhint="next" value="' + esc(v.with_whom) + '" placeholder="e.g. crew partner, station journal club">', WHO_MSG) : '') +
+          '<span class="hint">Logs it as journal club' + w(', which counts toward your 8 interactive hours', hasInteractive() ? ', which counts toward your interactive hours' : ', an interactive activity') + '.</span></span></label>' +
+        (v.interactive ? reqField('Who with? <span class="opt">roles, not names</span>', 'with_whom', '<input name="with_whom" maxlength="200" enterkeyhint="next" value="' + esc(v.with_whom) + '" placeholder="' + WHO_EG + '">', WHO_MSG) : '') +
         goalBlockHTML(s, p && p.learningGoal) +
         reflectionHTML(v, ph) +
         (s.entryId && !v.interactive && !hasDiscussion
@@ -1402,7 +1592,7 @@
       learned: p.design ? 'e.g. what a ' + clip(p.design.charAt(0).toLowerCase() + p.design.slice(1), 70) + ' found, and how far you trust it'
         : 'e.g. the main finding, and how far you trust it',
       practice: p.bottomLine ? 'e.g. what a “' + p.bottomLine.toLowerCase() + '” result means for your patients'
-        : 'e.g. whether it changes or confirms what you do on scene',
+        : w('e.g. whether it changes or confirms what you do on scene', 'e.g. whether it changes or confirms what you do in practice'),
       next: p.caveat ? 'e.g. whether the caveat matters where you work: ' + clip(p.caveat.charAt(0).toLowerCase() + p.caveat.slice(1), 80)
         : 'e.g. the full paper, or what your guideline says'
     };
@@ -1440,6 +1630,7 @@
     var inter = form.querySelector('[name="interactive"]');
     inter.addEventListener('change', function () { collectPaper(); savePaperDraft(); renderPaperSheet(inter.checked ? 'with_whom' : null); });
     bindGoalBlock(s, form, { collect: collectPaper, saveDraft: savePaperDraft, render: renderPaperSheet });
+    bindCountsFor(s, { collect: collectPaper, saveDraft: savePaperDraft, render: renderPaperSheet });
     var disc = el.querySelector('[data-log-discussion]');
     if (disc) disc.addEventListener('click', function () { closeSheet(true); openPaper(s.paperId, null, { discussed: true }); });
 
@@ -1473,7 +1664,8 @@
       activity_type: v.interactive ? 'journal_club' : 'reading',
       date: v.date, minutes: v.minutes, interactive: !!v.interactive, with_whom: v.interactive ? v.with_whom : null,
       learning_goal: v.learning_goal, goal_id: v.goal_id || null,
-      reflection_learned: v.reflection_learned, reflection_practice: v.reflection_practice, reflection_next: v.reflection_next
+      reflection_learned: v.reflection_learned, reflection_practice: v.reflection_practice, reflection_next: v.reflection_next,
+      counts_for: countsForBody(v)
     };
     /* A non-paper activity type set elsewhere stays as it is. */
     if (e && e.activity_type !== 'reading' && e.activity_type !== 'journal_club') delete body.activity_type;
@@ -1520,7 +1712,7 @@
         '<h2 id="sheet-title">' + (s.entryId ? 'Saved' : 'Logged') + ' · ' + esc(dur(e.minutes)) + '</h2>' +
         '<p class="panel-lead">' + (e.complete
           ? 'It counts toward ' + esc(yearLabel(e.cpd_year)) + (e.interactive ? ', including your interactive hours.' : '.')
-          : 'Saved. Add a reflection later to complete it. It’s listed under “Needs reflection” on your CPD tab.') + '</p>' +
+          : 'Saved. Add a reflection later to complete it. It’s listed under “Needs reflection” ' + w('on your CPD tab', 'in your CPD log') + '.') + '</p>' +
       '</div>' +
       '<div class="sheet-actions"><span class="spacer"></span>' +
         '<button class="btn" data-go-cpd type="button">Open CPD</button>' +
@@ -1596,7 +1788,10 @@
     openEpisode(p, ep, x ? x.id : null);
   }
 
+  /* No podcast tab on the Journal Club sites: sign-in returns to the CPD
+     view, and the episode sheet reopens from EP_RESUME_KEY. */
   function epHash(podcastId, eid) {
+    if (!MAIN) return '#cpd';
     return '#podcasts=' + encodeURIComponent(podcastId) + (eid ? '&ep=' + encodeURIComponent(eid) : '');
   }
 
@@ -1607,7 +1802,7 @@
       '<div class="sheet-head"><h2 id="sheet-title" class="sr-only">Sign in</h2><span></span>' +
         '<button class="icon-btn" data-close type="button" aria-label="Close">' + ico('plus', 'rot45') + '</button></div>' +
       (note ? '<p class="notice notice-warn" role="alert">' + esc(note) + '</p>' : '') +
-      (!st.checked ? loadingHTML() : st.apiDown ? downHTML() : signInHTML('Log this episode toward your 30 CPD hours', epHash(podcastId, eid))));
+      (!st.checked ? loadingHTML() : st.apiDown ? downHTML() : signInHTML(w('Log this episode toward your 30 CPD hours', 'Log this episode toward your CPD hours'), epHash(podcastId, eid))));
     el.querySelectorAll('[data-close]').forEach(function (b) { b.addEventListener('click', function () { closeSheet(true); }); });
     el.querySelectorAll('.btn-provider').forEach(function (a) {
       a.addEventListener('click', function () { try { sessionStorage.setItem(EP_RESUME_KEY, JSON.stringify({ p: podcastId, e: eid })); } catch (e) {} });
@@ -1618,9 +1813,9 @@
   function resumeEpisode() {
     var r;
     try { r = JSON.parse(sessionStorage.getItem(EP_RESUME_KEY) || 'null'); } catch (e) { return; }
-    if (!r || !st.user || !PP.podcasts) return;
+    if (!r || !st.user || !PODS()) return;
     try { sessionStorage.removeItem(EP_RESUME_KEY); } catch (e) {}
-    Promise.all([loadLoggedEps(), PP.podcasts.load(r.p)]).then(function (res) {
+    Promise.all([loadLoggedEps(), PODS().load(r.p)]).then(function (res) {
       var p = res[1];
       var ep = p.episodes.filter(function (x) { return x.eid === r.e; })[0];
       if (ep) logEpisode(p, ep);
@@ -1644,7 +1839,7 @@
       p: { id: e.podcast_id, name: e.podcast_name || e.podcast_id },
       ep: { eid: e.episode_id, title: e.title, date: e.episode_date, link: e.episode_url, durationSec: null, goal: null, gone: true }
     };
-    var load = PP.podcasts ? PP.podcasts.load(e.podcast_id) : Promise.reject(new Error('no podcasts.js'));
+    var load = PODS() ? PODS().load(e.podcast_id) : Promise.reject(new Error('no podcasts.js'));
     load.then(function (p) {
       var ep = p.episodes.filter(function (x) { return x.eid === e.episode_id; })[0];
       return ep ? { p: p, ep: ep } : snap;
@@ -1668,11 +1863,11 @@
         listen: e.minutes === epMinutes(ep) && ep.durationSec ? 'whole' : '', minutes: e.minutes, date: e.date,
         learning_goal: e.learning_goal || '', goal_id: e.goal_id || '',
         reflection_learned: e.reflection_learned || '', reflection_practice: e.reflection_practice || '',
-        reflection_next: e.reflection_next || ''
+        reflection_next: e.reflection_next || '', counts_for: e.counts_for || ''
       } : {
         listen: 'whole', minutes: epMinutes(ep), date: todayISO(),
         learning_goal: ep.goal || '', goal_id: '',
-        reflection_learned: '', reflection_practice: '', reflection_next: ''
+        reflection_learned: '', reflection_practice: '', reflection_next: '', counts_for: ''
       };
       if (!restored) clearEpisodeDraft(ep.eid);
       st.sheet = {
@@ -1694,11 +1889,11 @@
     var meta = [p.name, ep.date ? 'released ' + niceDate(ep.date, true) : '', ep.durationSec ? dur(Math.round(ep.durationSec / 60)) : '']
       .filter(Boolean).join(' · ');
     return '<div class="paper-sheet-head">' +
-      '<span class="panel-kicker panel-kicker-accent">' + (s.entryId ? 'Edit PD · podcast' : 'Log PD · podcast') + '</span>' +
+      '<span class="panel-kicker panel-kicker-accent">' + (s.entryId ? w('Edit PD', 'Edit CPD') : w('Log PD', 'Log CPD')) + ' · podcast' + '</span>' +
       '<h2 id="sheet-title">' + esc(ep.title) + '</h2>' +
       '<p class="paper-sheet-meta">' + esc(meta) +
-        (ep.link ? ' · <a href="' + esc(ep.link) + '" target="_blank" rel="noopener">Episode page ↗</a>' : '') +
-        (s.entryId && !ep.gone ? ' · <a href="' + esc(epHash(p.id, ep.eid)) + '" data-close-soft>Open in the list</a>' : '') +
+        ((MAIN ? ep.link : /^https:\/\//.test(ep.link || '')) ? ' · <a href="' + esc(ep.link) + '" target="_blank" rel="noopener">Episode page ↗</a>' : '') +
+        (MAIN && s.entryId && !ep.gone ? ' · <a href="' + esc(epHash(p.id, ep.eid)) + '" data-close-soft>Open in the list</a>' : '') +
       '</p></div>';
   }
 
@@ -1712,7 +1907,7 @@
     topic = topic.charAt(0).toLowerCase() + topic.slice(1);
     return {
       learned: topic ? 'e.g. the key points on ' + topic + ', and how far you trust them' : 'e.g. the one or two points that stood out, and how far you trust them',
-      practice: topic ? 'e.g. what you’ll do differently with ' + topic : 'e.g. whether it changes or confirms what you do on scene',
+      practice: topic ? 'e.g. what you’ll do differently with ' + topic : w('e.g. whether it changes or confirms what you do on scene', 'e.g. whether it changes or confirms what you do in practice'),
       next: 'e.g. the papers behind it, or what your guideline says'
     };
   }
@@ -1742,7 +1937,9 @@
           '</div></div>' +
           reqField('Date listened', 'date', '<input type="date" name="date" value="' + esc(v.date) + '" min="' + lim.min + '" max="' + lim.max + '">', dateMsg(lim)) +
         '</div>' +
-        '<p class="hint">Count the time you actually listened. Reflection doesn’t count toward the 30 hours.</p>' +
+        w('<p class="hint">Count the time you actually listened. Reflection doesn’t count toward the 30 hours.</p>',
+          '<p class="hint">Count the time you actually listened. Reflecting doesn’t count toward your ' + esc(boardHours()) + '.</p>') +
+        countsForHTML(v) +
         '<p class="fine">Discussed it with colleagues afterwards? <button class="link-inline" data-log-discussion type="button">Log that separately</button> as journal club or a case review.</p>' +
         goalBlockHTML(s, ep.goal) +
         reflectionHTML(v, episodePlaceholders(ep)) +
@@ -1788,6 +1985,7 @@
       });
     });
     bindGoalBlock(s, form, { collect: collectEpisode, saveDraft: saveEpisodeDraft, render: renderEpisodeSheet });
+    bindCountsFor(s, { collect: collectEpisode, saveDraft: saveEpisodeDraft, render: renderEpisodeSheet });
     var disc = el.querySelector('[data-log-discussion]');
     if (disc) disc.addEventListener('click', function () {
       collectEpisode();
@@ -1823,7 +2021,8 @@
       activity_type: 'media', interactive: false,
       date: v.date, minutes: v.minutes,
       learning_goal: v.learning_goal, goal_id: v.goal_id || null,
-      reflection_learned: v.reflection_learned, reflection_practice: v.reflection_practice, reflection_next: v.reflection_next
+      reflection_learned: v.reflection_learned, reflection_practice: v.reflection_practice, reflection_next: v.reflection_next,
+      counts_for: countsForBody(v)
     };
     if (!s.entryId) {
       body.kind = 'podcast';
@@ -1867,6 +2066,39 @@
       .catch(function (err) { s.error = err.message; s.confirmDelete = false; renderEpisodeSheet(); });
   }
 
+  /* ── podcast list for the Journal Club sites (data/podcasts/, same files as the main site's) ── */
+
+  /* Built on greg from each listed podcast's public feed (site/podcasts.py).
+     A site without the files just offers "Enter by hand". */
+  var pods = {
+    index: null, files: {},
+    cachedIndex: function () { return pods.index; },
+    loadIndex: function () {
+      if (pods.index) return Promise.resolve(pods.index);
+      return fetch('/data/podcasts/index.json?t=' + Date.now(), { cache: 'no-cache' }).then(function (r) {
+        if (!r.ok) throw new Error('index.json ' + r.status);
+        return r.json();
+      }).then(function (d) { pods.index = Array.isArray(d) ? d : []; return pods.index; });
+    },
+    load: function (id) {
+      if (pods.files[id]) return Promise.resolve(pods.files[id]);
+      return fetch('/data/podcasts/' + encodeURIComponent(id) + '.json?t=' + Date.now(), { cache: 'no-cache' }).then(function (r) {
+        if (!r.ok) throw new Error('That podcast isn’t in the list any more.');
+        return r.json();
+      }).then(function (p) {
+        p.episodes.forEach(function (e) { e._text = fold(e.title + ' ' + (e.notes || '')); });
+        pods.files[id] = p;
+        return p;
+      });
+    },
+    matches: function (e, q) {
+      return fold(q).split(/\s+/).filter(Boolean).every(function (w) { return e._text.indexOf(w) !== -1; });
+    }
+  };
+  /* podcasts.js on the main site, the list above elsewhere. */
+  function PODS() { return MAIN ? PP.podcasts : pods; }
+  function fold(t) { return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); }
+
   /* ── Add PD: podcast episode or other activity (plan phase 5, D4) ── */
 
   /* step: 'choose' (the Add button), 'podcast' (pick from list / by hand),
@@ -1892,12 +2124,12 @@
         '<button class="icon-btn" data-close type="button" aria-label="Close">' + ico('plus', 'rot45') + '</button></div>';
     };
     if (s.step === 'choose') {
-      setHTML(el, head('Add PD') + '<nav class="menu-list" aria-label="Kind of PD">' +
-        addOption('podcast', 'Podcast episode', 'From our list, or enter one by hand') +
-        addOption('other', 'Other activity', 'Journal club, sim, course, case review…') + '</nav>');
+      setHTML(el, head(w('Add PD', 'Add CPD')) + '<nav class="menu-list" aria-label="' + w('Kind of PD', 'Kind of CPD') + '">' +
+        addOption('podcast', 'Podcast episode', MAIN || podcastNames() ? 'From our list, or enter one by hand' : 'Any podcast or video') +
+        addOption('other', 'Other activity', w('Journal club, sim, course, case review…', 'Course, in-service, conference, journal club, supervision…')) + '</nav>');
     } else if (s.step === 'podcast') {
       setHTML(el, head('Podcast episode') + '<nav class="menu-list" aria-label="Find the episode">' +
-        addOption('pick', 'Pick from our list', podcastNames() || 'Emergency and prehospital podcasts') +
+        addOption('pick', 'Pick from our list', podcastNames() || w('Emergency and prehospital podcasts', 'Podcasts for ' + (SITE.cpd.audience || 'clinicians'))) +
         addOption('hand', 'Enter by hand', 'Any other podcast or video') + '</nav>');
     } else {
       renderPicker(el, head);
@@ -1908,10 +2140,11 @@
 
   /* "The Resus Room" for one or two listed podcasts; a count once the list is long. */
   function podcastNames() {
-    var idx = PP.podcasts && PP.podcasts.cachedIndex ? PP.podcasts.cachedIndex() : null;
+    var lib = PODS();
+    var idx = lib && lib.cachedIndex ? lib.cachedIndex() : null;
     if (!idx || !idx.length) return '';
     return idx.length <= 2 ? idx.map(function (p) { return p.name; }).join(' or ')
-      : idx.length + ' emergency and prehospital podcasts';
+      : idx.length + w(' emergency and prehospital podcasts', ' podcasts for ' + (SITE.cpd.audience || 'clinicians'));
   }
 
   function bindAddSheet(el) {
@@ -1923,6 +2156,8 @@
         if (k.indexOf('pod:') === 0) return;   /* renderPicker binds these */
         if (k === 'other') { closeSheet(true); openEntry(null); return; }
         if (k === 'hand') { closeSheet(true); openEntry(null, { activity_type: 'media' }); return; }
+        /* No list on this site: "Podcast episode" goes straight to the form. */
+        if (!MAIN && k === 'podcast' && pods.index && !pods.index.length) { closeSheet(true); openEntry(null, { activity_type: 'media' }); return; }
         s.step = k;
         renderAddSheet();
       });
@@ -1933,14 +2168,14 @@
      the CPD tab. One podcast in the list → straight to its episodes. */
   function renderPicker(el, head) {
     var s = st.sheet;
-    if (!PP.podcasts) { setHTML(el, head('Pick an episode') + '<p class="empty">The podcast list isn’t available right now.</p>'); bindAddSheet(el); return; }
+    if (!PODS()) { setHTML(el, head('Pick an episode') + '<p class="empty">The podcast list isn’t available right now.</p>'); bindAddSheet(el); return; }
     if (!s.index) {
       setHTML(el, head('Pick an episode') + loadingHTML());
       bindAddSheet(el);
-      PP.podcasts.loadIndex().then(function (idx) {
+      PODS().loadIndex().then(function (idx) {
         if (st.sheet !== s) return;
         s.index = idx;
-        if (idx.length === 1) return PP.podcasts.load(idx[0].id).then(function (p) { s.podcast = p; });
+        if (idx.length === 1) return PODS().load(idx[0].id).then(function (p) { s.podcast = p; });
       }).catch(function () { s.index = []; }).then(function () { if (st.sheet === s) renderAddSheet(); });
       return;
     }
@@ -1951,7 +2186,7 @@
       bindAddSheet(el);
       el.querySelectorAll('[data-add^="pod:"]').forEach(function (b) {
         b.addEventListener('click', function () {
-          PP.podcasts.load(b.getAttribute('data-add').slice(4)).then(function (p) {
+          PODS().load(b.getAttribute('data-add').slice(4)).then(function (p) {
             if (st.sheet !== s) return;
             s.podcast = p;
             renderAddSheet();
@@ -1964,7 +2199,7 @@
     setHTML(el, head(p.name) +
       '<label class="label pick-label" for="pick-q">Search episodes</label>' +
       '<div class="search-wrap pods-search">' + ico('search', 'search-ico') +
-        '<input id="pick-q" type="search" enterkeyhint="search" placeholder="e.g. pupils" value="' + esc(s.q) + '" autocomplete="off" autofocus>' +
+        '<input id="pick-q" type="search" enterkeyhint="search" placeholder="' + w('e.g. pupils', 'Search titles and notes') + '" value="' + esc(s.q) + '" autocomplete="off" autofocus>' +
       '</div>' +
       '<div class="pick-list" id="pick-list"></div>' +
       '<p class="fine">Not there? <button class="link-inline" data-add="hand" type="button">Enter it by hand</button></p>');
@@ -1978,7 +2213,7 @@
   function renderPickList() {
     var s = st.sheet, p = s.podcast, box = $('pick-list');
     if (!box) return;
-    var list = p.episodes.filter(function (e) { return !s.q || PP.podcasts.matches(e, s.q); }).slice(0, 25);
+    var list = p.episodes.filter(function (e) { return !s.q || PODS().matches(e, s.q); }).slice(0, 25);
     setHTML(box, list.length ? list.map(function (e) {
       var x = st.loggedEps && st.loggedEps[e.eid];
       return '<button class="pick-row" data-pick="' + esc(e.eid) + '" type="button">' +
@@ -1997,9 +2232,9 @@
 
   /* ── shared pieces of the Log PD sheets (paper, episode) ── */
 
-  /* Same bounds as the API: from 1 Dec six years ago to tomorrow. */
+  /* Same bounds as the API: from the start of a registration year six years ago to tomorrow. */
   function dateLimits() {
-    return { min: (+todayISO().slice(0, 4) - 6) + '-12-01', max: addDays(todayISO(), 1) };
+    return { min: (+todayISO().slice(0, 4) - 6) + '-' + pad(BOARD.year_start_month || 12) + '-01', max: addDays(todayISO(), 1) };
   }
 
   /* Learning goal: pre-filled suggestion (tagged while unchanged), a link
@@ -2106,8 +2341,8 @@
       '<div class="sheet-head"><h2 id="sheet-title">' + (s.id ? 'Learning goal' : 'New learning goal') + '</h2>' +
         '<button class="icon-btn" data-close type="button" aria-label="Close">' + ico('plus', 'rot45') + '</button></div>' +
       '<form class="form" id="goal-form" novalidate>' +
-        reqField('Goal for ' + esc(yearLabel(st.year)), 'text', '<textarea name="text" rows="3" maxlength="300" autofocus placeholder="e.g. Get confident reading paediatric ECGs">' + esc(s.text) + '</textarea>', 'Write the goal first.') +
-        '<p class="hint">Think about gaps in your practice, your patients’ needs, new evidence, or what your service is focusing on.</p>' +
+        reqField('Goal for ' + esc(yearLabel(st.year)), 'text', '<textarea name="text" rows="3" maxlength="300" autofocus placeholder="' + w('e.g. Get confident reading paediatric ECGs', 'e.g. Update how I assess falls risk') + '">' + esc(s.text) + '</textarea>', 'Write the goal first.') +
+        '<p class="hint">Think about gaps in your practice, your patients’ needs, new evidence, or what your ' + w('service', 'workplace') + ' is focusing on.</p>' +
         (s.id ? '<fieldset><legend>Status</legend><div class="chips">' + statuses.map(function (x) {
           var on = s.status === x[0];
           return '<button class="chip' + (on ? ' is-on' : '') + '" data-status="' + x[0] + '" type="button" aria-pressed="' + on + '">' + x[1] + '</button>';
@@ -2724,6 +2959,7 @@
   /* ── Account view ───────────────────────────────────── */
 
   function renderAccount() {
+    if (!MAIN) { renderAccountBoard(); return; }
     var root = $('account-body');
     if (!st.checked) { setHTML(root, loadingHTML()); return; }
     if (st.apiDown && !st.user) { setHTML(root, downHTML()); return; }
@@ -2805,6 +3041,177 @@
         });
       });
     }
+  }
+
+  /* Journal Club: registrations (nursing), board targets, no saved papers. */
+  function renderAccountBoard() {
+    var root = $('account-body');
+    if (!st.checked) { setHTML(root, loadingHTML()); return; }
+    if (st.apiDown && !st.user) { setHTML(root, downHTML()); return; }
+    if (!st.user) { setHTML(root, signInHTML('Sign in to log your CPD')); st.loginError = ''; return; }
+    var u = st.user;
+    var regs = BOARD.registrations;
+    var contact = SITE.cpd.contact_email ? ' · Questions: <a href="mailto:' + esc(SITE.cpd.contact_email) + '">' + esc(SITE.cpd.contact_email) + '</a>' : '';
+    setHTML(root, '<article class="panel account-card">' +
+        '<span class="avatar avatar-lg" aria-hidden="true">' + esc(initial(u)) + '</span>' +
+        '<div class="account-id"><span class="account-name">' + esc(u.name || 'Your account') + '</span>' +
+          '<span class="account-email">' + esc(u.email || '') + '</span>' +
+          '<span class="account-prov">' + providerLogo(u.provider) + 'Signed in with ' + esc(PROVIDER_NAMES[u.provider] || u.provider) + '</span></div>' +
+      '</article>' +
+
+      (regs ? registrationsHTML(u) : '') +
+
+      '<article class="panel">' +
+        '<span class="panel-kicker panel-kicker-accent">Yearly targets</span>' +
+        (regs
+          ? targetRow('target_hours', Object.keys(u.registration_targets || {}).length > 1 ? 'Hours per registration' : 'Total CPD', u.hours_per_registration || BOARD.target_hours, 1, 60)
+          : targetRow('target_hours', 'Total CPD', u.target_hours, 1, 60)) +
+        targetRow('target_interactive_hours', 'Interactive', u.target_interactive_hours, 0, 30) +
+        '<p class="hint">' + esc(targetHint()) + '</p>' +
+      '</article>' +
+
+      '<article class="panel">' +
+        '<span class="panel-kicker">Your data</span>' +
+        '<a class="btn" href="' + esc(API + '/api/export.json') + '">' + ico('download') + 'Download all my data (JSON)</a>' +
+        '<p class="hint">Everything you’ve logged on ' + esc(SITE.name) + ', every year.' + otherProviderNote(u) + '</p>' +
+        '<button class="btn" id="btn-signout" type="button">Sign out</button>' +
+      '</article>' +
+
+      '<article class="panel danger-zone">' +
+        '<span class="panel-kicker">Delete account</span>' +
+        (st.deleting
+          ? '<p class="panel-lead">This permanently deletes your account, goals and every entry, on every Journal Club site you’ve used. Download your data first if you need it for an audit.</p>' +
+            '<label class="label" for="delete-confirm">Type <b>DELETE</b> to confirm</label>' +
+            '<input id="delete-confirm" autocomplete="off" autocapitalize="characters" spellcheck="false" enterkeyhint="done">' +
+            '<div class="sheet-actions"><button class="btn" id="delete-cancel" type="button">Cancel</button>' +
+            '<button class="btn btn-danger" id="delete-go" type="button" disabled>Delete my account</button></div>' +
+            '<p class="notice notice-warn" id="delete-error" hidden></p>'
+          : '<p class="hint">Removes everything we hold about you.</p><button class="btn btn-quiet" id="delete-start" type="button">Delete my account…</button>') +
+      '</article>' +
+      '<p class="fine"><a href="/privacy.html">Privacy</a>' + contact + '</p>');
+
+    root.querySelectorAll('[data-target]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var key = b.getAttribute('data-target'), d = +b.getAttribute('data-d');
+        var lim = key === 'target_hours' ? [1, 60] : [0, 30];
+        var field = key === 'target_hours' && regs ? 'hours_per_registration' : key;
+        var cur = u[field] || (field === 'hours_per_registration' ? BOARD.target_hours : 0);
+        var next = Math.max(lim[0], Math.min(lim[1], cur + d));
+        if (next === cur) return;
+        var body = {}; body[key] = next;
+        u[field] = next;
+        renderAccount();
+        patchMe(body, function () { u[field] = cur; renderAccount(); });
+      });
+    });
+    root.querySelectorAll('[data-reg]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var k = b.getAttribute('data-reg'), set = settingsOf(u);
+        var on = set.registrations.indexOf(k) !== -1;
+        if (on && set.registrations.length === 1) return;   /* keep at least one */
+        set.registrations = on ? set.registrations.filter(function (x) { return x !== k; }) : set.registrations.concat([k]);
+        /* An endorsement needs its registration. */
+        set.endorsements = set.endorsements.filter(function (e) { return set.registrations.indexOf(BOARD.endorsements[e].adds_to) !== -1; });
+        saveSettings(set);
+      });
+    });
+    root.querySelectorAll('[data-endorse]').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var k = b.getAttribute('data-endorse'), set = settingsOf(u);
+        var on = set.endorsements.indexOf(k) !== -1;
+        set.endorsements = on ? set.endorsements.filter(function (x) { return x !== k; }) : set.endorsements.concat([k]);
+        saveSettings(set);
+      });
+    });
+    $('btn-signout').addEventListener('click', function () {
+      api('/auth/logout', { method: 'POST' }).catch(function () {}).then(function () {
+        st.user = null; st.summary = st.entries = st.goals = null;
+        dropLogged();
+        st.loggedEps = null;
+        render();
+      });
+    });
+    var start = $('delete-start');
+    if (start) start.addEventListener('click', function () { st.deleting = true; renderAccount(); $('delete-confirm').focus(); });
+    var input = $('delete-confirm');
+    if (input) {
+      input.addEventListener('input', function () { $('delete-go').disabled = input.value.trim() !== 'DELETE'; });
+      $('delete-cancel').addEventListener('click', function () { st.deleting = false; renderAccount(); });
+      $('delete-go').addEventListener('click', function () {
+        $('delete-go').disabled = true;
+        api('/api/me', { method: 'DELETE', body: { confirm: 'DELETE' } }).then(function () {
+          clearDraft();
+          st.user = null; st.summary = st.entries = st.goals = null; st.deleting = false;
+          dropLogged();
+          st.loggedEps = null;
+          render();
+        }).catch(function (err) {
+          $('delete-error').textContent = err.message;
+          $('delete-error').hidden = false;
+          $('delete-go').disabled = false;
+        });
+      });
+    }
+  }
+
+  function patchMe(body, undo) {
+    api('/api/me', { method: 'PATCH', body: body }).then(function (me) {
+      st.user = me;
+      renderAccount();
+      renderChrome();
+      /* Targets and registrations change the CPD view's rings. */
+      if (st.summary) refreshSummary().then(render, function () {});
+    }).catch(function (err) { if (undo) undo(err); });
+  }
+
+  function settingsOf(u) {
+    var s = u.settings || {};
+    return { registrations: (s.registrations || Object.keys(u.registration_targets || {})).slice(), endorsements: (s.endorsements || []).slice() };
+  }
+
+  function saveSettings(set) {
+    var u = st.user, before = u.settings;
+    u.settings = set;
+    renderAccount();
+    patchMe({ settings: set }, function (err) { u.settings = before; renderAccount(); toast(err.message); });
+  }
+
+  /* Nursing: which registrations you hold, and endorsements that add hours. */
+  function registrationsHTML(u) {
+    var set = settingsOf(u);
+    var chip = function (attr, k, label, on, disabled) {
+      return '<button class="chip' + (on ? ' is-on' : '') + '" ' + attr + '="' + esc(k) + '" type="button" aria-pressed="' + on + '"' + (disabled ? ' disabled' : '') + '>' + esc(label) + '</button>';
+    };
+    var regs = Object.keys(BOARD.registrations).map(function (k) { return chip('data-reg', k, BOARD.registrations[k].label, set.registrations.indexOf(k) !== -1); }).join('');
+    var ends = Object.keys(BOARD.endorsements || {}).map(function (k) {
+      var e = BOARD.endorsements[k];
+      return chip('data-endorse', k, e.label + ' (+' + e.hours + ' h)', set.endorsements.indexOf(k) !== -1, set.registrations.indexOf(e.adds_to) === -1);
+    }).join('');
+    var t = u.registration_targets || {};
+    return '<article class="panel">' +
+      '<span class="panel-kicker panel-kicker-accent">Your registration</span>' +
+      '<div class="form reg-form">' +
+        '<fieldset><legend>Registered as</legend><div class="chips">' + regs + '</div></fieldset>' +
+        (ends ? '<fieldset><legend>Endorsements <span class="opt">optional</span></legend><div class="chips">' + ends + '</div></fieldset>' : '') +
+      '</div>' +
+      '<p class="hint">' + esc(Object.keys(t).map(function (k) { return regLabel(k) + ': ' + t[k] + ' h'; }).join(' · ')) +
+        ' a registration period. Each registration needs its own hours; an activity relevant to both counts for both.</p>' +
+      '</article>';
+  }
+
+  /* The board's rules in one line, for the targets panel (cpd/src/boards.js). */
+  function targetHint() {
+    var b = BOARD.board;
+    var yr = shortDate(yearRange(st.year).start).replace(/ \d{4}$/, '') + ' – ' + shortDate(yearRange(st.year).end).replace(/ \d{4}$/, '');
+    if (b === 'nursing') {
+      return 'The Board asks for at least 20 h of CPD per registration period (' + yr + '), plus 10 h for a nurse practitioner or scheduled medicines endorsement. ' +
+        'Registered part-way through the period? Set the hours per registration pro rata (5 h for up to 3 months, rising to 20 h for 9–12 months). There’s no interactive minimum; set one if your employer asks.';
+    }
+    if (b === 'physio') {
+      return 'The Board asks for at least 20 h of CPD a year (' + yr + '). Registered part-way through the year? It’s 5 h for every 3 months left in the period. ' +
+        'There’s no interactive minimum; set one if your employer asks.';
+    }
+    return 'The Board asks for ' + BOARD.target_hours + ' h a year (' + yr + ').';
   }
 
   function targetRow(key, label, val, min, max) {
