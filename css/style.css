@@ -1450,6 +1450,11 @@ body.has-player main {
 .ring-label .hi { width: 14px; height: 14px; stroke-width: 2; color: var(--accent); }
 .rings-line { text-align: center; font-size: .84375rem; color: var(--ink-3); margin-top: 4px; }
 .rings-warn { text-align: center; font-size: .78125rem; color: var(--warm); }
+/* Journal Club boards (js/cpd.js, not MAIN): the targets line under the
+   rings, and the nursing registration chips on the Account page. */
+.rings-acct { margin: 10px 0 0; font-size: 13px; color: var(--muted, inherit); text-align: center; }
+.rings-acct a { color: var(--accent); }
+.reg-form { display: flex; flex-direction: column; gap: 14px; margin: 4px 0 10px; }
 
 .legend { display: flex; gap: 14px; font-size: .75rem; color: var(--ink-3); }
 .legend span { display: inline-flex; align-items: center; gap: 6px; }
