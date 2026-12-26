@@ -111,6 +111,12 @@
   </script>
 </head>
 <body>
+  <!-- One front end for every site (Dec 2026): the Journal Club sites are
+       built from THIS file (tools/siteapp.py). It holds marker comments
+       that change nothing here: an F:name pair wraps a part a site without
+       feature "name" drops; T:key and H:key pairs hold wording each site
+       replaces; NAV:SIDE and NAV:PHONE wrap the tabs each site rebuilds.
+       Keep every pair balanced (python3 tools/siteapp.py --check). -->
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- Icon sprite: Hugeicons free set (stroke-rounded), https://hugeicons.com.
@@ -158,22 +164,22 @@
        moved into #sidebar-foot by js/app.js at the desktop breakpoint. -->
   <aside class="sidebar" id="sidebar">
     <div class="sidebar-head">
-      <p class="wordmark">Paramedic Papers</p>
-      <p class="kicker">Prehospital research scan</p>
+      <p class="wordmark"><!--T:name-->Paramedic Papers<!--/T--></p>
+      <p class="kicker"><!--T:kicker-->Prehospital research scan<!--/T--></p>
     </div>
 
     <nav class="sidebar-nav" aria-label="Views">
-      <button class="nav-item" data-tab="home" type="button" aria-current="page"><svg class="hi ico" aria-hidden="true"><use href="#hi-home"/></svg>Today</button>
+<!--NAV:SIDE-->      <button class="nav-item" data-tab="home" type="button" aria-current="page"><svg class="hi ico" aria-hidden="true"><use href="#hi-home"/></svg>Today</button>
       <button class="nav-item" data-tab="feed" type="button"><svg class="hi ico" aria-hidden="true"><use href="#hi-feed"/></svg>Papers<span class="nav-pill" id="nav-count-feed"></span></button>
       <button class="nav-item" data-tab="weekly" type="button"><svg class="hi ico" aria-hidden="true"><use href="#hi-weekly"/></svg>PD</button>
       <button class="nav-item" data-tab="podcast" type="button"><svg class="hi ico" aria-hidden="true"><use href="#hi-podcast"/></svg>Podcast</button>
       <button class="nav-item" data-tab="saved" type="button"><svg class="hi ico" aria-hidden="true"><use href="#hi-saved"/></svg>Saved<span class="nav-pill nav-pill-warm" id="nav-count-saved" hidden></span></button>
-      <button class="nav-item" data-tab="cpd" data-cpd type="button" hidden><svg class="hi ico" aria-hidden="true"><use href="#hi-cpd"/></svg>CPD<span class="nav-pill" id="nav-cpd-hours" hidden></span></button>
+      <button class="nav-item" data-tab="cpd" data-cpd type="button" hidden><svg class="hi ico" aria-hidden="true"><use href="#hi-cpd"/></svg>CPD<span class="nav-pill" id="nav-cpd-hours" hidden></span></button><!--/NAV:SIDE-->
     </nav>
 
     <!-- Desktop: always-visible link to the Support page. Phones get the
          heart button in the masthead and a row in the More menu. -->
-    <a class="nav-support" href="/support.html" aria-haspopup="dialog"><svg class="hi ico" aria-hidden="true"><use href="#hi-heart"/></svg>Support the site</a>
+    <!--F:support--><a class="nav-support" href="/support.html" aria-haspopup="dialog"><svg class="hi ico" aria-hidden="true"><use href="#hi-heart"/></svg>Support the site</a><!--/F:support-->
 
     <div class="scan-window">
       <span class="scan-label">Scan window</span>
@@ -185,10 +191,10 @@
     </div>
 
     <!-- Account chip (CPD tracker): avatar initial + name, or "Sign in". -->
-    <button class="account-chip" id="account-chip" data-tab="account" data-cpd type="button" hidden>
+    <!--F:cpd--><button class="account-chip" id="account-chip" data-tab="account" data-cpd type="button" hidden>
       <span class="avatar" id="account-chip-avatar" aria-hidden="true"><svg class="hi" aria-hidden="true"><use href="#hi-user"/></svg></span>
       <span class="account-chip-text"><span class="account-chip-name" id="account-chip-name">Sign in</span><span class="account-chip-sub" id="account-chip-sub">Track your CPD</span></span>
-    </button>
+    </button><!--/F:cpd-->
 
     <div class="sidebar-foot" id="sidebar-foot"></div>
   </aside>
@@ -201,13 +207,13 @@
         <!-- Shown on sub-views (the PD brief) to return to their tab. -->
         <button class="icon-btn back-btn" id="btn-back" type="button" aria-label="Back to PD" hidden><svg class="hi" aria-hidden="true"><use href="#hi-chev-left"/></svg></button>
         <div>
-          <h1 id="page-title">Paramedic Papers</h1>
+          <h1 id="page-title"><!--T:name-->Paramedic Papers<!--/T--></h1>
           <p class="kicker" id="page-kicker">Loading…</p>
         </div>
       </div>
       <div class="masthead-actions">
         <span class="updated" id="last-updated"></span>
-        <a class="support-btn" href="/support.html" aria-haspopup="dialog" title="Support Paramedic Papers" aria-label="Support Paramedic Papers"><svg class="hi" aria-hidden="true"><use href="#hi-heart"/></svg></a>
+        <!--F:support--><a class="support-btn" href="/support.html" aria-haspopup="dialog" title="Support Paramedic Papers" aria-label="Support Paramedic Papers"><svg class="hi" aria-hidden="true"><use href="#hi-heart"/></svg></a><!--/F:support-->
         <button class="icon-btn" id="btn-install" type="button" title="Install app" aria-label="Install app" hidden>
           <svg class="hi" aria-hidden="true"><use href="#hi-download"/></svg>
         </button>
@@ -232,16 +238,16 @@
            who it's for. Shown until dismissed or until the reader signs up
            for the PD brief (js/app.js renderIntro). Hides the CPD promo
            while it shows, so there's one message at a time. -->
-      <aside class="home-intro" id="home-intro" aria-label="About Paramedic Papers">
+      <aside class="home-intro" id="home-intro" aria-labelledby="home-intro-head">
         <button class="home-intro-close" id="home-intro-close" type="button" aria-label="Dismiss"><svg class="hi" aria-hidden="true"><use href="#hi-x"/></svg></button>
-        <h2 class="home-intro-head">New prehospital research, summarised every morning for Australian paramedics.</h2>
-        <p class="home-intro-text">Read it here, listen to the short daily podcast, or get the PD brief by email every week on a day you choose. Free and independent.</p>
+        <h2 class="home-intro-head" id="home-intro-head"><!--T:intro_head-->New prehospital research, summarised every morning for Australian paramedics.<!--/T--></h2>
+        <p class="home-intro-text"><!--T:intro_text-->Read it here, listen to the short daily podcast, or get the PD brief by email every week on a day you choose. Free and independent.<!--/T--></p>
         <div class="home-intro-btns">
-          <a class="btn btn-primary" href="https://join.paramedicpapers.com" id="home-intro-join" aria-haspopup="dialog">Get the PD brief</a>
+          <!--F:signup--><a class="btn btn-primary" href="https://join.paramedicpapers.com" id="home-intro-join" aria-haspopup="dialog">Get the PD brief</a><!--/F:signup-->
           <a class="btn" href="/about.html" id="home-intro-about" aria-haspopup="dialog">How it works</a>
         </div>
       </aside>
-      <!-- Returning readers (4+ visit days over a week or more) see this in
+<!--F:support-->      <!-- Returning readers (4+ visit days over a week or more) see this in
            the intro's place. Dismiss or tap through and it stays away for
            60 days (js/app.js renderIntro). -->
       <aside class="home-intro home-support" id="home-support" aria-label="Support Paramedic Papers" hidden>
@@ -252,7 +258,7 @@
           <a class="btn btn-warm" href="/support.html" id="home-support-go" aria-haspopup="dialog"><svg class="hi" aria-hidden="true"><use href="#hi-heart"/></svg>Support the site</a>
           <button class="btn" type="button" id="home-support-later">Maybe later</button>
         </div>
-      </aside>
+      </aside><!--/F:support-->
       <!-- Hide the intro before first paint if it was dismissed, so it never
            appears and then vanishes (layout shift). app.js renderIntro()
            keeps it in step after load. -->
@@ -274,7 +280,7 @@
       <!-- Latest-episode strip. Shown from the first paint so the page below
            doesn't jump when episodes.json arrives; hidden only if it fails.
            Spans both home columns on desktop (see css). -->
-      <article class="panel podcast-strip" id="podcast-strip">
+      <!--F:podcast--><article class="panel podcast-strip" id="podcast-strip">
         <button class="ep-play" id="strip-play" type="button" aria-label="Play latest episode" disabled>
           <svg class="hi hi-solid" aria-hidden="true"><use class="ply" href="#hi-play"/><use class="pse" href="#hi-pause" style="display:none"/></svg>
         </button>
@@ -285,7 +291,7 @@
         <span class="strip-dur" id="strip-dur"></span>
         <button class="strip-link" id="strip-open" type="button">All episodes <svg class="hi" aria-hidden="true"><use href="#hi-arrow"/></svg></button>
         <span class="strip-progress" id="strip-progress"></span>
-      </article>
+      </article><!--/F:podcast-->
 
       <!-- .home-rail / .home-main are `display: contents` below 960px, so the
            mobile stacking order is unchanged; on desktop they become the
@@ -293,9 +299,9 @@
       <div class="home-rail">
       <!-- PD brief sign-up result: shown once when the confirm link on
            join.paramedicpapers.com sends people here with ?pd=… (js/app.js). -->
-      <article class="panel pd-welcome" id="pd-welcome" role="status" hidden></article>
+      <!--F:signup--><article class="panel pd-welcome" id="pd-welcome" role="status" hidden></article><!--/F:signup-->
       <!-- CPD tracker launch card: signed-out visitors only, dismissible (js/cpd.js). -->
-      <div class="cpd-promo" id="cpd-promo" hidden></div>
+      <!--F:cpd--><div class="cpd-promo" id="cpd-promo" hidden></div><!--/F:cpd-->
       <article class="panel" id="daily-tldr-panel">
         <div class="panel-head">
           <span class="panel-kicker panel-kicker-accent" id="daily-tldr-kicker">Today's TLDR</span>
@@ -305,7 +311,7 @@
         <div class="collapse bullets" id="daily-tldr-body" hidden></div>
       </article>
 
-      <article class="panel" id="weekly-tldr-panel-home">
+      <!--F:pd--><article class="panel" id="weekly-tldr-panel-home">
         <div class="panel-head">
           <span class="panel-kicker">This week's TLDR</span>
           <button class="link-btn wide-only" id="btn-see-week" type="button">See week <svg class="hi" aria-hidden="true"><use href="#hi-arrow"/></svg></button>
@@ -313,7 +319,7 @@
         </div>
         <p class="panel-lead" id="weekly-tldr-lead-home"></p>
         <div class="collapse bullets" id="weekly-tldr-body-home" hidden></div>
-      </article>
+      </article><!--/F:pd-->
       </div>
 
       <div class="home-main">
@@ -326,7 +332,7 @@
       <div class="today-list" id="today-list"><!-- SEO:TODAY:START --><article class="today-item"><h3 class="paper-title"><a href="/papers/43239643/">Analgesia in Pediatric Trauma: A Systematic Review of Current Emergency Care</a></h3><p class="paper-summary">An Israeli systematic review of 14 studies (14,638 injured children, 6 prehospital) found emergency analgesia with ketamine, fentanyl and morphine was consistently effective with only minor side effects, but prehospital evidence remains limited.</p></article><article class="today-item"><h3 class="paper-title"><a href="/papers/43240466/">Novel prognostic utility of 24-hour lactate burden for predicting mortality after out-of-hospital cardiac arrest</a></h3><p class="paper-summary">An Australian retrospective multicentre cohort of 390 adults resuscitated from OHCA with initially shockable rhythms found the 24-hour lactate area under the curve was associated with in-hospital mortality (aOR 1.94 per SD) while admission lactate was not.</p></article><article class="today-item"><h3 class="paper-title"><a href="/papers/doi-10-1016-j-resplu-2026-101595/">Pediatric Chest Diameter Analysis at a Single Center: Guiding Optimal Cardiopulmonary Resuscitation Chest Compression Depth</a></h3><p class="paper-summary">A US retrospective study of 33,739 paediatric chest radiographs found anthropometric one-third chest depth frequently diverged from AHA centimetre-based compression depth targets, with only 58% of infants and 55% of children 1–8 years meeting them.</p></article><article class="today-item"><h3 class="paper-title"><a href="/papers/doi-10-1016-j-resplu-2026-101596/">Geographical, socioeconomic and temporal inequalities in registered public access defibrillator coverage and availability across the UK</a></h3><p class="paper-summary">A UK cross-sectional analysis of 120,691 AEDs registered on the national Circuit network found registered coverage was lowest in the most deprived areas and availability dropped at night (60–75%) compared with daytime (82–89%).</p></article><article class="today-item"><h3 class="paper-title"><a href="/papers/doi-10-1016-j-resuscitation-2026-111445/">Does defibrillation pad polarity matter?</a></h3><p class="paper-summary">An Italian pilot experiment in three anaesthetised pigs found reversing defibrillation pad polarity in the antero-lateral position changed transthoracic impedance by at most 0.5 Ω, suggesting polarity doesn&#x27;t materially affect impedance.</p></article><!-- SEO:TODAY:END --></div>
 
       <button class="wide-btn" id="btn-open-feed" type="button">Open full feed</button>
-      <a class="newsletter-link" href="https://join.paramedicpapers.com">Get the free PD brief by email, every week <svg class="hi" aria-hidden="true"><use href="#hi-arrow"/></svg></a>
+      <!--F:signup--><a class="newsletter-link" href="https://join.paramedicpapers.com">Get the free PD brief by email, every week <svg class="hi" aria-hidden="true"><use href="#hi-arrow"/></svg></a><!--/F:signup-->
 
       <!-- Fun fact lives below the home feed — a nice-to-have closer, not
            the opening act. Dark panel, kicker, and JS refs unchanged. -->
@@ -341,10 +347,10 @@
 
     <!-- ── FEED ───────────────────────────────────────────── -->
     <section class="page" id="page-feed" hidden>
-      <a class="newsletter-banner" href="https://join.paramedicpapers.com">
+      <!--F:signup--><a class="newsletter-banner" href="https://join.paramedicpapers.com">
         <span><b>The PD brief</b> — these papers summarised by email every week on a day you choose, with lessons and topics worth a deeper look.</span>
         <span class="newsletter-cta">Sign up <svg class="hi" aria-hidden="true"><use href="#hi-arrow"/></svg></span>
-      </a>
+      </a><!--/F:signup-->
       <!-- Moved into the masthead by js/app.js at the desktop breakpoint. -->
       <div class="search-wrap">
         <svg class="hi search-ico" aria-hidden="true"><use href="#hi-search"/></svg>
@@ -368,7 +374,7 @@
       <p class="feed-browse"><a href="/topics/">Browse papers by topic</a><span aria-hidden="true"> · </span><a href="/daily/">All daily scans</a></p>
     </section>
 
-    <!-- ── WEEKLY ─────────────────────────────────────────── -->
+<!--F:pd-->    <!-- ── WEEKLY ─────────────────────────────────────────── -->
     <section class="page" id="page-weekly" hidden>
       <!-- Today's prompt: one card a day on a 3-day cycle (js/app.js renderPdPrompt). -->
       <article class="panel pd-prompt" id="pd-prompt" hidden></article>
@@ -404,9 +410,9 @@
     <!-- ── PD BRIEF (sub-view of Weekly, #brief) ───────────── -->
     <section class="page" id="page-brief" hidden>
       <div id="brief-body"><p class="empty">Loading the PD brief…</p></div>
-    </section>
+    </section><!--/F:pd-->
 
-    <!-- ── PODCAST ────────────────────────────────────────── -->
+<!--F:podcast-->    <!-- ── PODCAST ────────────────────────────────────────── -->
     <section class="page" id="page-podcast" hidden>
       <!-- Latest episode first (js/app.js renderPodcastStrip fills it). -->
       <article class="panel ep-latest" id="ep-latest" hidden>
@@ -458,7 +464,7 @@
     <!-- ── PODCASTS FOR CPD (sub-view of Podcast, #podcasts / #podcasts=<id>; js/podcasts.js) ── -->
     <section class="page" id="page-podcasts" hidden>
       <div id="podcasts-body"></div>
-    </section>
+    </section><!--/F:podcast-->
 
     <!-- ── SAVED ──────────────────────────────────────────── -->
     <section class="page" id="page-saved" hidden>
@@ -470,16 +476,16 @@
       <div class="empty-state" id="saved-empty" hidden>
         <svg class="hi empty-ico" aria-hidden="true"><use href="#hi-saved"/></svg>
         <h2>Nothing saved yet</h2>
-        <p>Tap Save on any paper to keep it here for your next shift.</p>
+        <p><!--T:saved_empty-->Tap Save on any paper to keep it here for your next shift.<!--/T--></p>
       </div>
     </section>
 
-    <!-- ── PD QUIZ (sub-view of Weekly, #quiz / #quiz=<id>; js/cpd.js) ── -->
+<!--F:pd-->    <!-- ── PD QUIZ (sub-view of Weekly, #quiz / #quiz=<id>; js/cpd.js) ── -->
     <section class="page" id="page-quiz" hidden>
       <div id="quiz-body"></div>
-    </section>
+    </section><!--/F:pd-->
 
-    <!-- ── CPD (js/cpd.js) ──────────────────────────────────── -->
+<!--F:cpd-->    <!-- ── CPD (js/cpd.js) ──────────────────────────────────── -->
     <section class="page" id="page-cpd" hidden>
       <div id="cpd-body"></div>
     </section>
@@ -487,27 +493,27 @@
     <!-- ── ACCOUNT (js/cpd.js) ──────────────────────────────── -->
     <section class="page" id="page-account" hidden>
       <div id="account-body"></div>
-    </section>
+    </section><!--/F:cpd-->
 
     <!-- Site footer, under every view. Its links are also what lets search
          engines reach the static pages from the dashboard. -->
     <footer class="site-foot">
-      <p class="site-tagline">Paramedic Papers: daily plain-English summaries of new paramedic and prehospital research, with Australian practice context.</p>
+      <p class="site-tagline"><!--T:tagline-->Paramedic Papers: daily plain-English summaries of new paramedic and prehospital research, with Australian practice context.<!--/T--></p>
       <nav class="site-foot-links" aria-label="Site">
         <a href="/topics/">Papers by topic</a>
         <a href="/daily/">Daily scans</a>
-        <a href="/episodes/">Podcast episodes</a>
+        <!--F:podcast--><a href="/episodes/">Podcast episodes</a><!--/F:podcast-->
         <a href="/about.html">About</a>
-        <a href="/support.html" aria-haspopup="dialog">Support</a>
+        <!--F:support--><a href="/support.html" aria-haspopup="dialog">Support</a><!--/F:support-->
         <a href="/privacy.html">Privacy</a>
-        <a href="/feed.xml">Podcast RSS</a>
-        <a href="https://www.instagram.com/paramedicpapers/" rel="noopener">Instagram</a>
+        <!--F:podcast--><a href="/feed.xml">Podcast RSS</a><!--/F:podcast-->
+        <!--F:instagram--><a href="https://www.instagram.com/paramedicpapers/" rel="noopener">Instagram</a><!--/F:instagram-->
       </nav>
     </footer>
 
   </main>
 
-  <!-- Now-playing bar. Shown once an episode has been started; sits above
+<!--F:podcast-->  <!-- Now-playing bar. Shown once an episode has been started; sits above
        the tab bar on mobile and along the bottom of the content column on
        desktop. -->
   <div class="player" id="player" hidden>
@@ -524,16 +530,16 @@
     <button class="player-btn" id="player-back" type="button" aria-label="Back 15 seconds"><svg class="hi" aria-hidden="true"><use href="#hi-back15"/></svg></button>
     <button class="player-btn" id="player-fwd" type="button" aria-label="Forward 30 seconds"><svg class="hi" aria-hidden="true"><use href="#hi-fwd30"/></svg></button>
     <button class="player-btn player-rate" id="player-rate" type="button" aria-label="Playback speed">1×</button>
-  </div>
+  </div><!--/F:podcast-->
 
   </div>
 
   <nav class="tabbar" aria-label="Primary">
-    <button class="tab" data-tab="home" type="button" aria-current="page"><svg class="hi ico" aria-hidden="true"><use href="#hi-home"/></svg>Today</button>
+<!--NAV:PHONE-->    <button class="tab" data-tab="home" type="button" aria-current="page"><svg class="hi ico" aria-hidden="true"><use href="#hi-home"/></svg>Today</button>
     <button class="tab" data-tab="feed" type="button"><svg class="hi ico" aria-hidden="true"><use href="#hi-feed"/></svg>Papers</button>
     <button class="tab" data-tab="weekly" type="button"><svg class="hi ico" aria-hidden="true"><use href="#hi-weekly"/></svg>PD</button>
     <button class="tab" data-tab="podcast" type="button"><svg class="hi ico" aria-hidden="true"><use href="#hi-podcast"/></svg>Podcast</button>
-    <button class="tab" data-tab="saved" type="button"><svg class="hi ico" aria-hidden="true"><use href="#hi-saved"/></svg>Saved</button>
+    <button class="tab" data-tab="saved" type="button"><svg class="hi ico" aria-hidden="true"><use href="#hi-saved"/></svg>Saved</button><!--/NAV:PHONE-->
   </nav>
 
   <!-- About popup: the Home intro's "How it works" opens this instead of
@@ -542,10 +548,10 @@
   <dialog class="about-modal" id="about-modal" closedby="any" aria-labelledby="about-modal-title">
     <div class="about-modal-in">
       <div class="about-modal-head">
-        <h2 id="about-modal-title">How Paramedic Papers works</h2>
+        <h2 id="about-modal-title"><!--T:about_title-->How Paramedic Papers works<!--/T--></h2>
         <button class="about-modal-close" id="about-modal-close" type="button" aria-label="Close" autofocus><svg class="hi" aria-hidden="true"><use href="#hi-x"/></svg></button>
       </div>
-      <p class="about-modal-lead">A free, daily scan of new paramedic and prehospital research, summarised in plain English for working clinicians, with notes on how each paper fits Australian practice.</p>
+<!--H:about_body-->      <p class="about-modal-lead">A free, daily scan of new paramedic and prehospital research, summarised in plain English for working clinicians, with notes on how each paper fits Australian practice.</p>
       <h3>How papers are found and summarised</h3>
       <ul>
         <li>Each morning, newly published papers in prehospital, emergency and resuscitation journals are found through Crossref and PubMed.</li>
@@ -559,7 +565,7 @@
       <h3>Who runs it</h3>
       <p>Paramedic Papers is an independent project run by Oscar Purtell, an Australian paramedic. There’s no advertising and no sponsorship, and nothing on the site is paid placement. It’s funded by Oscar and by <a href="/support.html">voluntary contributions</a> from readers.</p>
       <h3>Corrections and feedback</h3>
-      <p>Spotted an error in a summary? Email <a href="mailto:newsletter@paramedicpapers.com">newsletter@paramedicpapers.com</a> with a link to the paper and it will be fixed.</p>
+      <p>Spotted an error in a summary? Email <a href="mailto:newsletter@paramedicpapers.com">newsletter@paramedicpapers.com</a> with a link to the paper and it will be fixed.</p><!--/H-->
       <div class="about-modal-btns">
         <button class="btn btn-primary" type="button" data-about-close>Back to today’s papers</button>
         <a class="btn" href="/about.html">Full about page</a>
@@ -567,7 +573,7 @@
     </div>
   </dialog>
 
-  <!-- Support popup: every "Support" link in the app opens this instead of
+<!--F:support-->  <!-- Support popup: every "Support" link in the app opens this instead of
        leaving it (js/app.js bindSupportModal). Condensed from support.html;
        keep the two in step. Without JS, or on ctrl/cmd-click, the links
        still go to support.html. -->
@@ -606,9 +612,9 @@
         <a class="btn" href="/support.html" data-support-page>Full support page</a>
       </div>
     </div>
-  </dialog>
+  </dialog><!--/F:support-->
 
-  <!-- PD brief sign-up popup: the Home intro's "Get the PD brief" shows
+<!--F:signup-->  <!-- PD brief sign-up popup: the Home intro's "Get the PD brief" shows
        join.paramedicpapers.com in a frame so the reader stays on Home
        (js/app.js bindJoinModal). The frame loads on first open. -->
   <dialog class="about-modal join-modal" id="join-modal" closedby="any" aria-labelledby="join-modal-title">
@@ -618,7 +624,7 @@
       <button class="about-modal-close" id="join-modal-close" type="button" aria-label="Close" autofocus><svg class="hi" aria-hidden="true"><use href="#hi-x"/></svg></button>
     </div>
     <iframe class="join-modal-frame" id="join-modal-frame" title="PD brief sign-up form"></iframe>
-  </dialog>
+  </dialog><!--/F:signup-->
 
   <!-- The "More" menu and the CPD forms share one native modal sheet
        (js/cpd.js openSheet). Tap outside, Esc or back closes it softly:
@@ -634,7 +640,7 @@
   <noscript>
     <div class="noscript-msg">
       <p>The dashboard needs JavaScript. Every paper is also on its own page:</p>
-      <p><a href="/topics/">Papers by topic</a> · <a href="/daily/">Daily scans</a> · <a href="/episodes/">Podcast episodes</a> · <a href="/about.html">About</a></p>
+      <p><a href="/topics/">Papers by topic</a> · <a href="/daily/">Daily scans</a> · <!--F:podcast--><a href="/episodes/">Podcast episodes</a> · <!--/F:podcast--><a href="/about.html">About</a></p>
     </div>
   </noscript>
 
@@ -642,7 +648,7 @@
        window.PP); all three start from DOMContentLoaded as before. -->
   <script defer src="js/safe-html.js?v=1"></script>
   <script defer src="js/app.js?v=53"></script>
-  <script defer src="js/cpd.js?v=26"></script>
-  <script defer src="js/podcasts.js?v=5"></script>
+  <!--F:cpd--><script defer src="js/cpd.js?v=26"></script><!--/F:cpd-->
+  <!--F:podcast--><script defer src="js/podcasts.js?v=5"></script><!--/F:podcast-->
 </body>
 </html>

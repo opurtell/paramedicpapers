@@ -72,7 +72,7 @@
 
   /* Hooks js/cpd.js fills in; app.js calls them if present. */
   var hooks = {
-    openMenu: null, kicker: null, onShow: null, onRender: [], paperAct: null, logPaper: null,
+    openMenu: null, menuItems: null, kicker: null, onShow: null, onRender: [], paperAct: null, logPaper: null,
     /* Other podcasts for CPD (phase 5): js/podcasts.js browses, js/cpd.js logs. */
     podcastsKicker: null, logEpisode: null, episodeAct: null, podcastLogged: null, podcastStats: null, openAdd: null,
     /* Saved papers that follow an account (cpd/plan phase 6): js/cpd.js syncs. */
@@ -102,6 +102,10 @@
     canInstall: function () { return canInstall(); },
     install: function (btn) { return runInstall(btn); }
   };
+
+  /* The Journal Club sites' CPD script (until it merges with js/cpd.js)
+     looks for the same surface under window.JC. */
+  window.JC = window.PP;
 
   document.addEventListener('DOMContentLoaded', init);
 
@@ -318,15 +322,18 @@
      rather than in the HTML so the site keeps a Saved tab if cpd.js
      fails to load. */
   function enableMoreTab() {
+    if (on('cpd')) document.querySelectorAll('[data-cpd]').forEach(function (el) { el.hidden = false; });
+    /* A site whose tab bar already ends in More (built by tools/siteapp.py) keeps its Saved tab. */
+    if (document.querySelector('.tabbar [data-tab="more"]')) return;
     var tab = document.querySelector('.tabbar [data-tab="saved"]');
     tab.setAttribute('data-tab', 'more');
     tab.setAttribute('aria-haspopup', 'dialog');
     setHTML(tab, ico('menu', 'ico') + 'More');
-    if (on('cpd')) document.querySelectorAll('[data-cpd]').forEach(function (el) { el.hidden = false; });
   }
 
-  /* The More menu for a site without js/cpd.js (which draws its own, with
-     CPD and Account rows, through hooks.openMenu). Same sheet and rows. */
+  /* The More menu for a site whose CPD script doesn't draw one (js/cpd.js
+     draws its own through hooks.openMenu). Rows a CPD script adds come
+     from hooks.menuItems. Same sheet and row markup as js/cpd.js. */
   function menuRow(attrs, icon, title, sub, current) {
     var tag = attrs.href ? 'a' : 'button';
     return '<' + tag + ' class="menu-item"' + (attrs.href ? ' href="' + esc(attrs.href) + '"' : ' type="button"') +
@@ -340,12 +347,14 @@
   function openMenu() {
     var el = $('sheet');
     var saved = savedPapers().length;
-    var rows = [
+    var rows = (hooks.menuItems ? hooks.menuItems() : []).map(function (r) {
+      return menuRow({ go: r.tab, href: r.href }, r.icon, r.title, r.sub, state.tab === r.tab);
+    }).concat([
       menuRow({ go: 'saved' }, 'saved', 'Saved', saved ? saved + ' paper' + (saved === 1 ? '' : 's') : 'Papers you keep for later', state.tab === 'saved'),
       menuRow({ href: '/topics/' }, 'feed', 'Papers by topic', 'Every paper, grouped by area of practice'),
       menuRow({ href: '/daily/' }, 'calendar', 'Daily scans', 'Each morning\u2019s papers, day by day'),
       menuRow({ about: 1 }, 'info', 'About', 'How papers are found and summarised')
-    ];
+    ]);
     if (canInstall()) rows.push(menuRow({ install: 1 }, 'download', 'Install app', 'Open it from your home screen, like any app'));
     setHTML(el, '<div class="sheet-grip" aria-hidden="true"></div>' +
       '<h2 class="sr-only" id="sheet-title">More</h2>' +
@@ -365,8 +374,10 @@
   }
   function bindMenu() {
     var el = $('sheet');
-    if (!el || on('cpd')) return;  /* js/cpd.js owns the sheet */
-    el.addEventListener('click', function (e) { if (e.target === el) el.close(); });
+    if (!el) return;
+    /* A tap on the backdrop closes it (closedby="any" does this natively
+       where supported). js/cpd.js handles its own sheets. */
+    el.addEventListener('click', function (e) { if (e.target === el && !hooks.openMenu) el.close(); });
   }
 
   /* Shareable paper links: #paper=<encoded id> opens the feed with that
@@ -2171,6 +2182,17 @@
      On ctrl/cmd-click the links work as normal pages. */
   function bindAboutModal() {
     bindPopup(['home-intro-about'], 'about-modal', 'about-modal-close');
+    /* Other About links that should open the popup too (sidebar, footer on
+       sites built by tools/siteapp.py). Ctrl/cmd-click opens the page. */
+    var about = $('about-modal');
+    if (about) document.querySelectorAll('a[data-about]').forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button > 0) return;
+        e.preventDefault();
+        if (!about.open) about.showModal();
+        about.scrollTop = 0;
+      });
+    });
     /* The PD tab's sign-up line opens the same popup. */
     bindPopup(['home-intro-join', 'pd-join', 'support-join'], 'join-modal', 'join-modal-close', function () {
       /* The sign-up page can't see this app's theme toggle, so pass it
