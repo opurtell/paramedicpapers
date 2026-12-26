@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <podcast:guid>09fa3693-e2ac-527c-9d1c-f68df149b888</podcast:guid>
     <item>
+      <title>Nurse-led DV clinic linked to less ambulance use · 27 Dec</title>
+      <link>https://paramedicpapers.com/episodes/2026-12-27/</link>
+      <description>2 papers: Nurse-led DV clinic linked to less ambulance use; Three models for Swiss paramedic degrees</description>
+      <content:encoded><![CDATA[<p>2 papers: Nurse-led DV clinic linked to less ambulance use; Three models for Swiss paramedic degrees</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1111/jan.70873">Nurse-led DV clinic linked to less ambulance use <em>(Journal of Advanced Nursing)</em></a></li><li><a href="https://doi.org/10.1177/27536386261519392">Three models for Swiss paramedic degrees <em>(Paramedicine)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-12-27/">Show notes and transcript</a></p>]]></content:encoded>
+      <pubDate>Sun, 27 Dec 2026 05:32:15 +1100</pubDate>
+      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-12-27.mp3</guid>
+      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-12-27.mp3" length="654092" type="audio/mpeg"/>
+      <itunes:duration>163</itunes:duration>
+      <itunes:summary>2 papers: Nurse-led DV clinic linked to less ambulance use; Three models for Swiss paramedic degrees</itunes:summary>
+      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-12-27.txt" type="text/plain" language="en-au"/>
+    </item>
+    <item>
       <title>Paediatric trauma analgesia safe, evidence base thin · 26 Dec</title>
       <link>https://paramedicpapers.com/episodes/2026-12-26/</link>
       <description>4 papers: Paediatric trauma analgesia safe, evidence base thin; 24-hour lactate burden flags OHCA mortality; Paediatric chest size diverges from CPR depth targets; UK defibrillator coverage lowest in deprived areas</description>
@@ -429,20 +443,6 @@
       <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-28.txt" type="text/plain" language="en-au"/>
-    </item>
-    <item>
-      <title>Warming prehospital whole blood: no coagulopathy difference · 27 Nov</title>
-      <link>https://paramedicpapers.com/episodes/2026-11-27/</link>
-      <description>4 papers: warming prehospital whole blood; Ten Second Triage review; PTSD in first-year paramedics; trauma access and deprivation in England</description>
-      <content:encoded><![CDATA[<p>4 papers: warming prehospital whole blood; Ten Second Triage review; PTSD in first-year paramedics; trauma access and deprivation in England</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1016/j.ajem.2026.11.030">Warming prehospital whole blood: no coagulopathy difference <em>(The American Journal of Emergency Medicine)</em></a></li><li><a href="https://doi.org/10.1111/1742-6723.70402">Ten Second Triage review: fast, promising, unproven <em>(Emergency Medicine Australasia)</em></a></li><li><a href="https://doi.org/10.1093/occmed/kqag134">PTSD symptoms climb in the first year on road <em>(Occupational Medicine)</em></a></li><li><a href="https://doi.org/10.1007/s00068-026-03400-4">Deprived areas wait longest for major trauma access <em>(European Journal of Trauma and Emergency Surgery)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-11-27/">Show notes and transcript</a></p>]]></content:encoded>
-      <pubDate>Fri, 27 Nov 2026 05:33:12 +1100</pubDate>
-      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-11-27.mp3</guid>
-      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-11-27.mp3" length="1351628" type="audio/mpeg"/>
-      <itunes:duration>337</itunes:duration>
-      <itunes:summary>4 papers: warming prehospital whole blood; Ten Second Triage review; PTSD in first-year paramedics; trauma access and deprivation in England</itunes:summary>
-      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-11-27.txt" type="text/plain" language="en-au"/>
     </item>
   </channel>
 </rss>
