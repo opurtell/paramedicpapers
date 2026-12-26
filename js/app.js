@@ -1,6 +1,13 @@
 /* ============================================================
    Paramedic Papers — app logic (mobile news-app redesign)
    Reads the same data/papers.json schema as the previous build.
+
+   One front end for every site (Dec 2026): the Journal Club sites
+   (physio., nursing.journalclub.au, ...) run this same file. Their
+   build adds <script type="application/json" id="site-config"> with
+   the site's settings; without it this is paramedicpapers.com with
+   every feature on. Feature parts check on('podcast') etc., and every
+   view or panel the page leaves out is skipped.
    ============================================================ */
 
 (function () {
@@ -8,6 +15,21 @@
 
   /* All markup goes in through js/safe-html.js (Trusted Types policy). */
   var setHTML = window.ppSetHTML;
+
+  var SITE = (function () {
+    var pp = {
+      name: 'Paramedic Papers', scan_due: '~5:30 am',
+      features: { pd: true, podcast: true, support: true, signup: true, posts: true, offline: true, cpd: true }
+    };
+    var el = document.getElementById('site-config');
+    if (!el) return pp;
+    try {
+      var s = JSON.parse(el.textContent);
+      s.features = s.features || {};
+      return s;
+    } catch (e) { return pp; }
+  })();
+  function on(feature) { return !!SITE.features[feature]; }
 
   var SAVED_KEY = 'pp:saved';
   var POS_KEY = 'pp:pos';    /* episode date -> seconds listened */
@@ -86,36 +108,37 @@
   async function init() {
     enableMoreTab();
     openMoreFromHash();
-    showSignupResult();
-    countVisit();
+    if (on('signup')) showSignupResult();
+    if (on('support')) countVisit();
     renderIntro();
     bindSkipLink();
     lightDismissFallback();
-    bindSupportModal();
+    if (on('support')) bindSupportModal();
     bindFoldSync();
     bindTabs();
     bindHome();
     bindFeed();
-    bindPodcast();
+    if (on('podcast')) bindPodcast();
     bindSaved();
+    bindMenu();
     $('btn-refresh').addEventListener('click', refresh);
     bindTheme();
     bindInstall();
     $('btn-back').addEventListener('click', function () { setTab(PARENT[state.tab] || 'home'); });
     window.addEventListener('hashchange', function () {
       if (paperFromHash()) { openPaperLink(); return; }
-      if (postFromHash()) { openPostLink(); return; }
-      if (episodeFromHash()) { openEpisodeLink(); return; }
+      if (on('posts') && postFromHash()) { openPostLink(); return; }
+      if (on('podcast') && episodeFromHash()) { openEpisodeLink(); return; }
       setTab(tabFromHash(), true);
     });
     DESKTOP.addEventListener('change', syncLayout);
     syncLayout();
-    registerOffline();
+    if (on('offline')) registerOffline();
 
     /* Episodes and the PD brief don't depend on papers.json, so ask for all
        three at once rather than one after another. */
-    var episodesReq = loadEpisodes();
-    var briefReq = loadBrief();
+    var episodesReq = on('podcast') ? loadEpisodes() : Promise.reject(new Error('no podcast on this site'));
+    var briefReq = on('pd') ? loadBrief() : Promise.reject(new Error('no PD brief on this site'));
     episodesReq.catch(function () {});  /* handled below; no unhandled-rejection noise */
     briefReq.catch(function () {});
 
@@ -123,7 +146,7 @@
       state.data = await loadData(false);
     } catch (err) {
       console.error(err);
-      $('podcast-strip').hidden = true;
+      if ($('podcast-strip')) $('podcast-strip').hidden = true;
       setHTML($('feed-list'), '<p class="empty">' + (navigator.onLine === false
         ? 'You\u2019re offline and no papers are saved on this device yet. Open the site once with signal and they\u2019ll be kept for next time.'
         : 'Unable to load research data. Please try again later.') + '</p>');
@@ -133,7 +156,7 @@
     /* Opening on Today (the usual case): draw what's on screen, let the
        browser paint, then draw the other tabs (break-up-long-tasks). Any
        other starting view is drawn in one go so it never flashes Today. */
-    if (tabFromHash() === 'home' && !paperFromHash() && !postFromHash()) {
+    if (tabFromHash() === 'home' && !paperFromHash() && !(on('posts') && postFromHash())) {
       renderFirstView();
       await yieldToMain();
       renderOtherViews();
@@ -143,7 +166,7 @@
     renderOffline();
     if (savedPapers().length < Object.keys(state.saved).length) withArchive();
     if (paperFromHash()) openPaperLink();
-    else if (postFromHash()) openPostLink();
+    else if (on('posts') && postFromHash()) openPostLink();
     else setTab(tabFromHash(), true);
 
     /* Podcast episodes are independent of papers.json — a missing or failed
@@ -156,7 +179,7 @@
       renderPaperLists();
       if (episodeFromHash()) openEpisodeLink();
     }).catch(function (err) {
-      console.warn('No podcast episodes:', err && err.message);
+      if (on('podcast')) console.warn('No podcast episodes:', err && err.message);
       state.episodesLoaded = true;
       renderPodcastStrip();  /* hides the strip */
     });
@@ -166,7 +189,7 @@
       state.brief = b;
       renderBrief();
     }).catch(function (err) {
-      console.warn('No PD brief:', err && err.message);
+      if (on('pd')) console.warn('No PD brief:', err && err.message);
       renderBrief();
     }).then(renderPdPrompt);
   }
@@ -259,14 +282,14 @@
       renderAll();
       renderOffline();
       if (hadArchive) withArchive();
-      loadEpisodes().then(function (eps) {
+      if (on('podcast')) loadEpisodes().then(function (eps) {
         state.episodes = eps;
         state.episodesLoaded = true;
         renderPodcastStrip();
         renderEpisodes();
         renderPaperLists();
       }).catch(function () {});
-      loadBrief().then(function (b) { state.brief = b; renderBrief(); }).catch(function () {});
+      if (on('pd')) loadBrief().then(function (b) { state.brief = b; renderBrief(); }).catch(function () {});
     } catch (err) {
       console.error('Refresh failed:', err);
     } finally {
@@ -283,8 +306,9 @@
   /* Views reached from the mobile "More" menu. While one shows, the More
      tab is highlighted; they're top-level, so no back button. */
   var MENU = { saved: 1, cpd: 1, account: 1 };
-  var VIEWS = TABS.concat(Object.keys(PARENT), ['cpd', 'account']);
-  var TITLES = { home: 'Paramedic Papers', feed: 'Papers', weekly: 'PD', podcast: 'Podcast', saved: 'Saved', brief: 'PD brief', quiz: 'PD quiz', podcasts: 'Podcasts for CPD', cpd: 'CPD', account: 'Account' };
+  var VIEWS = TABS.concat(Object.keys(PARENT), ['cpd', 'account'])
+    .filter(function (t) { return !!$('page-' + t); });
+  var TITLES = { home: SITE.name, feed: 'Papers', weekly: 'PD', podcast: 'Podcast', saved: 'Saved', brief: 'PD brief', quiz: 'PD quiz', podcasts: 'Podcasts for CPD', cpd: 'CPD', account: 'Account' };
   /* On desktop the sidebar carries the wordmark, so the content header
      names the view instead of the app. */
   var TITLES_WIDE = { home: 'Today', feed: 'Papers', weekly: 'PD', podcast: 'Podcast', saved: 'Saved papers', brief: 'PD brief', quiz: 'PD quiz', podcasts: 'Podcasts for CPD', cpd: 'CPD tracker', account: 'Account' };
@@ -298,7 +322,51 @@
     tab.setAttribute('data-tab', 'more');
     tab.setAttribute('aria-haspopup', 'dialog');
     setHTML(tab, ico('menu', 'ico') + 'More');
-    document.querySelectorAll('[data-cpd]').forEach(function (el) { el.hidden = false; });
+    if (on('cpd')) document.querySelectorAll('[data-cpd]').forEach(function (el) { el.hidden = false; });
+  }
+
+  /* The More menu for a site without js/cpd.js (which draws its own, with
+     CPD and Account rows, through hooks.openMenu). Same sheet and rows. */
+  function menuRow(attrs, icon, title, sub, current) {
+    var tag = attrs.href ? 'a' : 'button';
+    return '<' + tag + ' class="menu-item"' + (attrs.href ? ' href="' + esc(attrs.href) + '"' : ' type="button"') +
+      (attrs.go ? ' data-go="' + esc(attrs.go) + '"' : '') + (attrs.about ? ' data-about' : '') +
+      (attrs.install ? ' data-install' : '') + (current ? ' aria-current="page"' : '') + '>' +
+      '<span class="menu-ico">' + ico(icon) + '</span>' +
+      '<span class="menu-text"><span class="menu-title">' + esc(title) + '</span>' +
+      (sub ? '<span class="menu-sub">' + esc(sub) + '</span>' : '') + '</span>' +
+      (attrs.install ? '' : ico('chev-right', 'menu-chev')) + '</' + tag + '>';
+  }
+  function openMenu() {
+    var el = $('sheet');
+    var saved = savedPapers().length;
+    var rows = [
+      menuRow({ go: 'saved' }, 'saved', 'Saved', saved ? saved + ' paper' + (saved === 1 ? '' : 's') : 'Papers you keep for later', state.tab === 'saved'),
+      menuRow({ href: '/topics/' }, 'feed', 'Papers by topic', 'Every paper, grouped by area of practice'),
+      menuRow({ href: '/daily/' }, 'calendar', 'Daily scans', 'Each morning\u2019s papers, day by day'),
+      menuRow({ about: 1 }, 'info', 'About', 'How papers are found and summarised')
+    ];
+    if (canInstall()) rows.push(menuRow({ install: 1 }, 'download', 'Install app', 'Open it from your home screen, like any app'));
+    setHTML(el, '<div class="sheet-grip" aria-hidden="true"></div>' +
+      '<h2 class="sr-only" id="sheet-title">More</h2>' +
+      '<nav class="menu-list" aria-label="More">' + rows.join('') + '</nav>' +
+      '<a class="menu-foot" href="/privacy.html">Privacy</a>');
+    el.className = 'sheet sheet-menu';
+    if (!el.open) el.showModal();
+    el.scrollTop = 0;
+    el.querySelectorAll('[data-go]').forEach(function (b) {
+      b.addEventListener('click', function () { el.close(); setTab(b.getAttribute('data-go')); });
+    });
+    el.querySelectorAll('[data-about]').forEach(function (b) {
+      b.addEventListener('click', function () { el.close(); var d = $('about-modal'); if (d && !d.open) d.showModal(); });
+    });
+    var inst = el.querySelector('[data-install]');
+    if (inst) inst.addEventListener('click', function () { runInstall(inst); el.close(); });
+  }
+  function bindMenu() {
+    var el = $('sheet');
+    if (!el || on('cpd')) return;  /* js/cpd.js owns the sheet */
+    el.addEventListener('click', function (e) { if (e.target === el) el.close(); });
   }
 
   /* Shareable paper links: #paper=<encoded id> opens the feed with that
@@ -460,8 +528,10 @@
   function setTab(tab, silent) {
     if (tab === 'more') {
       if (hooks.openMenu) { hooks.openMenu(); return; }
+      if ($('sheet')) { openMenu(); return; }  /* site without cpd.js */
       tab = 'saved';  /* cpd.js didn't load: More falls back to Saved */
     }
+    if (VIEWS.indexOf(tab) === -1) tab = 'home';
     state.tab = tab;
     VIEWS.forEach(function (t) { $('page-' + t).hidden = (t !== tab); });
     var navTab = PARENT[tab] || tab;
@@ -497,7 +567,8 @@
       row.appendChild(search);
     } else {
       // Below the newsletter banner, which stays first on the feed page.
-      feed.insertBefore(search, feed.querySelector('.newsletter-banner').nextSibling);
+      var banner = feed.querySelector('.newsletter-banner');
+      feed.insertBefore(search, banner ? banner.nextSibling : feed.firstChild);
       row.appendChild(acts);
     }
     applyPanelDefaults();
@@ -514,12 +585,14 @@
     [['daily-tldr-toggle', 'daily-tldr-body'],
      ['weekly-tldr-toggle-home', 'weekly-tldr-body-home']].forEach(function (pair) {
       var btn = $(pair[0]), body = $(pair[1]);
+      if (!btn || !body) return;
       fold(body, !wide);
       setHTML(btn, ico(wide ? 'minus' : 'plus'));
       btn.setAttribute('aria-expanded', String(wide));
     });
 
     var factBody = $('fun-fact-body'), factToggle = $('fun-fact-toggle');
+    if (!factBody) return;
     var hasMore = !!factBody.textContent;
     if (hasMore) fold(factBody, !wide); else factBody.hidden = true;
     factToggle.hidden = !hasMore || wide;
@@ -628,6 +701,7 @@
      with each dashboard push. Fall back to client-side day-of-year rotation
      for older cached data that lacks the field. */
   function renderFunFact() {
+    if (!$('fun-fact-panel')) return;
     var facts = state.data.funFacts || [];
     if (!facts.length && !state.data.funFact) { $('fun-fact-panel').hidden = true; return; }
     var fact;
@@ -809,7 +883,7 @@
     var scanned = isToday(t.date) || isToday(state.data.lastUpdatedDate);
     var found = papers.length + ' found ' + (isYesterday(day.date) ? 'yesterday, ' : '') + dayLabel(day.date);
     var status = scanned ? "today's scan found none new"
-      : sydneyHour() < 7 ? "today's scan due ~5:30 am" : "today's scan hasn't run yet";
+      : sydneyHour() < 7 ? "today's scan due " + (SITE.scan_due || 'soon') : "today's scan hasn't run yet";
     $('today-count').textContent = found + ' · ' + status;
     renderTodayList(papers);
   }
@@ -1013,6 +1087,7 @@
   var LESSONS_SHOWN = 3;  /* on the PD tab; the rest sit behind "Show all" */
 
   function renderBrief() {
+    if (!$('brief-card')) return;
     var b = state.brief;
     $('brief-card').hidden = !b;
     if (state.tab === 'brief') renderKicker();
@@ -1193,6 +1268,7 @@
   }
 
   function renderPdPrompt() {
+    if (!$('pd-prompt')) return;
     var today = canberraISO(new Date());
     var n = dayNumber(today) - dayNumber(PROMPT_START);
     var cycle = ((n % 3) + 3) % 3, round = Math.floor(n / 3);
@@ -1297,6 +1373,7 @@
   }
 
   function renderWeeklyPicks() {
+    if (!$('weekly-picks')) return;
     var w = state.data.weeklyTldr || {};
     var picks = w.topPicks || state.data.featuredPapers || [];
     $('weekly-pick-week').textContent = pickWeekLabel(w.dateRange);
@@ -1759,13 +1836,13 @@
     if (hasWebInstall) {
       job = navigator.install().then(function () {
         hasWebInstall = false;
-        announce('Paramedic Papers is installed. Open it from your home screen or apps.');
+        announce(SITE.name + ' is installed. Open it from your home screen or apps.');
       });
     } else if (installPrompt) {
       var ev = installPrompt;
       installPrompt = null;   /* single use */
       job = ev.prompt().then(function () { return ev.userChoice; }).then(function (c) {
-        announce(c && c.outcome === 'accepted' ? 'Paramedic Papers is installed. Open it from your home screen or apps.' : 'Install cancelled.');
+        announce(c && c.outcome === 'accepted' ? SITE.name + ' is installed. Open it from your home screen or apps.' : 'Install cancelled.');
       });
     } else {
       job = Promise.resolve();
