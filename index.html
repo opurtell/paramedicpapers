@@ -114,7 +114,8 @@
   <!-- One front end for every site (Dec 2026): the Journal Club sites are
        built from THIS file (tools/siteapp.py). It holds marker comments
        that change nothing here: an F:name pair wraps a part a site without
-       feature "name" drops; T:key and H:key pairs hold wording each site
+       feature "name" drops; an IFNOT:name comment holds markup only a site
+       WITHOUT that feature shows; T:key and H:key pairs hold wording each site
        replaces; NAV:SIDE and NAV:PHONE wrap the tabs each site rebuilds.
        Keep every pair balanced (python3 tools/siteapp.py --check). -->
   <a class="skip-link" href="#main">Skip to content</a>
@@ -243,7 +244,7 @@
         <h2 class="home-intro-head" id="home-intro-head"><!--T:intro_head-->New prehospital research, summarised every morning for Australian paramedics.<!--/T--></h2>
         <p class="home-intro-text"><!--T:intro_text-->Read it here, listen to the short daily podcast, or get the PD brief by email every week on a day you choose. Free and independent.<!--/T--></p>
         <div class="home-intro-btns">
-          <!--F:signup--><a class="btn btn-primary" href="https://join.paramedicpapers.com" id="home-intro-join" aria-haspopup="dialog">Get the PD brief</a><!--/F:signup-->
+          <!--F:signup--><a class="btn btn-primary" href="https://join.paramedicpapers.com" id="home-intro-join" aria-haspopup="dialog">Get the PD brief</a><!--/F:signup--><!--IFNOT:signup:<button class="btn btn-primary" id="home-intro-feed" type="button">Browse the papers</button>:IFNOT-->
           <a class="btn" href="/about.html" id="home-intro-about" aria-haspopup="dialog">How it works</a>
         </div>
       </aside>

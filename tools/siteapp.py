@@ -8,6 +8,8 @@ paramedicpapers.com:
   <!--F:name--> ... <!--/F:name-->   dropped on a site without features.name
   <!--T:key--> ... <!--/T-->         text, replaced by the site's value
   <!--H:key--> ... <!--/H-->         HTML, replaced by the site's value
+  <!--IFNOT:name:<markup>:IFNOT-->   markup shown only on a site WITHOUT
+                                     features.name (a comment here)
   <!--NAV:SIDE--> / <!--NAV:PHONE-->  sidebar and tab-bar buttons, rebuilt
                                      from the site's tabs (siteframe.tabs)
 
@@ -37,6 +39,7 @@ PILLS = {
     "saved": '<span class="nav-pill nav-pill-warm" id="nav-count-saved" hidden></span>',
     "cpd": '<span class="nav-pill" id="nav-cpd-hours" hidden></span>',
 }
+IFNOT_RE = re.compile(r"<!--IFNOT:(\w+):(.*?):IFNOT-->", re.S)
 F_RE = re.compile(r"<!--F:(\w+)-->(.*?)<!--/F:\1-->", re.S)
 T_RE = re.compile(r"<!--T:(\w+)-->(.*?)<!--/T-->", re.S)
 H_RE = re.compile(r"<!--H:(\w+)-->(.*?)<!--/H-->", re.S)
@@ -77,7 +80,7 @@ def check_balanced(html):
     """Every opening marker has its closing one, nothing left over."""
     errors = []
     rest = html
-    for rx in (F_RE, T_RE, H_RE, NAV_RE):
+    for rx in (F_RE, T_RE, H_RE, NAV_RE, IFNOT_RE):
         rest = rx.sub("", rest)
     for left in re.findall(r"<!--/?(?:F|T|H|NAV):?\w*-->", rest):
         errors.append(f"unbalanced marker {left}")
@@ -103,6 +106,7 @@ def render(html, site, head, extra=None):
         if new == out:
             break
         out = new
+    out = IFNOT_RE.sub(lambda m: "" if feats.get(m.group(1)) else m.group(2), out)
     out = T_RE.sub(lambda m: escape(str(words[m.group(1)]), quote=False), out)
     out = H_RE.sub(lambda m: str(words[m.group(1)]), out)
     out = NAV_RE.sub(lambda m: nav_side(site) if m.group(1) == "SIDE" else nav_phone(site), out)

@@ -307,9 +307,6 @@
   /* Sub-views: full pages that belong to a tab. The tab stays highlighted
      and the header shows a back button to it. */
   var PARENT = { brief: 'weekly', quiz: 'weekly', podcasts: 'podcast' };
-  /* Views reached from the mobile "More" menu. While one shows, the More
-     tab is highlighted; they're top-level, so no back button. */
-  var MENU = { saved: 1, cpd: 1, account: 1 };
   var VIEWS = TABS.concat(Object.keys(PARENT), ['cpd', 'account'])
     .filter(function (t) { return !!$('page-' + t); });
   var TITLES = { home: SITE.name, feed: 'Papers', weekly: 'PD', podcast: 'Podcast', saved: 'Saved', brief: 'PD brief', quiz: 'PD quiz', podcasts: 'Podcasts for CPD', cpd: 'CPD', account: 'Account' };
@@ -349,8 +346,11 @@
     var saved = savedPapers().length;
     var rows = (hooks.menuItems ? hooks.menuItems() : []).map(function (r) {
       return menuRow({ go: r.tab, href: r.href }, r.icon, r.title, r.sub, state.tab === r.tab);
-    }).concat([
-      menuRow({ go: 'saved' }, 'saved', 'Saved', saved ? saved + ' paper' + (saved === 1 ? '' : 's') : 'Papers you keep for later', state.tab === 'saved'),
+    });
+    if (!document.querySelector('.tabbar [data-tab="saved"]')) {
+      rows.push(menuRow({ go: 'saved' }, 'saved', 'Saved', saved ? saved + ' paper' + (saved === 1 ? '' : 's') : 'Papers you keep for later', state.tab === 'saved'));
+    }
+    rows = rows.concat([
       menuRow({ href: '/topics/' }, 'feed', 'Papers by topic', 'Every paper, grouped by area of practice'),
       menuRow({ href: '/daily/' }, 'calendar', 'Daily scans', 'Each morning\u2019s papers, day by day'),
       menuRow({ about: 1 }, 'info', 'About', 'How papers are found and summarised')
@@ -546,7 +546,8 @@
     state.tab = tab;
     VIEWS.forEach(function (t) { $('page-' + t).hidden = (t !== tab); });
     var navTab = PARENT[tab] || tab;
-    var inMenu = !!MENU[tab];
+    /* Views not in the phone tab bar live in the More menu: light More. */
+    var inMenu = !document.querySelector('.tabbar [data-tab="' + navTab + '"]');
     document.querySelectorAll('[data-tab]').forEach(function (btn) {
       var t = btn.getAttribute('data-tab');
       if (t === navTab || (t === 'more' && inMenu)) btn.setAttribute('aria-current', 'page');
@@ -2331,7 +2332,8 @@
     collapser('daily-tldr-toggle', 'daily-tldr-body', ico('plus'), ico('minus'));
     collapser('weekly-tldr-toggle-home', 'weekly-tldr-body-home', ico('plus'), ico('minus'));
     $('btn-open-feed').addEventListener('click', function () { setTab('feed'); });
-    $('btn-see-week').addEventListener('click', function () { setTab('weekly'); });
+    if ($('home-intro-feed')) $('home-intro-feed').addEventListener('click', function () { setTab('feed'); });
+    if ($('btn-see-week')) $('btn-see-week').addEventListener('click', function () { setTab('weekly'); });
   }
 
   function bindSaved() {
