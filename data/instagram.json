@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "posts": [
+  {
+   "date": "2026-12-26",
+   "type": "reel",
+   "key": "2026-12-26-reel",
+   "hook": "Every patient gets a triage code. A vital-sign score predicted 2-day death better.",
+   "permalink": "https://www.instagram.com/reel/DhZLQqLOsVq/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-26-reel.jpg",
+   "papers": [
+    "43213395"
+   ]
+  },
   {
    "date": "2026-12-25",
    "hook": "After the first shock, what came next mattered",
@@ -304,17 +315,6 @@
    "cover": "https://social.paramedicpapers.com/covers/2026-12-05.jpg",
    "papers": [
     "43134917"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "type": "reel",
-   "key": "2026-12-05-reel",
-   "hook": "Every STEMI drug is in the bag. How often did patients get the lot?",
-   "permalink": "https://www.instagram.com/reel/DgjGoqthpph/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-12-05-reel.jpg",
-   "papers": [
-    "43117731"
    ]
   }
  ]
