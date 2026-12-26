@@ -3,6 +3,18 @@
  "posts": [
   {
    "date": "2026-12-26",
+   "hook": "Kids' pain relief on scene: safe, but the evidence is thin",
+   "permalink": "https://www.instagram.com/p/DhZ0g9ukzJD/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-26.jpg",
+   "papers": [
+    "43239643",
+    "43240466",
+    "10.1016/j.resplu.2026.101595",
+    "10.1016/j.resplu.2026.101596"
+   ]
+  },
+  {
+   "date": "2026-12-26",
    "type": "reel",
    "key": "2026-12-26-reel",
    "hook": "Every patient gets a triage code. A vital-sign score predicted 2-day death better.",
@@ -306,15 +318,6 @@
    "papers": [
     "43138520",
     "43131735"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "hook": "Bystander CPR linked to better Korean OHCA survival",
-   "permalink": "https://www.instagram.com/p/DgjvyZCE_0n/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-12-05.jpg",
-   "papers": [
-    "43134917"
    ]
   }
  ]
