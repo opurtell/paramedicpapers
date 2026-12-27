@@ -1,5 +1,17 @@
 [
  {
+  "id": "sgem",
+  "name": "The Skeptics' Guide to EM",
+  "publisher": "Dr Ken Milne",
+  "focus": "Critical appraisal of recent emergency medicine papers",
+  "region": "Canada",
+  "site": "https://thesgem.com",
+  "art": "data/podcasts/art/sgem.jpg",
+  "episodes": 119,
+  "latest": "2026-12-26",
+  "updated": "2026-12-27"
+ },
+ {
   "id": "emcrit",
   "name": "EMCrit",
   "publisher": "Dr Scott Weingart",
@@ -82,18 +94,6 @@
   "episodes": 358,
   "latest": "2026-12-19",
   "updated": "2026-12-25"
- },
- {
-  "id": "sgem",
-  "name": "The Skeptics' Guide to EM",
-  "publisher": "Dr Ken Milne",
-  "focus": "Critical appraisal of recent emergency medicine papers",
-  "region": "Canada",
-  "site": "https://thesgem.com",
-  "art": "data/podcasts/art/sgem.jpg",
-  "episodes": 118,
-  "latest": "2026-12-19",
-  "updated": "2026-12-20"
  },
  {
   "id": "ecritcare",
