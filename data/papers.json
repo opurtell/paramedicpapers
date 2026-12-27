@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-26T18:20:34Z",
-  "lastUpdatedSydney": "2026-12-27 05:20 AEDT",
-  "lastUpdatedDate": "2026-12-27",
+  "lastUpdated": "2026-12-27T18:20:34Z",
+  "lastUpdatedSydney": "2026-12-28 05:20 AEDT",
+  "lastUpdatedDate": "2026-12-28",
   "featuredPapers": [
     {
       "id": "10.1016/j.resplu.2026.101590",
@@ -88,25 +88,25 @@
       "learningGoal": "Understand how bystander CPR and arrest circumstances shape outcomes in paediatric out-of-hospital cardiac arrest."
     },
     {
-      "id": "43223443",
-      "title": "Temporal Trends in CPR Quality Across Canada Among Adults with Out-of-Hospital Cardiac Arrest: Insights from the Canadian Resuscitation Outcomes Consortium (CanROC)",
-      "journal": "Resuscitation",
-      "date": "2026-12-23",
-      "pmid": "43223443",
-      "doi": "10.1016/j.resuscitation.2026.111443",
-      "summary": "An eight-year Canadian national registry cohort of 30,745 adults with non-traumatic OHCA found mean CPR quality stable and within guideline targets, with small but clinically negligible declines in compression fraction and rate.",
-      "relevance": "🟢 High — CPR quality metrics are core to every Australian service, and an eight-year registry this size sets a benchmark for what good looks like over time.",
-      "featuredReason": "CPR quality metrics are core to every Australian service, and an eight-year registry this size sets a benchmark for what good looks like over time.",
-      "pubDate": "2026-12",
-      "topic": "Cardiac arrest",
-      "studyType": "Registry",
-      "design": "Retrospective national registry cohort (CanROC)",
-      "n": "30,745 adults with OHCA",
-      "finding": "Mean compression fraction 0.80, rate 109/min, depth 5.48 cm; small but clinically negligible declines over eight years (CCF −0.0026/year)",
-      "caveat": "Registry-level averages rather than patient-level CPR quality, with no linkage to survival",
+      "id": "43076208",
+      "title": "Prehospital Fluid Resuscitation for Patients With Suspected Sepsis: The PITSTOP-Fluids Factorial Randomized Clinical Trial",
+      "journal": "JAMA",
+      "date": "2026-11-25",
+      "pmid": "43076208",
+      "doi": "10.1001/jama.2026.25614",
+      "summary": "A Canadian multicentre factorial RCT testing liberal versus usual-care prehospital fluid resuscitation in suspected sepsis found hospital mortality was essentially identical at 18.0% versus 18.3%.",
+      "relevance": "🟢 High — Normal saline and fluid boluses are standard Australian ambulance practice, and this trial tested the strategy itself rather than a new drug or device.",
+      "featuredReason": "Normal saline and fluid boluses are standard Australian ambulance practice, and this trial tested the strategy itself rather than a new drug or device.",
+      "pubDate": "2026-11-24",
+      "topic": "Sepsis & infection",
+      "studyType": "RCT",
+      "design": "Multicentre 2×2 factorial randomised controlled trial (4 Ontario paramedic services)",
+      "n": "1646 adults with suspected sepsis (median age 76)",
+      "finding": "Hospital mortality 18.0% with liberal fluids (median 1500 mL) versus 18.3% with usual care (median 500 mL), RR 0.98 (95% CI 0.80–1.20); all 17 secondary outcomes similar.",
+      "caveat": "Suspected sepsis criteria (fever plus SBP <100 mmHg) excluded the sickest patients, and even usual care gave most a bolus.",
       "bottomLine": "Supports current practice",
-      "shortTitle": "CPR quality steady across eight years of arrests",
-      "learningGoal": "Strengthen my ability to deliver and monitor high-quality chest compressions during resuscitation."
+      "shortTitle": "Liberal ambulance fluids did not reduce sepsis mortality",
+      "learningGoal": "Weigh the benefits and harms of liberal prehospital fluid boluses for suspected sepsis before intravenous access and antibiotics."
     }
   ],
   "funFacts": [
@@ -1021,30 +1021,13 @@
   ],
   "funFact": {
     "category": "weird",
-    "fact": "A woman named December Levy (yes, really) went to hospital with a headache and was found to have a nail in her brain — from an incident where a nail gun had been fired near her a year earlier. She didn't remember it. The brain has no pain receptors. She literally never felt it go in."
+    "fact": "In 2015, a man in China went to hospital with a headache and doctors found he'd been living with a knife blade embedded in his head for four years after a robbery. The knife had been stuck in his skull so long that the tissue had grown around it."
   },
   "tldr": {
-    "date": "2026-12-27",
-    "paperCount": 2,
-    "summary": "A quiet day: Australian data linkage shows a nurse-led domestic violence service linked to sharply lower ambulance and ED use among 30 women, plus a Swiss discussion paper on degree pathways for paramedic education.",
-    "highlights": [
-      {
-        "id": "43242212",
-        "pmid": "43242212",
-        "doi": "10.1111/jan.70873",
-        "title": "Nurse-led DV clinic linked to less ambulance use",
-        "journal": "Journal of Advanced Nursing",
-        "note": "In the 12 months after engaging the service, ED attendances were 55% lower (264 vs 119), length of stay nearly halved, and total ambulance, ED and inpatient use was significantly lower, with an estimated $749,699 cost reduction."
-      },
-      {
-        "id": "10.1177/27536386261519392",
-        "pmid": "",
-        "doi": "10.1177/27536386261519392",
-        "title": "Three models for Swiss paramedic degrees",
-        "journal": "Paramedicine",
-        "note": "No data — the paper sets out three models and their implications for educational access, preparation and workforce development, noting that degrees alone do not define advanced professional roles."
-      }
-    ]
+    "date": "2026-12-28",
+    "paperCount": 0,
+    "summary": "No new papers today.",
+    "highlights": []
   },
   "dailyUpdates": [
     {
@@ -5346,7 +5329,7 @@
   },
   "archive": {
     "url": "data/papers-archive.json",
-    "version": "2026-12-26T18:20:34Z",
+    "version": "2026-12-27T18:20:34Z",
     "days": 134,
     "papers": 761,
     "from": "2026-04-21",
