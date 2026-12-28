@@ -1,0 +1,120 @@
+{
+ "id": "2026-12-28",
+ "span": "21 – 28 Dec 2026",
+ "created": "2026-12-28T00:01:36Z",
+ "est_minutes": 10,
+ "questions": [
+  {
+   "paper_id": "10.1016/j.resplu.2026.101593",
+   "short_title": "Faster firefighter defibrillation linked to better outcomes",
+   "topic": "Cardiac arrest",
+   "question": "In this registry study of cardiac arrests defibrillated with firefighter involvement, what proportion received their shock within 5 minutes of the call?",
+   "options": [
+    "About 31%",
+    "About 14%",
+    "About 56%",
+    "About 3%"
+   ],
+   "answer": 3,
+   "explanation": "Only 3.1% were defibrillated within 5 minutes, showing a residual gap even in a dual-dispatch system. The registry design means selection and confounding can't be ruled out, though the finding supports current practice."
+  },
+  {
+   "paper_id": "43229892",
+   "short_title": "Bystander CPR in drowning: ventilations may matter",
+   "topic": "Cardiac arrest",
+   "question": "For drowning-induced cardiac arrest, why does the evidence point towards conventional CPR (with ventilations) rather than compression-only for bystanders?",
+   "options": [
+    "Compression-only CPR increases the risk of pulmonary aspiration in drowning patients",
+    "Drowning patients rarely have shockable rhythms, making compressions less important",
+    "Ventilations shorten the time to defibrillation in hypoxic arrests",
+    "Drowning arrests are primarily hypoxic, so restoring ventilation addresses the underlying cause"
+   ],
+   "answer": 3,
+   "explanation": "Because drowning arrests are mainly hypoxic, two of three comparative studies suggested conventional CPR was linked to better neurological outcomes, especially in children and younger patients. The evidence comes from only five observational studies with inconsistent results, so it's hypothesis-generating rather than settled."
+  },
+  {
+   "paper_id": "43239643",
+   "short_title": "Paediatric trauma analgesia safe, evidence base thin",
+   "topic": "Paediatrics",
+   "question": "According to this systematic review, what was reported about serious adverse events with ketamine, fentanyl or morphine for analgesia in injured children?",
+   "options": [
+    "Serious adverse events were limited to ketamine",
+    "Serious adverse events were comparable to adults",
+    "Serious adverse events occurred mainly in young children",
+    "No serious adverse events were reported"
+   ],
+   "answer": 3,
+   "explanation": "Across the 14 studies, all three agents were effective with only relatively common minor side effects, and no serious adverse events were reported. The evidence is thin in major trauma, young children and the prehospital setting, so this safety picture may not hold for the sickest kids."
+  },
+  {
+   "paper_id": "10.1016/j.resplu.2026.101595",
+   "short_title": "Paediatric chest size diverges from CPR depth targets",
+   "topic": "Paediatrics",
+   "question": "When children's actual chest depth (one-third APD) was compared with AHA centimetre-based compression depth targets, roughly what proportion met the recommended depths?",
+   "options": [
+    "Around 55-58%, meaning many would fall short",
+    "Only about 25% of both groups",
+    "About 90% of both infants and children",
+    "Nearly all children but only half of infants"
+   ],
+   "answer": 0,
+   "explanation": "Only 58% of infants and 55% of children 1-8 years had a one-third chest depth meeting the centimetre targets. Depths were measured on supine radiographs, not during CPR, and no outcomes were linked, so it supports current practice rather than demanding a change."
+  },
+  {
+   "paper_id": "43214541",
+   "short_title": "What UK ambulance decarbonisation actually looks like",
+   "topic": "Operations & systems",
+   "question": "What gap did this review highlight in ambulance service decarbonisation efforts?",
+   "options": [
+    "Ambulance services had no published decarbonisation plans",
+    "Strategies were proposed but rarely implemented or evaluated",
+    "Emissions reporting was impossible under current technology",
+    "Frontline staff opposed environmental initiatives on cultural grounds"
+   ],
+   "answer": 1,
+   "explanation": "The academic literature mostly proposed strategies with little implementation or evaluation, so there is no outcome evidence on what works. This is a scoping review of largely unevaluated initiatives, so it offers context rather than proof."
+  },
+  {
+   "paper_id": "10.14744/eamr.2026.72687",
+   "short_title": "Prior stroke doesn't speed up hospital arrival",
+   "topic": "Stroke & neuro",
+   "question": "A cohort study compared acute stroke patients with and without a prior stroke. What did it find about arriving within 4.5 hours of symptom onset?",
+   "options": [
+    "Patients with a prior stroke arrived within 4.5 hours more often",
+    "Arrival within 4.5 hours was similar in both groups",
+    "First-time stroke patients arrived within 4.5 hours more often",
+    "Only younger patients with prior stroke arrived early"
+   ],
+   "answer": 1,
+   "explanation": "The proportion arriving within 4.5 hours was the same regardless of stroke history, and prior stroke also didn't predict functional outcome. Keep in mind this was a single-centre study measuring delay only to hospital arrival, so EMS-specific intervals weren't separated out."
+  },
+  {
+   "paper_id": "10.1177/27536386261518138",
+   "short_title": "High first-pass intubation success in South African trauma",
+   "topic": "Airway & ventilation",
+   "question": "In this South African prehospital intubation cohort, which factor was associated with first-pass failure?",
+   "options": [
+    "Use of rapid sequence induction",
+    "Night-time intubation",
+    "A difficult airway classification",
+    "Trauma as the reason for intubation"
+   ],
+   "answer": 2,
+   "explanation": "Difficult airway classification (and complications) predicted first-pass failure, but trauma itself did not. Keep in mind this was a retrospective single-service database with a trauma-dominant case mix, so the findings are hypothesis-generating."
+  },
+  {
+   "paper_id": "10.1186/s12873-026-01906-z",
+   "short_title": "Non-technical skill priorities differ by paramedic level",
+   "topic": "Education & training",
+   "question": "Which non-technical skills did specialist level paramedics rate most highly in the Delphi study?",
+   "options": [
+    "Scene management and stress coping",
+    "Leadership, integrity and professionalism",
+    "Communication under pressure and teamwork",
+    "Empathy and compassion"
+   ],
+   "answer": 1,
+   "explanation": "Specialist level paramedics placed greater emphasis on leadership, integrity, ethical behaviour and professionalism. Crew-leader level prioritised scene management and interpersonal skills instead, and the findings come from 40 paramedics in one urban service."
+  }
+ ]
+}
