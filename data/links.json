@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "latest": [
   {
-   "key": "43242212",
-   "title": "Nurse-led DV clinic linked to less ambulance use",
-   "topic": "Operations & systems",
-   "finding": "In the 12 months after engaging the service, ED attendances were 55% lower (264 vs 119), length of stay nearly halved, and total ambulance, ED and inpatient use was significantly lower, with an estimated $749,699 cost reduction."
+   "key": "43076208",
+   "title": "Liberal ambulance fluids did not reduce sepsis mortality",
+   "topic": "Sepsis & infection",
+   "finding": "Hospital mortality 18.0% with liberal fluids (median 1500 mL) versus 18.3% with usual care (median 500 mL), RR 0.98 (95% CI 0.80–1.20); all 17 secondary outcomes similar."
   }
  ],
  "episode": {
-  "date": "2026-12-27",
-  "title": "Nurse-led DV clinic linked to less ambulance use · 27 Dec",
-  "page": "/episodes/2026-12-27/"
+  "date": "2026-12-28",
+  "title": "From the archive: Prehospital Fluid Resuscitation for Patients With Suspected Sepsis: The PITSTOP-Fluids… · 28 Dec",
+  "page": "/episodes/2026-12-28/"
  }
 }
