@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-29T03:14:32Z",
-  "lastUpdatedSydney": "2026-12-29 14:14 AEDT",
-  "lastUpdatedDate": "2026-12-29",
+  "lastUpdated": "2026-12-29T18:20:34Z",
+  "lastUpdatedSydney": "2026-12-30 05:20 AEDT",
+  "lastUpdatedDate": "2026-12-30",
   "featuredPapers": [
     {
       "id": "43076208",
@@ -1020,24 +1020,189 @@
   ],
   "funFact": {
     "category": "pharmacology",
-    "fact": "Digoxin comes from the foxglove plant — digitalis. William Withering published his findings on it in 1785 after learning about it from a folk herbalist. One of modern cardiology's most important drugs came from a witch's remedy."
+    "fact": "Aspirin was derived from willow bark, which Hippocrates recommended for pain in 400 BC. The synthetic version (acetylsalicylic acid) was developed by Bayer in 1897. A drug that old and still on the cardiac guidelines. Not many medications have that kind of staying power."
   },
   "tldr": {
-    "date": "2026-12-29",
-    "paperCount": 1,
-    "summary": "A quiet day: the main paper is a UK narrative review of anaesthetist-led prehospital and retrieval care — it backs organised trauma networks and primary transfer to major trauma centres, though the physician-staffed model differs from Australian paramedic-delivered care.",
+    "date": "2026-12-30",
+    "paperCount": 6,
+    "summary": "The standout is a Polish simulation study where paramedics correctly interpreted a median of just 2 of 8 ETCO2 tracings during resuscitation — and more experience was linked to worse scores. The rest is practice-focussed: team-based resuscitation, paediatric palliative care decisions, and mental health call volumes for rural responders.",
     "highlights": [
       {
-        "id": "43244722",
-        "pmid": "43244722",
-        "doi": "10.1097/ACO.0000000000001742",
-        "title": "Anaesthetists in prehospital and retrieval care",
-        "journal": "Current Opinion in Anaesthesiology",
-        "note": "Organised trauma networks and primary transfer to level 1 centres are linked with improved survival in major trauma; triage criteria and retrieval-team coordination remain key uncertainties"
+        "id": "43247253",
+        "pmid": "43247253",
+        "doi": "10.3389/fpubh.2026.1992519",
+        "title": "Paramedics misread most ETCO2 tracings in simulation",
+        "journal": "Frontiers in Public Health",
+        "note": "Median interpretation score 2 of 8 (IQR 1–3); 69.0% scored no more than two; each extra 5 years of experience was associated with lower odds of correct interpretation (adjusted OR 0.83, 95% CI 0.72–0.95); 94.8% supported ETCO2 monitoring at every resuscitation but only 56.9% reported often or always using it, with lack of routine (44.6%) and equipment (34.9%) the commonest barriers"
+      },
+      {
+        "id": "10.12968/jpar.2027.19.1.cpd1",
+        "pmid": "",
+        "doi": "10.12968/jpar.2027.19.1.cpd1",
+        "title": "High-performance resuscitation as team performance",
+        "journal": "Journal of Paramedic Practice",
+        "note": "Framework paper: reliable resuscitation performance depends on role allocation, protecting the interventions most likely to influence survival, managing human factors and cognitive load, and continuous measurement plus structured debriefing"
+      },
+      {
+        "id": "10.12968/jpar.2026.0032",
+        "pmid": "",
+        "doi": "10.12968/jpar.2026.0032",
+        "title": "Rural responders: a mental health crisis every shift",
+        "journal": "Journal of Paramedic Practice",
+        "note": "12 of 16 (75%) responded to a mental health crisis at least once a shift; three major themes were education and training, frequency and duration of encounters, and treatment and protocols; minor themes were improvement strategies and limited local mental health resources"
+      },
+      {
+        "id": "10.12968/jpar.2026.0070",
+        "pmid": "",
+        "doi": "10.12968/jpar.2026.0070",
+        "title": "Prehospital palliative care for children: hard calls",
+        "journal": "Journal of Paramedic Practice",
+        "note": "Evidence on children's palliative care in the prehospital setting is limited; ambulance clinicians report limited exposure, variable confidence and uncertainty about treatment escalation and conveyance; structured education may improve knowledge and self-confidence, though effects on patient and family outcomes are unproven"
+      },
+      {
+        "id": "10.12968/jpar.2025.0135",
+        "pmid": "",
+        "doi": "10.12968/jpar.2025.0135",
+        "title": "Advanced paramedics in primary care: liked, unproven",
+        "journal": "Journal of Paramedic Practice",
+        "note": "Views were largely positive, with some concerns: advanced paramedics' clinical skills were perceived as suited to primary care, GPs found the additional clinical support beneficial and patients reported better access to assessment and treatment; no conclusive objective measure of impact exists"
+      },
+      {
+        "id": "43248772",
+        "pmid": "43248772",
+        "doi": "10.1117/1.NPh.13.4.045004",
+        "title": "Brain blood flow monitoring in a moving stroke unit",
+        "journal": "Neurophotonics",
+        "note": "Coefficient of variation of the blood flow index was similar stationary (7.1 ± 2.0%) and in motion (7.5 ± 1.9%, p = 0.502); group-averaged physiological responses to Valsalva manoeuvres and transient hyperemic response tests remained detectable while driving"
       }
     ]
   },
   "dailyUpdates": [
+    {
+      "date": "2026-12-30",
+      "papers": [
+        {
+          "id": "43247253",
+          "title": "ETCO2 interpretation during simulated resuscitation and post-resuscitation care among paramedics: a cross-sectional study",
+          "journal": "Frontiers in Public Health",
+          "date": "2026-12-30",
+          "pmid": "43247253",
+          "doi": "10.3389/fpubh.2026.1992519",
+          "summary": "A Polish cross-sectional simulation study of 116 practising paramedics found they correctly interpreted a median of 2 of 8 ETCO2 tracings during resuscitation and post-ROSC care, with each additional 5 years of experience associated with lower odds of a correct answer.",
+          "relevance": "🟡 Medium — Waveform capnography is standard on Australian ambulances, so the interpretation gap is squarely our problem — but this is one regional Polish system under simulated conditions, and whether Australian paramedics would score any better is unknown.",
+          "pubDate": "2026-12-11",
+          "topic": "Cardiac arrest",
+          "studyType": "Cross-sectional",
+          "design": "Cross-sectional simulation-based study with high-fidelity resuscitation scenarios",
+          "n": "116 practising paramedics from a regional Polish EMS system",
+          "finding": "Median interpretation score 2 of 8 (IQR 1–3); 69.0% scored no more than two; each extra 5 years of experience was associated with lower odds of correct interpretation (adjusted OR 0.83, 95% CI 0.72–0.95); 94.8% supported ETCO2 monitoring at every resuscitation but only 56.9% reported often or always using it, with lack of routine (44.6%) and equipment (34.9%) the commonest barriers",
+          "caveat": "Interpretation was tested on eight predefined tracings in a controlled simulation, not real arrests, and the counter-intuitive experience finding may reflect cohort effects in Polish EMS training rather than a general truth; recent training and routine use showed no clear association with performance, which questions whether current education is working",
+          "bottomLine": "Hypothesis-generating",
+          "shortTitle": "Paramedics misread most ETCO2 tracings in simulation",
+          "learningGoal": "Strengthen my interpretation of EtCO2 waveforms during cardiac arrest and post-ROSC care."
+        },
+        {
+          "id": "10.12968/jpar.2027.19.1.cpd1",
+          "title": "High-performance resuscitation: mastering the next cardiac arrest",
+          "journal": "Journal of Paramedic Practice",
+          "date": "2026-12-30",
+          "pmid": "",
+          "doi": "10.12968/jpar.2027.19.1.cpd1",
+          "summary": "A UK CPD review using a prehospital cardiac arrest case argues high-performance resuscitation is the coordinated performance of a prepared team — role allocation, scene choreography, high-quality CPR, defibrillation, airway and vascular-access decisions, and structured debriefing — rather than one clinician completing every advanced intervention.",
+          "relevance": "🟡 Medium — The team-performance principles map onto how Australian services run arrest crews, but the guidance framing is UK-specific (ERC, RCUK, JRCALC) and there is no new data here.",
+          "pubDate": "2027-01-02",
+          "topic": "Cardiac arrest",
+          "studyType": "Other",
+          "design": "Narrative CPD review structured around a prehospital case",
+          "n": "Not reported",
+          "finding": "Framework paper: reliable resuscitation performance depends on role allocation, protecting the interventions most likely to influence survival, managing human factors and cognitive load, and continuous measurement plus structured debriefing",
+          "caveat": "Narrative review with no new evidence, written for UK scopes of practice and ERC/RCUK/JRCALC guidance; the authors state it supports clinical reasoning and does not replace service protocols, so the role-allocation specifics may not map directly to Australian crew structures",
+          "bottomLine": "Context only",
+          "shortTitle": "High-performance resuscitation as team performance",
+          "learningGoal": "Strengthen my role allocation and team leadership during resuscitation to protect the interventions most likely to improve survival."
+        },
+        {
+          "id": "10.12968/jpar.2026.0032",
+          "title": "Perspectives of first responders on mental health emergencies in a rural state",
+          "journal": "Journal of Paramedic Practice",
+          "date": "2026-12-30",
+          "pmid": "",
+          "doi": "10.12968/jpar.2026.0032",
+          "summary": "A US qualitative interview study of 16 EMS personnel in a rural state found 75% respond to a mental health crisis at least once per shift, and almost all reported that certification training and continuing education on mental health response are insufficient.",
+          "relevance": "🟡 Medium — Rural mental health call volume and thin education are familiar problems for Australian regional crews, but this is a small interview sample from one rural US state with its own treatment and transport options.",
+          "pubDate": "2027-01-02",
+          "topic": "Mental health (patients)",
+          "studyType": "Qualitative",
+          "design": "Qualitative study using semi-structured interviews, thematically analysed",
+          "n": "16 EMS personnel in a rural US state",
+          "finding": "12 of 16 (75%) responded to a mental health crisis at least once a shift; three major themes were education and training, frequency and duration of encounters, and treatment and protocols; minor themes were improvement strategies and limited local mental health resources",
+          "caveat": "Sixteen interviewees from one rural state is a small, self-selected sample capturing perceptions rather than outcomes, and US certification and protocol structures differ from Australian practice",
+          "bottomLine": "Context only",
+          "shortTitle": "Rural responders: a mental health crisis every shift",
+          "learningGoal": "Understand how limited local mental health resources shape my response to behavioural emergencies in rural and regional settings."
+        },
+        {
+          "id": "10.12968/jpar.2026.0070",
+          "title": "Children's palliative care in the prehospital environment: ethics and implications",
+          "journal": "Journal of Paramedic Practice",
+          "date": "2026-12-30",
+          "pmid": "",
+          "doi": "10.12968/jpar.2026.0070",
+          "summary": "A UK narrative review examines prehospital care for children with life-limiting conditions, finding limited evidence, variable clinician confidence and uncertainty around escalation and conveyance, with structured education showing promise for knowledge and self-confidence.",
+          "relevance": "🟡 Medium — The clinical and ethical decisions — symptom control, advance care plans, conveyance versus community care — are the same for Australian crews, but the discussion is UK-framed and offers no outcome data.",
+          "pubDate": "2027-01-02",
+          "topic": "Paediatrics",
+          "studyType": "Other",
+          "design": "Narrative review with discussion of assessment, decision-making and ethics",
+          "n": "Not reported",
+          "finding": "Evidence on children's palliative care in the prehospital setting is limited; ambulance clinicians report limited exposure, variable confidence and uncertainty about treatment escalation and conveyance; structured education may improve knowledge and self-confidence, though effects on patient and family outcomes are unproven",
+          "caveat": "Narrative, UK-focused, no new data and no outcome evidence; the practical resources referenced reflect UK legal and safeguarding frameworks",
+          "bottomLine": "Context only",
+          "shortTitle": "Prehospital palliative care for children: hard calls",
+          "learningGoal": "Strengthen my judgement on escalation and conveyance decisions for children with life-limiting conditions."
+        },
+        {
+          "id": "10.12968/jpar.2025.0135",
+          "title": "The emerging role and impact of advanced paramedics in UK primary care",
+          "journal": "Journal of Paramedic Practice",
+          "date": "2026-12-30",
+          "pmid": "",
+          "doi": "10.12968/jpar.2025.0135",
+          "summary": "A UK systematic review of 14 studies on advanced paramedics in primary care found largely positive perceptions from patients, GPs and the paramedics themselves, but no objective data measuring the role's actual impact.",
+          "relevance": "🟡 Medium — UK primary-care embedded paramedic roles parallel the extended-scope and community paramedicine roles growing in Australian services, though the models and funding differ.",
+          "pubDate": "2027-01-02",
+          "topic": "Operations & systems",
+          "studyType": "Systematic review",
+          "design": "Systematic review (MEDLINE, CINAHL, Scopus)",
+          "n": "14 studies of advanced paramedics in UK primary care",
+          "finding": "Views were largely positive, with some concerns: advanced paramedics' clinical skills were perceived as suited to primary care, GPs found the additional clinical support beneficial and patients reported better access to assessment and treatment; no conclusive objective measure of impact exists",
+          "caveat": "All included evidence is perceptual — no outcome data — and the role is relatively new, so the review cannot say whether it improves care or just satisfaction",
+          "bottomLine": "Context only",
+          "shortTitle": "Advanced paramedics in primary care: liked, unproven",
+          "learningGoal": "Understand how advanced paramedic roles in primary care shape access to care and what evidence gaps mean for my practice."
+        },
+        {
+          "id": "43248772",
+          "title": "Feasibility of diffuse correlation spectroscopy as a cerebral blood flow monitor in mobile stroke units",
+          "journal": "Neurophotonics",
+          "date": "2026-12-30",
+          "pmid": "43248772",
+          "doi": "10.1117/1.NPh.13.4.045004",
+          "summary": "A US feasibility study put diffuse correlation spectroscopy, a noninvasive cerebral blood flow monitor, inside a moving mobile stroke unit with 18 healthy volunteers and found vehicle motion added no significant noise to the signal.",
+          "relevance": "🟡 Medium — Mobile stroke units are rare in Australia and this is hardware feasibility in healthy volunteers, so it signals where prehospital stroke monitoring might head rather than anything usable now.",
+          "pubDate": "2026-12-26",
+          "topic": "Stroke & neuro",
+          "studyType": "Simulation",
+          "design": "Feasibility study with healthy volunteers tested stationary and in-motion",
+          "n": "18 healthy volunteers in a mobile stroke unit",
+          "finding": "Coefficient of variation of the blood flow index was similar stationary (7.1 ± 2.0%) and in motion (7.5 ± 1.9%, p = 0.502); group-averaged physiological responses to Valsalva manoeuvres and transient hyperemic response tests remained detectable while driving",
+          "caveat": "Eighteen healthy volunteers performing briefed manoeuvres rather than stroke patients, so it shows signal stability in motion but not clinical usefulness in the patients who would actually be monitored",
+          "bottomLine": "Context only",
+          "shortTitle": "Brain blood flow monitoring in a moving stroke unit",
+          "learningGoal": "Weigh the clinical value of noninvasive cerebral blood flow monitoring during prehospital stroke assessment and transport."
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "papers": [
@@ -5092,7 +5257,7 @@
   },
   "archive": {
     "url": "data/papers-archive.json",
-    "version": "2026-12-29T03:14:32Z",
+    "version": "2026-12-29T18:20:34Z",
     "days": 136,
     "papers": 778,
     "from": "2026-04-21",
