@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "latest": [
   {
-   "key": "43076208",
-   "title": "Liberal ambulance fluids did not reduce sepsis mortality",
-   "topic": "Sepsis & infection",
-   "finding": "Hospital mortality 18.0% with liberal fluids (median 1500 mL) versus 18.3% with usual care (median 500 mL), RR 0.98 (95% CI 0.80–1.20); all 17 secondary outcomes similar."
+   "key": "43244722",
+   "title": "Anaesthetists in prehospital and retrieval care",
+   "topic": "Trauma",
+   "finding": "Organised trauma networks and primary transfer to level 1 centres are linked with improved survival in major trauma; triage criteria and retrieval-team coordination remain key uncertainties"
   }
  ],
  "episode": {
-  "date": "2026-12-28",
-  "title": "From the archive: Prehospital Fluid Resuscitation for Patients With Suspected Sepsis: The PITSTOP-Fluids… · 28 Dec",
-  "page": "/episodes/2026-12-28/"
+  "date": "2026-12-29",
+  "title": "Anaesthetists in prehospital and retrieval care · 29 Dec",
+  "page": "/episodes/2026-12-29/"
  }
 }
