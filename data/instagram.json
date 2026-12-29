@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "posts": [
+  {
+   "date": "2026-12-29",
+   "type": "reel",
+   "key": "2026-12-29-reel",
+   "hook": "Drowning arrest. Bystanders start CPR. Do the breaths matter?",
+   "permalink": "https://www.instagram.com/reel/Dhg5pcPKJrT/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-29-reel.jpg",
+   "papers": [
+    "43229892"
+   ]
+  },
   {
    "date": "2026-12-28",
    "hook": "Liberal ambulance fluids did not reduce sepsis mortality · from the archive",
@@ -305,17 +316,6 @@
    "cover": "https://social.paramedicpapers.com/covers/2026-12-08.jpg",
    "papers": [
     "41856454"
-   ]
-  },
-  {
-   "date": "2026-12-08",
-   "type": "reel",
-   "key": "2026-12-08-reel",
-   "hook": "Suspected sepsis. Fluids going up. How much is enough?",
-   "permalink": "https://www.instagram.com/reel/Dgq09BaybPJ/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-12-08-reel.jpg",
-   "papers": [
-    "43076208"
    ]
   }
  ]
