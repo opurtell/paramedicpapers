@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "latest": [
   {
-   "key": "43244722",
-   "title": "Anaesthetists in prehospital and retrieval care",
-   "topic": "Trauma",
-   "finding": "Organised trauma networks and primary transfer to level 1 centres are linked with improved survival in major trauma; triage criteria and retrieval-team coordination remain key uncertainties"
+   "key": "doi-10-12968-jpar-2026-0032",
+   "title": "Rural responders: a mental health crisis every shift",
+   "topic": "Mental health (patients)",
+   "finding": "12 of 16 (75%) responded to a mental health crisis at least once a shift; three major themes were education and training, frequency and duration of encounters, and treatment and protocols; minor themes were improvement strategies and limited local mental health resources"
   }
  ],
  "episode": {
-  "date": "2026-12-29",
-  "title": "Anaesthetists in prehospital and retrieval care · 29 Dec",
-  "page": "/episodes/2026-12-29/"
+  "date": "2026-12-30",
+  "title": "Paramedics misread most ETCO2 tracings in simulation · 30 Dec",
+  "page": "/episodes/2026-12-30/"
  }
 }

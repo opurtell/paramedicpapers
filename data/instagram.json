@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "posts": [
+  {
+   "date": "2026-12-30",
+   "hook": "Rural responders: a mental health crisis every shift",
+   "permalink": "https://www.instagram.com/p/DhkHqBYk_Fp/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-30.jpg",
+   "papers": [
+    "10.12968/jpar.2026.0032"
+   ]
+  },
   {
    "date": "2026-12-29",
    "hook": "Anaesthetists in prehospital and retrieval care",
@@ -307,15 +316,6 @@
    "cover": "https://social.paramedicpapers.com/covers/2026-12-10-reel.jpg",
    "papers": [
     "43132148"
-   ]
-  },
-  {
-   "date": "2026-12-09",
-   "hook": "Paediatric trauma evidence skips the ambulance phase",
-   "permalink": "https://www.instagram.com/p/DguC-Bkk3C1/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-12-09.jpg",
-   "papers": [
-    "43150028"
    ]
   }
  ]
