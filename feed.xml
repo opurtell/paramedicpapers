@@ -25,6 +25,20 @@
     <itunes:explicit>false</itunes:explicit>
     <podcast:guid>09fa3693-e2ac-527c-9d1c-f68df149b888</podcast:guid>
     <item>
+      <title>Paramedic traits linked to resuscitation attempts · 31 Dec</title>
+      <link>https://paramedicpapers.com/episodes/2026-12-31/</link>
+      <description>4 papers: Paramedic traits linked to resuscitation attempts; Women get bystander AEDs less often in OHCA; Real-time feedback linked to better paediatric ventilations; Older patients less likely to get prehospital analgesia</description>
+      <content:encoded><![CDATA[<p>4 papers: Paramedic traits linked to resuscitation attempts; Women get bystander AEDs less often in OHCA; Real-time feedback linked to better paediatric ventilations; Older patients less likely to get prehospital analgesia</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1016/j.resplu.2026.101598">Paramedic traits linked to resuscitation attempts <em>(Resuscitation Plus)</em></a></li><li><a href="https://doi.org/10.26444/aaem/224389">Women get bystander AEDs less often in OHCA <em>(Annals of Agricultural and Environmental Medicine)</em></a></li><li><a href="https://doi.org/10.29045/14784726.2026.12.11.3.44">Real-time feedback linked to better paediatric ventilations <em>(British Paramedic Journal)</em></a></li><li><a href="https://doi.org/10.1136/emermed-2025-215507">Older patients less likely to get prehospital analgesia <em>(Emergency Medicine Journal)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-12-31/">Show notes and transcript</a></p>]]></content:encoded>
+      <pubDate>Thu, 31 Dec 2026 05:32:56 +1100</pubDate>
+      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-12-31.mp3</guid>
+      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-12-31.mp3" length="1171820" type="audio/mpeg"/>
+      <itunes:duration>292</itunes:duration>
+      <itunes:summary>4 papers: Paramedic traits linked to resuscitation attempts; Women get bystander AEDs less often in OHCA; Real-time feedback linked to better paediatric ventilations; Older patients less likely to get prehospital analgesia</itunes:summary>
+      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
+      <itunes:episodeType>full</itunes:episodeType>
+      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-12-31.txt" type="text/plain" language="en-au"/>
+    </item>
+    <item>
       <title>Paramedics misread most ETCO2 tracings in simulation · 30 Dec</title>
       <link>https://paramedicpapers.com/episodes/2026-12-30/</link>
       <description>4 papers: Paramedics misread most ETCO2 tracings in simulation; High-performance resuscitation as team performance; Rural responders: a mental health crisis every shift; Prehospital palliative care for children: hard calls</description>
@@ -429,20 +443,6 @@
       <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
       <itunes:episodeType>full</itunes:episodeType>
       <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-12-02.txt" type="text/plain" language="en-au"/>
-    </item>
-    <item>
-      <title>Paramedics' shifting role in end-of-life care · 1 Dec</title>
-      <link>https://paramedicpapers.com/episodes/2026-12-01/</link>
-      <description>1 paper: Paramedics' shifting role in end-of-life care</description>
-      <content:encoded><![CDATA[<p>1 paper: Paramedics' shifting role in end-of-life care</p><p>Papers in this episode:</p><ul><li><a href="https://doi.org/10.1177/02692163261504913">Paramedics' shifting role in end-of-life care <em>(Palliative Medicine)</em></a></li></ul><p><a href="https://paramedicpapers.com/episodes/2026-12-01/">Show notes and transcript</a></p>]]></content:encoded>
-      <pubDate>Tue, 01 Dec 2026 05:32:11 +1100</pubDate>
-      <guid isPermaLink="false">https://audio.paramedicpapers.com/ep-2026-12-01.mp3</guid>
-      <enclosure url="https://op3.dev/e/audio.paramedicpapers.com/ep-2026-12-01.mp3" length="389900" type="audio/mpeg"/>
-      <itunes:duration>97</itunes:duration>
-      <itunes:summary>1 paper: Paramedics' shifting role in end-of-life care</itunes:summary>
-      <itunes:image href="https://paramedicpapers.com/podcast-cover.jpg"/>
-      <itunes:episodeType>full</itunes:episodeType>
-      <podcast:transcript url="https://audio.paramedicpapers.com/ep-2026-12-01.txt" type="text/plain" language="en-au"/>
     </item>
   </channel>
 </rss>
