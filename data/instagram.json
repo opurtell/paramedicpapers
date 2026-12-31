@@ -3,6 +3,16 @@
  "posts": [
   {
    "date": "2026-12-31",
+   "hook": "Women in cardiac arrest are less likely to get an AED",
+   "permalink": "https://www.instagram.com/p/DhmsdqZE7EF/",
+   "cover": "https://social.paramedicpapers.com/covers/2026-12-31.jpg",
+   "papers": [
+    "43256848",
+    "43254576"
+   ]
+  },
+  {
+   "date": "2026-12-31",
    "type": "reel",
    "key": "2026-12-31-reel",
    "hook": "Shock delivered. CPR back on. Next: adrenaline, or the airway?",
@@ -307,15 +317,6 @@
     "43162221",
     "10.1016/j.resplu.2026.101580",
     "43159089"
-   ]
-  },
-  {
-   "date": "2026-12-10",
-   "hook": "Who might qualify for initial DSED in OHCA",
-   "permalink": "https://www.instagram.com/p/Dgwnwj3E_Zn/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-12-10.jpg",
-   "papers": [
-    "43155578"
    ]
   }
  ]

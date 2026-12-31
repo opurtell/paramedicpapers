@@ -1,16 +1,22 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "latest": [
   {
-   "key": "doi-10-12968-jpar-2026-0032",
-   "title": "Rural responders: a mental health crisis every shift",
-   "topic": "Mental health (patients)",
-   "finding": "12 of 16 (75%) responded to a mental health crisis at least once a shift; three major themes were education and training, frequency and duration of encounters, and treatment and protocols; minor themes were improvement strategies and limited local mental health resources"
+   "key": "43256848",
+   "title": "Women get bystander AEDs less often in OHCA",
+   "topic": "Cardiac arrest",
+   "finding": "In most included studies women were less likely than men to have a bystander AED applied; the disparity was greater in public spaces and remote locations, sometimes non-significant in private settings, and in some analyses disappeared after controlling for arrest location"
+  },
+  {
+   "key": "43254576",
+   "title": "Older patients less likely to get prehospital analgesia",
+   "topic": "Pain & sedation",
+   "finding": "28% met the composite outcome of analgesia or documented pain-free status; odds were lower at ages 60–79 (aOR 0.78) and ≥80 (aOR 0.75) vs 40–59; pain intensity was documented in only 22%, and documentation was associated with 4.57-fold higher odds of the outcome"
   }
  ],
  "episode": {
-  "date": "2026-12-30",
-  "title": "Paramedics misread most ETCO2 tracings in simulation · 30 Dec",
-  "page": "/episodes/2026-12-30/"
+  "date": "2026-12-31",
+  "title": "Paramedic traits linked to resuscitation attempts · 31 Dec",
+  "page": "/episodes/2026-12-31/"
  }
 }
