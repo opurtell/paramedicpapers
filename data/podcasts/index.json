@@ -1,5 +1,29 @@
 [
  {
+  "id": "prehospital-care-podcast",
+  "name": "Pre-Hospital Care Podcast",
+  "publisher": "Eoin Walker",
+  "focus": "Prehospital clinical topics and recent evidence",
+  "region": "Ireland",
+  "site": "https://podcasters.spotify.com/pod/show/phcp",
+  "art": "data/podcasts/art/prehospital-care-podcast.jpg",
+  "episodes": 415,
+  "latest": "2026-12-31",
+  "updated": "2026-12-31"
+ },
+ {
+  "id": "ems-20-20",
+  "name": "EMS 20/20",
+  "publisher": "Spencer Oliver & Christopher Pfingsten",
+  "focus": "Real calls from real responders and the lessons in them",
+  "region": "US",
+  "site": "https://longpausemedia.com/podcasts/ems-20-20",
+  "art": "data/podcasts/art/ems-20-20.jpg",
+  "episodes": 271,
+  "latest": "2026-12-30",
+  "updated": "2026-12-31"
+ },
+ {
   "id": "pec-podcast",
   "name": "Prehospital Emergency Care Podcast",
   "publisher": "Prehospital Emergency Care journal",
@@ -10,18 +34,6 @@
   "episodes": 103,
   "latest": "2026-12-29",
   "updated": "2026-12-30"
- },
- {
-  "id": "prehospital-care-podcast",
-  "name": "Pre-Hospital Care Podcast",
-  "publisher": "Eoin Walker",
-  "focus": "Prehospital clinical topics and recent evidence",
-  "region": "Ireland",
-  "site": "https://podcasters.spotify.com/pod/show/phcp",
-  "art": "data/podcasts/art/prehospital-care-podcast.jpg",
-  "episodes": 414,
-  "latest": "2026-12-28",
-  "updated": "2026-12-29"
  },
  {
   "id": "sgem",
@@ -58,18 +70,6 @@
   "episodes": 409,
   "latest": "2026-12-24",
   "updated": "2026-12-25"
- },
- {
-  "id": "ems-20-20",
-  "name": "EMS 20/20",
-  "publisher": "Spencer Oliver & Christopher Pfingsten",
-  "focus": "Real calls from real responders and the lessons in them",
-  "region": "US",
-  "site": "https://longpausemedia.com/podcasts/ems-20-20",
-  "art": "data/podcasts/art/ems-20-20.jpg",
-  "episodes": 270,
-  "latest": "2026-12-23",
-  "updated": "2026-12-24"
  },
  {
   "id": "rcem-learning",
