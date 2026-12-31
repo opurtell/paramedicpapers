@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-30T18:20:34Z",
-  "lastUpdatedSydney": "2026-12-31 05:20 AEDT",
-  "lastUpdatedDate": "2026-12-31",
+  "lastUpdated": "2026-12-31T18:20:34Z",
+  "lastUpdatedSydney": "2027-01-01 05:20 AEDT",
+  "lastUpdatedDate": "2027-01-01",
   "featuredPapers": [
     {
       "id": "43076208",
@@ -1019,137 +1019,106 @@
     }
   ],
   "funFact": {
-    "category": "pharmacology",
-    "fact": "Warfarin was originally developed as rat poison in the 1940s. It started being used in humans after a US army recruit attempted suicide by eating rat poison and survived — which made researchers think, 'hang on, maybe we can control the dose.' One of pharmacology's weirder origin stories."
+    "category": "cardiac",
+    "fact": "VF is the most common initial rhythm in out-of-hospital cardiac arrest — and survival drops roughly 10% for every single minute defibrillation is delayed. Every minute. Not exaggerating."
   },
   "tldr": {
-    "date": "2026-12-31",
-    "paperCount": 15,
-    "summary": "A UK registry of 5307 cardiac arrests found the decision to attempt resuscitation tracked with the attending paramedic's own characteristics — sex pairing, part-time work, case volume — and a global review found women in arrest are less likely to get a bystander AED.",
+    "date": "2027-01-01",
+    "paperCount": 3,
+    "summary": "Headline: an 18,238-patient Australian cohort found prehospital recognition of heart failure linked to lower 30-day mortality, with prehospital GTN possibly explaining part of it — yet only one in four was recognised. Also: shame memories track with PTSD in UK paramedics, and an AU/NZ viewpoint on mental health crisis response as police step back.",
     "highlights": [
       {
-        "id": "10.1016/j.resplu.2026.101598",
-        "pmid": "",
-        "doi": "10.1016/j.resplu.2026.101598",
-        "title": "Paramedic traits linked to resuscitation attempts",
-        "journal": "Resuscitation Plus",
-        "note": "Resuscitation was withheld in 61.7% of arrests; part-time work pattern (OR 0.76), longer length of service (OR 0.98 per year) and higher personal OHCA case volume (OR 0.96) were each associated with lower odds of attempting resuscitation, and female paramedics attempted less often with female patients"
+        "id": "43258972",
+        "pmid": "43258972",
+        "doi": "10.1136/heartjnl-2026-328327",
+        "title": "Spotting heart failure early linked to better survival",
+        "journal": "Heart",
+        "note": "Heart failure was recognised prehospital in 25%; recognition was associated with lower in-hospital mortality (OR 0.77), lower 30-day mortality (HR 0.78) and shorter length of stay, and GTN was associated with lower mortality and shorter hospital stay"
       },
       {
-        "id": "43256848",
-        "pmid": "43256848",
-        "doi": "10.26444/aaem/224389",
-        "title": "Women get bystander AEDs less often in OHCA",
-        "journal": "Annals of Agricultural and Environmental Medicine",
-        "note": "In most included studies women were less likely than men to have a bystander AED applied; the disparity was greater in public spaces and remote locations, sometimes non-significant in private settings, and in some analyses disappeared after controlling for arrest location"
+        "id": "43257859",
+        "pmid": "43257859",
+        "doi": "10.1371/journal.pmen.0000802",
+        "title": "Shame memories track with PTSD in paramedics",
+        "journal": "PLOS Mental Health",
+        "note": "PTSD was negatively correlated with self-compassion and positively correlated with internalised shame and distress (DASS); the centrality of shame memories at work and in life correlated with PTSD and negatively with state self-compassion"
       },
       {
-        "id": "43256038",
-        "pmid": "43256038",
-        "doi": "10.29045/14784726.2026.12.11.3.44",
-        "title": "Real-time feedback linked to better paediatric ventilations",
-        "journal": "British Paramedic Journal",
-        "note": "Median insufflated volume was 94 ml with feedback vs 78 ml without, tidal volume 78 vs 60 ml, with both arms at 19 breaths per minute; feedback was associated with fewer hypo- and hyperventilated breaths and a higher share in the target range"
-      },
-      {
-        "id": "43254576",
-        "pmid": "43254576",
-        "doi": "10.1136/emermed-2025-215507",
-        "title": "Older patients less likely to get prehospital analgesia",
-        "journal": "Emergency Medicine Journal",
-        "note": "28% met the composite outcome of analgesia or documented pain-free status; odds were lower at ages 60–79 (aOR 0.78) and ≥80 (aOR 0.75) vs 40–59; pain intensity was documented in only 22%, and documentation was associated with 4.57-fold higher odds of the outcome"
-      },
-      {
-        "id": "43254573",
-        "pmid": "43254573",
-        "doi": "10.1136/emermed-2026-216254",
-        "title": "Dyspnoea: a $3.2 billion burden on Victorian care",
-        "journal": "Emergency Medicine Journal",
-        "note": "Mean per-episode cost $A10 436 ($A3.2 billion total, $A706 million a year), rising steeply with care intensity from $A1009 for EMS-only care to $A48 602 for ICU stays ≥48 hours; annual costs were led by LRTI ($A88m), COPD ($A81m), heart failure ($A65m) and non-specific dyspnoea ($A57m), with non-specific dyspnoea showing the steepest rise over time, and the top decile of episodes accounted for over 40% of spending."
-      },
-      {
-        "id": "43256037",
-        "pmid": "43256037",
-        "doi": "10.29045/14784726.2026.12.11.3.35",
-        "title": "Bariatric handling challenges common in UK survey",
-        "journal": "British Paramedic Journal",
-        "note": "86% reported handling challenges (logistical access, physical strain and communication barriers), 70% safety concerns and 34% an injury or near miss; of the 78% whose service provides bariatric equipment, 74% said it was not immediately accessible when needed, and 70% felt unprepared by current training and protocols."
-      },
-      {
-        "id": "10.29045/14784726.2026.12.11.3.54",
-        "pmid": "",
-        "doi": "10.29045/14784726.2026.12.11.3.54",
-        "title": "Eye ultrasound for raised ICP: promising, unproven",
-        "journal": "British Paramedic Journal",
-        "note": "Sensitivity 88–100% and specificity 42–95% depending on probe frequency and threshold; the most reliable measurements were 10 mm behind the globe with bilateral averaging; operator training and technique standardisation were critical to accuracy"
-      },
-      {
-        "id": "43256035",
-        "pmid": "43256035",
-        "doi": "10.29045/14784726.2026.12.11.3.15",
-        "title": "Ambulance staff flu vaccine attitudes are mixed",
-        "journal": "British Paramedic Journal",
-        "note": "Caring responsibilities (p=0.02) and increasing age (p=0.05) were associated with more positive views of the vaccine; patient-facing role and professional registration were not; qualitative themes covered protection offered, availability, scepticism, messaging and the impact of COVID-19"
-      },
-      {
-        "id": "43256008",
-        "pmid": "43256008",
-        "doi": "10.29045/14784726.2026.12.11.3.77",
-        "title": "UK ambulance research capacity growing, gaps remain",
-        "journal": "British Paramedic Journal",
-        "note": "All 11 survey respondents demonstrated strong awareness of research activity; 82% reported inter-professional research and 73% participation in externally funded studies; qualitative themes were research careers and job roles, funding and protected time, and training and supervision"
-      },
-      {
-        "id": "43256013",
-        "pmid": "43256013",
-        "doi": "10.29045/14784726.2026.12.11.3.62",
-        "title": "Paramedics consider cancer but training is thin",
-        "journal": "British Paramedic Journal",
-        "note": "Respondents most commonly considered cancer as a differential monthly; urgent care specialists reported more frequent consideration and higher confidence; initial training and ambulance guidelines were rated low-value, while public campaigns, informal sources and postgraduate education scored higher"
-      },
-      {
-        "id": "10.1016/j.amj.2026.07.004",
-        "pmid": "",
-        "doi": "10.1016/j.amj.2026.07.004",
-        "title": "Crew education linked to faster HEMS-ECPR scenes",
-        "journal": "Air Medical Journal",
-        "note": "HEMS scene time 9.6 vs 24.8 minutes (p<.001), needle-stick to ECMO 3.8 vs 6.6 minutes (p=.019) and low-flow time 72.0 vs 90.8 minutes (p=.04); survival to discharge 28.6% vs 25.0% (p=1.00)"
-      },
-      {
-        "id": "43254435",
-        "pmid": "43254435",
-        "doi": "10.1016/j.amj.2026.10.003",
-        "title": "AI across the ECPR pathway: a narrative map",
-        "journal": "Air Medical Journal",
-        "note": "Describes AI applications at each ECPR stage — arrest recognition, smart-defibrillator diagnosis, resource allocation, closed-loop physiological control, AI-assisted cannulation and post-arrest ECMO management — which the authors argue may collectively improve timely access to ECPR, reduce cognitive workload and expand access to specialised expertise; no primary data are presented."
-      },
-      {
-        "id": "10.1016/j.amj.2026.08.008",
-        "pmid": "",
-        "doi": "10.1016/j.amj.2026.08.008",
-        "title": "A primer on transporting ECMO and VAD patients",
-        "journal": "Air Medical Journal",
-        "note": "Covers cardiovascular physiology, ECMO equipment, cannulation and modes, balloon-pump physiology and indications, durable and temporary VADs, and transport-specific monitoring — highlighting that MCS is not a required competency in current EMS education standards"
-      },
-      {
-        "id": "10.1016/j.amj.2026.09.002",
-        "pmid": "",
-        "doi": "10.1016/j.amj.2026.09.002",
-        "title": "Bleeding common during interfacility ECMO transport",
-        "journal": "Air Medical Journal",
-        "note": "41 of 69 (59.4%) received a transfusion during transport and 21 (30.4%) received more than two units of packed red cells; transfusion was associated with postcardiotomy shock, open chest, lower pretransport haemoglobin, higher INR, vasoactive infusion and recent transfusion; any transfusion was not associated with in-hospital mortality, but more than two units was associated with lower survival to decannulation (p=.01); no deaths or major equipment failures occurred during transport"
-      },
-      {
-        "id": "10.1016/j.amj.2026.10.007",
-        "pmid": "",
-        "doi": "10.1016/j.amj.2026.10.007",
-        "title": "Early experience: nurse-augmented critical care transport",
-        "journal": "Air Medical Journal",
-        "note": "Devices transported included 20 intra-aortic balloon pumps, 4 Impella-based configurations and 2 ECMO runs (one venovenous, one venoarterial with Impella); despite 53% on vasopressors and 28.9% ventilated, only 1 patient (1.2%) needed a major transport-related emergency intervention, with median activation-to-departure of 39 minutes (IQR 25–60.5), median transport duration 198 minutes and distances of 10–195 miles."
+        "id": "43259623",
+        "pmid": "43259623",
+        "doi": "10.1177/00048674261517707",
+        "title": "Mental health crisis response as police step back",
+        "journal": "The Australian and New Zealand Journal of Psychiatry",
+        "note": "No single crisis-response configuration is established as consistently preferable; the authors describe siloed ambulance and mental health services collectively leaving people without care as 'multilateral reactive disengagement', propose capability-based collaborative care with clear escalation pathways and interagency accountability, and argue success should be judged on quality, safety, equity and continuity of care rather than raw reductions in police attendance or ED conveyance."
       }
     ]
   },
   "dailyUpdates": [
+    {
+      "date": "2027-01-01",
+      "papers": [
+        {
+          "id": "43258972",
+          "title": "Impact of prehospital recognition and treatment initiation on outcomes in ambulance-transported acute heart failure",
+          "journal": "Heart",
+          "date": "2027-01-01",
+          "pmid": "43258972",
+          "doi": "10.1136/heartjnl-2026-328327",
+          "summary": "An Australian population-based cohort of 18,238 ambulance-transported dyspnoea patients later diagnosed with heart failure found paramedics recognised it prehospital in only 25%, and recognition was associated with lower 30-day mortality (HR 0.78), with greater prehospital GTN use possibly explaining part of the association.",
+          "relevance": "🟢 High — A large population-based Australian cohort of a presentation paramedics manage daily, built on therapies already standard across Australian ambulances.",
+          "pubDate": "2026-12-30",
+          "topic": "Cardiac (non-arrest)",
+          "studyType": "Cohort",
+          "design": "Population-based propensity-matched cohort",
+          "n": "18,238 adults transported by ambulance with dyspnoea, later diagnosed with heart failure",
+          "finding": "Heart failure was recognised prehospital in 25%; recognition was associated with lower in-hospital mortality (OR 0.77), lower 30-day mortality (HR 0.78) and shorter length of stay, and GTN was associated with lower mortality and shorter hospital stay",
+          "caveat": "Observational — recognised patients were older and more distressed, so unmeasured confounding could bias the survival association, and the mediation analysis pointing to GTN was exploratory",
+          "bottomLine": "Hypothesis-generating",
+          "shortTitle": "Spotting heart failure early linked to better survival",
+          "learningGoal": "Recognise acute heart failure earlier in dyspnoeic patients and weigh prehospital GTN use against risks."
+        },
+        {
+          "id": "43257859",
+          "title": "Mental health in paramedics memories of shame & acceptance",
+          "journal": "PLOS Mental Health",
+          "date": "2027-01-01",
+          "pmid": "43257859",
+          "doi": "10.1371/journal.pmen.0000802",
+          "summary": "A UK mixed-methods study of 63 paramedics found that central autobiographical memories of shame, at work and in life, correlated with PTSD symptom severity, while self-compassion was negatively correlated with PTSD.",
+          "relevance": "🟡 Medium — An occupational finding from a UK paramedic workforce that reads across to Australian services, but it is a small cross-sectional snapshot of associations only.",
+          "pubDate": "2026-12-30",
+          "topic": "Workforce & wellbeing",
+          "studyType": "Cross-sectional",
+          "design": "Mixed-methods cross-sectional study (five validated scales plus autobiographical memory recall)",
+          "n": "63 paramedics",
+          "finding": "PTSD was negatively correlated with self-compassion and positively correlated with internalised shame and distress (DASS); the centrality of shame memories at work and in life correlated with PTSD and negatively with state self-compassion",
+          "caveat": "Small cross-sectional sample with no follow-up, so it cannot show whether shame memories contribute to developing PTSD or merely travel with it",
+          "bottomLine": "Hypothesis-generating",
+          "shortTitle": "Shame memories track with PTSD in paramedics",
+          "learningGoal": "Understand how shame memories and self-compassion relate to psychological risk in paramedic practice."
+        },
+        {
+          "id": "43259623",
+          "title": "A turning point for mental health crisis response in Australia and Aotearoa New Zealand: Police withdrawal and reactive disengagement or collaborative leadership and shared responsibility?",
+          "journal": "The Australian and New Zealand Journal of Psychiatry",
+          "date": "2027-01-01",
+          "pmid": "43259623",
+          "doi": "10.1177/00048674261517707",
+          "summary": "An Australian and Aotearoa New Zealand viewpoint argues that as police withdraw from mental health crisis response, ambulance–mental health partnerships and co-response models need genuinely collaborative design, warning that siloed services acting alone can leave people without care.",
+          "relevance": "🟡 Medium — Written about Australian and NZ crisis reform where ambulance services are central, but it is a viewpoint arguing a position rather than data on what works.",
+          "pubDate": "2026-12-31",
+          "topic": "Operations & systems",
+          "studyType": "Other",
+          "design": "Commentary / position piece",
+          "n": "Not reported",
+          "finding": "No single crisis-response configuration is established as consistently preferable; the authors describe siloed ambulance and mental health services collectively leaving people without care as 'multilateral reactive disengagement', propose capability-based collaborative care with clear escalation pathways and interagency accountability, and argue success should be judged on quality, safety, equity and continuity of care rather than raw reductions in police attendance or ED conveyance.",
+          "caveat": "A viewpoint with no new data — the authors themselves note that no single crisis-response configuration is established as consistently preferable.",
+          "bottomLine": "Context only",
+          "shortTitle": "Mental health crisis response as police step back",
+          "learningGoal": "Understand how collaborative ambulance and mental health crisis response can be designed with clear escalation pathways and shared accountability."
+        }
+      ]
+    },
     {
       "date": "2026-12-31",
       "papers": [
@@ -5349,71 +5318,6 @@
           "learningGoal": "Understand how street design choices and emergency response access can be reconciled through shared standards in Australian systems."
         }
       ]
-    },
-    {
-      "date": "2026-12-02",
-      "papers": [
-        {
-          "id": "43115170",
-          "title": "Exploring self-stigma, trauma-related shame, and self-compassion among treatment-seeking first responders with work-related PTSD",
-          "journal": "Frontiers in Psychiatry",
-          "date": "2026-12-02",
-          "pmid": "43115170",
-          "doi": "10.3389/fpsyt.2026.2010901",
-          "summary": "A Dutch cross-sectional study of 30 treatment-seeking first responders with work-related PTSD found 41% met the cutoff for high self-stigma, which was strongly associated with trauma-related shame (r = 0.75) and lower self-compassion (r = -0.67).",
-          "relevance": "🟡 Medium — Small Dutch sample drawn mostly from police, not ambulances, but shame and self-stigma around seeking help for PTSD are the same barriers paramedics face here.",
-          "pubDate": "2026-11-16",
-          "topic": "Workforce & wellbeing",
-          "studyType": "Cross-sectional",
-          "design": "Cross-sectional survey with correlation analysis and qualitative content analysis of open-ended prompts",
-          "n": "30 treatment-seeking first responders with work-related PTSD (mostly police officers)",
-          "finding": "12 of 29 participants with data (41.4%, 95% CI 25.5–59.3%) met the high self-stigma cutoff; self-stigma correlated with trauma-related shame (r = 0.75) and inversely with self-compassion (r = -0.67); both shame and low self-compassion were associated with greater PTSD severity",
-          "caveat": "Very small cross-sectional sample, predominantly police officers, so the numbers may not generalise to paramedics",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "Self-stigma common in first responders seeking PTSD care",
-          "learningGoal": "Recognise how self-stigma and trauma-related shame may affect paramedics seeking support for work-related PTSD."
-        },
-        {
-          "id": "43114097",
-          "title": "The HEMS effectiveness triad: a conceptual framework integrating policy, operations, and clinical capability",
-          "journal": "International Journal of Emergency Medicine",
-          "date": "2026-12-02",
-          "pmid": "43114097",
-          "doi": "10.1186/s12245-026-01447-z",
-          "summary": "A multinational conceptual paper proposes the HEMS Effectiveness Triad, arguing helicopter EMS performance should be analysed through interacting policy, operations and clinical capability domains rather than physician-versus-paramedic staffing alone.",
-          "relevance": "🟡 Medium — Speaks to the same physician-vs-paramedic crewing debate running through Australian HEMS, but it is an unvalidated framework with no data behind it.",
-          "pubDate": "2026-11-27",
-          "topic": "Operations & systems",
-          "studyType": "Other",
-          "design": "Conceptual systems-analysis framework (expert discussion paper, physician-staffed and mixed HEMS contexts)",
-          "n": "Not reported",
-          "finding": "No empirical results — the Triad positions staffing within governance, operational and mission context, and the authors state it is not yet validated and is not a predictive model",
-          "caveat": "Purely conceptual and unvalidated; the authors themselves warn against treating it as evidence",
-          "bottomLine": "Context only",
-          "shortTitle": "HEMS effectiveness framed as policy–operations–capability triad",
-          "learningGoal": "Understand how governance, operational context and crew capability interact to shape effective helicopter EMS delivery."
-        },
-        {
-          "id": "10.1016/j.resplu.2026.101574",
-          "title": "Foot-Based Chest Compressions as a Fatigue-Sparing Switch During Simulated Cardiopulmonary Resuscitation: A Randomized Trial",
-          "journal": "Resuscitation Plus",
-          "date": "2026-12-02",
-          "pmid": "",
-          "doi": "10.1016/j.resplu.2026.101574",
-          "summary": "In a Swiss single-centre randomised simulation study of 96 rescuers, switching to foot-based chest compressions after 2 minutes of manual CPR produced similar device-derived CPR Quality Index scores to continuing manual compressions, with less rescuer fatigue but poorer chest-wall recoil.",
-          "relevance": "🟡 Medium — Australian paramedics occasionally face scenarios where rescuer rotation is impossible, and a fatigue-sparing alternative compression technique could be useful; however, this is simulated manikin data from a single centre, not evidence for changing resuscitation practice, and reduced full recoil warrants caution.",
-          "pubDate": "2026-12",
-          "topic": "Cardiac arrest",
-          "studyType": "Simulation",
-          "design": "Prospective single-centre randomised parallel-group simulation study",
-          "n": "96 simulated CPR participants (48 per group)",
-          "finding": "CPR Quality Index did not differ between foot-based and manual groups (77.56 ± 14.20 vs 77.83 ± 15.74, p = 0.94); complete chest-wall recoil was lower with foot compressions (66.79 ± 38.81% vs 79.92 ± 30.28%, p = 0.04), with smaller heart-rate change (21.85 ± 13.68 vs 30.81 ± 13.02 beats/min, p = 0.003) and lower self-rated fatigue (3.35 ± 1.95 vs 4.02 ± 1.70, p = 0.04).",
-          "caveat": "Single-centre manikin simulation with healthy rescuers, short 2-minute cycles, and an exploratory design that the authors state does not establish equivalence or non-inferiority to manual CPR.",
-          "bottomLine": "Hypothesis-generating",
-          "shortTitle": "Foot-based compressions trialled as fatigue-sparing CPR switch",
-          "learningGoal": "Weigh whether foot-based chest compressions are a credible fatigue-sparing switch during prolonged resuscitation."
-        }
-      ]
     }
   ],
   "weeklyTldr": {
@@ -5509,21 +5413,21 @@
   },
   "archive": {
     "url": "data/papers-archive.json",
-    "version": "2026-12-30T18:20:34Z",
-    "days": 137,
-    "papers": 784,
+    "version": "2026-12-31T18:20:34Z",
+    "days": 138,
+    "papers": 787,
     "from": "2026-04-21",
-    "to": "2026-12-01",
+    "to": "2026-12-02",
     "topics": {
       "Airway & ventilation": 32,
       "Cardiac (non-arrest)": 23,
-      "Cardiac arrest": 216,
+      "Cardiac arrest": 217,
       "Education & preparedness": 1,
       "Education & training": 51,
       "Mental health (patients)": 9,
       "Obstetrics": 8,
       "Older people": 5,
-      "Operations & systems": 135,
+      "Operations & systems": 136,
       "Other": 17,
       "Paediatrics": 59,
       "Pain & sedation": 15,
@@ -5532,7 +5436,7 @@
       "Stroke & neuro": 28,
       "Toxicology": 16,
       "Trauma": 104,
-      "Workforce & wellbeing": 41
+      "Workforce & wellbeing": 42
     }
   }
 }
