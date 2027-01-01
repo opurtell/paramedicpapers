@@ -1,7 +1,7 @@
 {
-  "lastUpdated": "2026-12-31T18:20:34Z",
-  "lastUpdatedSydney": "2027-01-01 05:20 AEDT",
-  "lastUpdatedDate": "2027-01-01",
+  "lastUpdated": "2027-01-01T18:20:34Z",
+  "lastUpdatedSydney": "2027-01-02 05:20 AEDT",
+  "lastUpdatedDate": "2027-01-02",
   "featuredPapers": [
     {
       "id": "43076208",
@@ -87,25 +87,25 @@
       "learningGoal": "Understand how brief on-shift nap strategies can support cardiovascular recovery during night shift work."
     },
     {
-      "id": "10.1016/j.resplu.2026.101593",
-      "title": "Call-to-defibrillation time and neurological outcomes in out-of-hospital cardiac arrest with firefighter involvement under a dual-dispatch system: a nationwide study in Japan",
-      "journal": "Resuscitation Plus",
-      "date": "2026-12-24",
-      "pmid": "",
-      "doi": "10.1016/j.resplu.2026.101593",
-      "summary": "A Japanese nationwide registry of 4,215 adults whose OHCA was defibrillated with firefighter involvement found each extra minute of call-to-defibrillation time was associated with lower odds of good neurological outcome at one month (aOR 0.86), and only 3.1% were shocked within five minutes.",
-      "relevance": "🟢 High — Early defibrillation is core Australian practice, and the residual treatment-time gap in a dual-dispatch system is relevant to first-response planning here.",
-      "featuredReason": "Early defibrillation is core Australian practice, and the residual treatment-time gap in a dual-dispatch system is relevant to first-response planning here.",
-      "pubDate": "2026-12",
-      "topic": "Cardiac arrest",
-      "studyType": "Registry",
-      "design": "Retrospective nationwide registry cohort",
-      "n": "4,215 adults with OHCA defibrillated with firefighter involvement (Japan, 2014–2021)",
-      "finding": "Each extra minute of call-to-defibrillation time was associated with lower odds of favourable neurological outcome at 1 month (aOR 0.86, 95% CI 0.83–0.89, averaged across the observed range); times peaked at 8–9 minutes and only 3.1% were defibrillated within 5 minutes. Firefighter involvement was faster than EMS-only defibrillation (median 10 vs 12 min; shocks after 15 min 6.7% vs 31.2%); 14.2% had a favourable outcome.",
-      "caveat": "Retrospective registry; the association was non-linear and imprecise in the earliest minutes, so the per-minute figure is an average rather than a fixed effect, and residual confounding remains",
-      "bottomLine": "Supports current practice",
-      "shortTitle": "Faster firefighter defibrillation linked to better outcomes",
-      "learningGoal": "Strengthen my judgement on minimising call-to-defibrillation intervals in out-of-hospital cardiac arrest."
+      "id": "43196846",
+      "title": "Prehospital Airway Control Trial (PACT): Design and Methods",
+      "journal": "Prehospital Emergency Care",
+      "date": "2026-12-17",
+      "pmid": "43196846",
+      "doi": "10.1080/10903127.2026.2741267",
+      "summary": "A US multicentre stepped-wedge RCT protocol randomising 24 EMS agencies to a supraglottic-airway-first strategy versus standard invasive airway management in adult trauma patients, with 24-hour survival as the primary outcome — results not yet published.",
+      "relevance": "🟡 Medium — Drug-assisted intubation in trauma is an intensive care paramedic skill in most Australian services, while supraglottic airways are standard — whichever strategy wins will shape airway guidelines here.",
+      "featuredReason": "Drug-assisted intubation in trauma is an intensive care paramedic skill in most Australian services, while supraglottic airways are standard — whichever strategy wins will shape airway guidelines here.",
+      "pubDate": "2026-12-16",
+      "topic": "Airway & ventilation",
+      "studyType": "RCT",
+      "design": "Stepped-wedge cluster RCT protocol (open-label)",
+      "n": "12 sites, 24 EMS agencies; adults ≥15 needing an invasive airway after trauma",
+      "finding": "Not yet available — protocol paper; primary outcome is 24-hour survival, secondaries include survival to discharge and airway performance",
+      "caveat": "Protocol only; no results yet",
+      "bottomLine": "Context only",
+      "shortTitle": "SGA-first trauma airway trial: protocol",
+      "learningGoal": "Strengthen my judgement on airway strategy for trauma patients when supraglottic devices may outperform intubation."
     }
   ],
   "funFacts": [
@@ -1019,39 +1019,14 @@
     }
   ],
   "funFact": {
-    "category": "cardiac",
-    "fact": "VF is the most common initial rhythm in out-of-hospital cardiac arrest — and survival drops roughly 10% for every single minute defibrillation is delayed. Every minute. Not exaggerating."
+    "category": "history",
+    "fact": "The first recorded mouth-to-mouth was around 800 BC — the biblical Elisha breathing life back into a child. Modern CPR didn't come together until 1960. So for about 2,800 years, we just... didn't have a plan."
   },
   "tldr": {
-    "date": "2027-01-01",
-    "paperCount": 3,
-    "summary": "Headline: an 18,238-patient Australian cohort found prehospital recognition of heart failure linked to lower 30-day mortality, with prehospital GTN possibly explaining part of it — yet only one in four was recognised. Also: shame memories track with PTSD in UK paramedics, and an AU/NZ viewpoint on mental health crisis response as police step back.",
-    "highlights": [
-      {
-        "id": "43258972",
-        "pmid": "43258972",
-        "doi": "10.1136/heartjnl-2026-328327",
-        "title": "Spotting heart failure early linked to better survival",
-        "journal": "Heart",
-        "note": "Heart failure was recognised prehospital in 25%; recognition was associated with lower in-hospital mortality (OR 0.77), lower 30-day mortality (HR 0.78) and shorter length of stay, and GTN was associated with lower mortality and shorter hospital stay"
-      },
-      {
-        "id": "43257859",
-        "pmid": "43257859",
-        "doi": "10.1371/journal.pmen.0000802",
-        "title": "Shame memories track with PTSD in paramedics",
-        "journal": "PLOS Mental Health",
-        "note": "PTSD was negatively correlated with self-compassion and positively correlated with internalised shame and distress (DASS); the centrality of shame memories at work and in life correlated with PTSD and negatively with state self-compassion"
-      },
-      {
-        "id": "43259623",
-        "pmid": "43259623",
-        "doi": "10.1177/00048674261517707",
-        "title": "Mental health crisis response as police step back",
-        "journal": "The Australian and New Zealand Journal of Psychiatry",
-        "note": "No single crisis-response configuration is established as consistently preferable; the authors describe siloed ambulance and mental health services collectively leaving people without care as 'multilateral reactive disengagement', propose capability-based collaborative care with clear escalation pathways and interagency accountability, and argue success should be judged on quality, safety, equity and continuity of care rather than raw reductions in police attendance or ED conveyance."
-      }
-    ]
+    "date": "2027-01-02",
+    "paperCount": 0,
+    "summary": "No new papers today.",
+    "highlights": []
   },
   "dailyUpdates": [
     {
@@ -5413,7 +5388,7 @@
   },
   "archive": {
     "url": "data/papers-archive.json",
-    "version": "2026-12-31T18:20:34Z",
+    "version": "2027-01-01T18:20:34Z",
     "days": 138,
     "papers": 787,
     "from": "2026-04-21",
