@@ -862,6 +862,7 @@ a.act { color: var(--accent); }
   .sidebar-head { display: flex; flex-direction: column; gap: 7px; }
   .wordmark { font-family: var(--serif); font-weight: 600; font-size: 1.25rem; line-height: 1; letter-spacing: -.01em; }
   .sidebar-head .kicker { margin-top: 0; }
+  .sidebar-head .site-logo { width: 40px; height: 40px; border-radius: 10px; margin-bottom: 7px; }
 
   .sidebar-nav { display: flex; flex-direction: column; gap: 2px; }
   .nav-item {

@@ -110,6 +110,9 @@ def render(html, site, head, extra=None):
     out = T_RE.sub(lambda m: escape(str(words[m.group(1)]), quote=False), out)
     out = H_RE.sub(lambda m: str(words[m.group(1)]), out)
     out = NAV_RE.sub(lambda m: nav_side(site) if m.group(1) == "SIDE" else nav_phone(site), out)
+    logo = site.get("logo")
+    out = out.replace("<!--LOGO-->", f'\n      <img class="site-logo" src="{escape(logo)}" alt="" width="40" height="40">'
+                      if logo else "", 1)
     out = out.replace("<body>", f'<body data-site-name="{escape(site["name"])}">', 1)
     out = out.replace('<nav class="tabbar"', f'<nav class="tabbar{siteframe.tabs_class(site)}"', 1)
     out = SEO_RE.sub(lambda m: m.group(1) + m.group(3), out)

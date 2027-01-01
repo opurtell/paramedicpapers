@@ -154,6 +154,7 @@ img { max-width: 100%; }
   .pp-side-head { display: flex; flex-direction: column; gap: 7px; text-decoration: none; }
   .pp-side-head .pp-word { font-size: 1.25rem; }
   .pp-side-head .pp-kick { margin: 0; }
+  .pp-side-head .pp-logo { width: 40px; height: 40px; border-radius: 10px; margin-bottom: 7px; }
   .pp-side-nav { display: flex; flex-direction: column; gap: 2px; }
   .pp-side-nav a, .pp-side-support {
     display: flex; align-items: center; gap: 11px; padding: 9px 11px; border-radius: 10px;
