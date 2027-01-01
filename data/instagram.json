@@ -1,6 +1,16 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "posts": [
+  {
+   "date": "2027-01-01",
+   "hook": "Only one in four heart failures gets spotted before hospital",
+   "permalink": "https://www.instagram.com/p/DhpRQr7E7y4/",
+   "cover": "https://social.paramedicpapers.com/covers/2027-01-01.jpg",
+   "papers": [
+    "43258972",
+    "43257859"
+   ]
+  },
   {
    "date": "2026-12-31",
    "hook": "Women in cardiac arrest are less likely to get an AED",
@@ -305,18 +315,6 @@
    "cover": "https://social.paramedicpapers.com/covers/2026-12-12-reel.jpg",
    "papers": [
     "10.1016/j.resplu.2026.101580"
-   ]
-  },
-  {
-   "date": "2026-12-11",
-   "hook": "Where a drone beats the ambulance to the defib",
-   "permalink": "https://www.instagram.com/p/DgzMlsYE55S/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-12-11.jpg",
-   "papers": [
-    "43160290",
-    "43162221",
-    "10.1016/j.resplu.2026.101580",
-    "43159089"
    ]
   }
  ]

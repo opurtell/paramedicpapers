@@ -1,22 +1,22 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "latest": [
   {
-   "key": "43256848",
-   "title": "Women get bystander AEDs less often in OHCA",
-   "topic": "Cardiac arrest",
-   "finding": "In most included studies women were less likely than men to have a bystander AED applied; the disparity was greater in public spaces and remote locations, sometimes non-significant in private settings, and in some analyses disappeared after controlling for arrest location"
+   "key": "43258972",
+   "title": "Spotting heart failure early linked to better survival",
+   "topic": "Cardiac (non-arrest)",
+   "finding": "Heart failure was recognised prehospital in 25%; recognition was associated with lower in-hospital mortality (OR 0.77), lower 30-day mortality (HR 0.78) and shorter length of stay, and GTN was associated with lower mortality and shorter hospital stay"
   },
   {
-   "key": "43254576",
-   "title": "Older patients less likely to get prehospital analgesia",
-   "topic": "Pain & sedation",
-   "finding": "28% met the composite outcome of analgesia or documented pain-free status; odds were lower at ages 60–79 (aOR 0.78) and ≥80 (aOR 0.75) vs 40–59; pain intensity was documented in only 22%, and documentation was associated with 4.57-fold higher odds of the outcome"
+   "key": "43257859",
+   "title": "Shame memories track with PTSD in paramedics",
+   "topic": "Workforce & wellbeing",
+   "finding": "PTSD was negatively correlated with self-compassion and positively correlated with internalised shame and distress (DASS); the centrality of shame memories at work and in life correlated with PTSD and negatively with state self-compassion"
   }
  ],
  "episode": {
-  "date": "2026-12-31",
-  "title": "Paramedic traits linked to resuscitation attempts · 31 Dec",
-  "page": "/episodes/2026-12-31/"
+  "date": "2027-01-01",
+  "title": "Spotting heart failure early linked to better survival · 1 Jan",
+  "page": "/episodes/2027-01-01/"
  }
 }
