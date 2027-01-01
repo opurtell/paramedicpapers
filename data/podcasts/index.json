@@ -1,5 +1,17 @@
 [
  {
+  "id": "resus-room",
+  "name": "The Resus Room",
+  "publisher": "Simon, Rob & James",
+  "focus": "UK emergency and prehospital evidence, papers of the month",
+  "region": "UK",
+  "site": "https://www.theresusroom.co.uk",
+  "art": "data/podcasts/art/resus-room.jpg",
+  "episodes": 295,
+  "latest": "2027-01-01",
+  "updated": "2027-01-01"
+ },
+ {
   "id": "prehospital-care-podcast",
   "name": "Pre-Hospital Care Podcast",
   "publisher": "Eoin Walker",
@@ -130,18 +142,6 @@
   "episodes": 237,
   "latest": "2026-12-18",
   "updated": "2026-12-19"
- },
- {
-  "id": "resus-room",
-  "name": "The Resus Room",
-  "publisher": "Simon, Rob & James",
-  "focus": "UK emergency and prehospital evidence, papers of the month",
-  "region": "UK",
-  "site": "https://www.theresusroom.co.uk",
-  "art": "data/podcasts/art/resus-room.jpg",
-  "episodes": 294,
-  "latest": "2026-12-15",
-  "updated": "2026-12-15"
  },
  {
   "id": "ambulance-insights",
