@@ -1,120 +1,120 @@
 {
- "id": "2026-12-28",
- "span": "21 – 28 Dec 2026",
- "created": "2026-12-28T00:01:36Z",
+ "id": "2027-01-01",
+ "span": "25 Dec – 1 Jan 2027",
+ "created": "2027-01-01T00:01:12Z",
  "est_minutes": 10,
  "questions": [
   {
-   "paper_id": "10.1016/j.resplu.2026.101593",
-   "short_title": "Faster firefighter defibrillation linked to better outcomes",
+   "paper_id": "43233390",
+   "short_title": "Adrenaline-first linked to better outcomes in shockable OHCA",
    "topic": "Cardiac arrest",
-   "question": "In this registry study of cardiac arrests defibrillated with firefighter involvement, what proportion received their shock within 5 minutes of the call?",
+   "question": "After propensity matching, which first post-defibrillation intervention was linked to better 1-month favourable neurological outcome in initially shockable cardiac arrest?",
    "options": [
-    "About 31%",
-    "About 14%",
-    "About 56%",
-    "About 3%"
-   ],
-   "answer": 3,
-   "explanation": "Only 3.1% were defibrillated within 5 minutes, showing a residual gap even in a dual-dispatch system. The registry design means selection and confounding can't be ruled out, though the finding supports current practice."
-  },
-  {
-   "paper_id": "43229892",
-   "short_title": "Bystander CPR in drowning: ventilations may matter",
-   "topic": "Cardiac arrest",
-   "question": "For drowning-induced cardiac arrest, why does the evidence point towards conventional CPR (with ventilations) rather than compression-only for bystanders?",
-   "options": [
-    "Compression-only CPR increases the risk of pulmonary aspiration in drowning patients",
-    "Drowning patients rarely have shockable rhythms, making compressions less important",
-    "Ventilations shorten the time to defibrillation in hypoxic arrests",
-    "Drowning arrests are primarily hypoxic, so restoring ventilation addresses the underlying cause"
-   ],
-   "answer": 3,
-   "explanation": "Because drowning arrests are mainly hypoxic, two of three comparative studies suggested conventional CPR was linked to better neurological outcomes, especially in children and younger patients. The evidence comes from only five observational studies with inconsistent results, so it's hypothesis-generating rather than settled."
-  },
-  {
-   "paper_id": "43239643",
-   "short_title": "Paediatric trauma analgesia safe, evidence base thin",
-   "topic": "Paediatrics",
-   "question": "According to this systematic review, what was reported about serious adverse events with ketamine, fentanyl or morphine for analgesia in injured children?",
-   "options": [
-    "Serious adverse events were limited to ketamine",
-    "Serious adverse events were comparable to adults",
-    "Serious adverse events occurred mainly in young children",
-    "No serious adverse events were reported"
-   ],
-   "answer": 3,
-   "explanation": "Across the 14 studies, all three agents were effective with only relatively common minor side effects, and no serious adverse events were reported. The evidence is thin in major trauma, young children and the prehospital setting, so this safety picture may not hold for the sickest kids."
-  },
-  {
-   "paper_id": "10.1016/j.resplu.2026.101595",
-   "short_title": "Paediatric chest size diverges from CPR depth targets",
-   "topic": "Paediatrics",
-   "question": "When children's actual chest depth (one-third APD) was compared with AHA centimetre-based compression depth targets, roughly what proportion met the recommended depths?",
-   "options": [
-    "Around 55-58%, meaning many would fall short",
-    "Only about 25% of both groups",
-    "About 90% of both infants and children",
-    "Nearly all children but only half of infants"
+    "Adrenaline first",
+    "Advanced airway first",
+    "Both gave identical outcomes",
+    "Whichever came within 1 minute of defibrillation"
    ],
    "answer": 0,
-   "explanation": "Only 58% of infants and 55% of children 1-8 years had a one-third chest depth meeting the centimetre targets. Depths were measured on supine radiographs, not during CPR, and no outcomes were linked, so it supports current practice rather than demanding a change."
+   "explanation": "After matching, adrenaline-first patients had better neurological outcomes (10.0% vs 7.2%). It's observational data, so the authors caution the association doesn't prove which intervention to prioritise."
   },
   {
-   "paper_id": "43214541",
-   "short_title": "What UK ambulance decarbonisation actually looks like",
-   "topic": "Operations & systems",
-   "question": "What gap did this review highlight in ambulance service decarbonisation efforts?",
+   "paper_id": "10.1016/j.resplu.2026.101590",
+   "short_title": "AED usability varies for untrained bystanders",
+   "topic": "Cardiac arrest",
+   "question": "What did the study find when untrained bystanders used four different public-access AEDs?",
    "options": [
-    "Ambulance services had no published decarbonisation plans",
-    "Strategies were proposed but rarely implemented or evaluated",
-    "Emissions reporting was impossible under current technology",
-    "Frontline staff opposed environmental initiatives on cultural grounds"
-   ],
-   "answer": 1,
-   "explanation": "The academic literature mostly proposed strategies with little implementation or evaluation, so there is no outcome evidence on what works. This is a scoping review of largely unevaluated initiatives, so it offers context rather than proof."
-  },
-  {
-   "paper_id": "10.14744/eamr.2026.72687",
-   "short_title": "Prior stroke doesn't speed up hospital arrival",
-   "topic": "Stroke & neuro",
-   "question": "A cohort study compared acute stroke patients with and without a prior stroke. What did it find about arriving within 4.5 hours of symptom onset?",
-   "options": [
-    "Patients with a prior stroke arrived within 4.5 hours more often",
-    "Arrival within 4.5 hours was similar in both groups",
-    "First-time stroke patients arrived within 4.5 hours more often",
-    "Only younger patients with prior stroke arrived early"
-   ],
-   "answer": 1,
-   "explanation": "The proportion arriving within 4.5 hours was the same regardless of stroke history, and prior stroke also didn't predict functional outcome. Keep in mind this was a single-centre study measuring delay only to hospital arrival, so EMS-specific intervals weren't separated out."
-  },
-  {
-   "paper_id": "10.1177/27536386261518138",
-   "short_title": "High first-pass intubation success in South African trauma",
-   "topic": "Airway & ventilation",
-   "question": "In this South African prehospital intubation cohort, which factor was associated with first-pass failure?",
-   "options": [
-    "Use of rapid sequence induction",
-    "Night-time intubation",
-    "A difficult airway classification",
-    "Trauma as the reason for intubation"
+    "Performance was similar across all devices",
+    "Most bystanders could not deliver a shock",
+    "Task timing and completion differed by device",
+    "One device stood out as clearly best"
    ],
    "answer": 2,
-   "explanation": "Difficult airway classification (and complications) predicted first-pass failure, but trauma itself did not. Keep in mind this was a retrospective single-service database with a trauma-dominant case mix, so the findings are hypothesis-generating."
+   "explanation": "Task completion and timing for pad placement, shock delivery and starting CPR varied across devices, as did self-rated confidence. It was exploratory with a modest sample and a non-validated confidence survey, so no best device can be named."
   },
   {
-   "paper_id": "10.1186/s12873-026-01906-z",
-   "short_title": "Non-technical skill priorities differ by paramedic level",
-   "topic": "Education & training",
-   "question": "Which non-technical skills did specialist level paramedics rate most highly in the Delphi study?",
+   "paper_id": "43256038",
+   "short_title": "Real-time feedback linked to better paediatric ventilations",
+   "topic": "Airway & ventilation",
+   "question": "In this simulation study, what effect did real-time ventilation feedback have on clinicians ventilating a paediatric manikin?",
    "options": [
-    "Scene management and stress coping",
-    "Leadership, integrity and professionalism",
-    "Communication under pressure and teamwork",
-    "Empathy and compassion"
+    "They delivered larger volumes with fewer breaths outside the target range",
+    "They reduced the total number of ventilations delivered per scenario",
+    "They showed no change in volume but improved breath rate",
+    "They ventilated more slowly, dropping below 19 breaths per minute"
+   ],
+   "answer": 0,
+   "explanation": "Median insufflated volume rose from 78 to 94 ml and tidal volume from 60 to 78 ml, with far more breaths in target. Because every participant did the feedback scenario second, some of that improvement may just be getting familiar with the manikin."
+  },
+  {
+   "paper_id": "10.1080/10903127.2026.2783653",
+   "short_title": "Wrist vibration during naps linked to better BP dipping",
+   "topic": "Workforce & wellbeing",
+   "question": "In this crossover trial, wrist-worn vibrotactile stimulation during an on-shift nap changed what?",
+   "options": [
+    "Attention lapses on vigilance testing after the nap",
+    "Both sleep duration and blood pressure dipping during the nap",
+    "Sleep duration during the 5-hour recovery sleep, but not during the nap",
+    "Blood pressure dipping during the nap, but not how long workers slept"
+   ],
+   "answer": 3,
+   "explanation": "Sleep duration was essentially unchanged in both nap and recovery, but systolic and diastolic dipping during the nap were greater with stimulation. It was a small laboratory proof-of-concept with a simulated shift, and only about half the participants were EMS clinicians, so the findings are hypothesis-generating."
+  },
+  {
+   "paper_id": "43235064",
+   "short_title": "Simple prehospital score flags early death in older trauma",
+   "topic": "Trauma",
+   "question": "Which prehospital variables made up the simple score for predicting 24-hour mortality in older trauma patients?",
+   "options": [
+    "Facial injury, chest injury, anticoagulant use and oxygen support",
+    "Age, systolic blood pressure, GCS and fall mechanism",
+    "Mechanism of injury, tachycardia, multiple injuries and transport time",
+    "Fall mechanism, facial injury, multiple injuries and oxygen support"
+   ],
+   "answer": 3,
+   "explanation": "The score was built from fall mechanism, facial injury, multiple injuries and oxygen support, all routinely available prehospital variables. It's only internally validated in a single Thai centre, so it's hypothesis-generating until tested externally."
+  },
+  {
+   "paper_id": "43236910",
+   "short_title": "Simulation exposes gaps in recognising bleeding shock",
+   "topic": "Education & training",
+   "question": "Despite strong ITLS primary survey scores in this simulation study, what critical step did no participant take?",
+   "options": [
+    "Administering tranexamic acid",
+    "Requesting a trauma team activation",
+    "Applying a tourniquet to a limb bleed",
+    "Checking the patient's blood glucose"
+   ],
+   "answer": 0,
+   "explanation": "Nobody gave tranexamic acid, and many also missed recognising exsanguinating haemorrhage or declaring load-and-go. Keep in mind this was simulated checklist performance in the Indian EMS context, so it doesn't tell us how Australian crews would perform."
+  },
+  {
+   "paper_id": "43233025",
+   "short_title": "AI trauma mortality prediction from prehospital variables",
+   "topic": "Trauma",
+   "question": "A modelling study built an AI tool to predict trauma mortality from prehospital variables. What's the main reason to treat this as context only rather than something ready for clinical use?",
+   "options": [
+    "Cross-validation was replaced by a single train-test split, inflating the results",
+    "No performance figures were reported and the model has not been externally validated",
+    "It relied on hospital data rather than variables collected before arrival",
+    "It used only tree-based models, which cannot handle extreme outcome imbalance"
    ],
    "answer": 1,
-   "explanation": "Specialist level paramedics placed greater emphasis on leadership, integrity, ethical behaviour and professionalism. Crew-leader level prioritised scene management and interpersonal skills instead, and the findings come from 40 paramedics in one urban service."
+   "explanation": "The ensemble performed best, but no AUROC or accuracy values appear in the abstract, and there was no external validation. Until it's tested on a different dataset with reported performance, it stays a proof of concept."
+  },
+  {
+   "paper_id": "43237023",
+   "short_title": "Patient hesitation, not transport, drives ACS delay",
+   "topic": "Cardiac (non-arrest)",
+   "question": "In this ACS prehospital delay study, which component made up the larger share of the total delay?",
+   "options": [
+    "Referral processing time",
+    "Transport delay",
+    "Patient decision time",
+    "Time spent in the emergency department"
+   ],
+   "answer": 2,
+   "explanation": "Patient decision time (190 ± 140 min) outweighed transport delay (110 ± 85 min), so most of the 300-minute delay happened before anyone called for help. Keep in mind it's single-centre Indian data with referral pathways that differ from Australia."
   }
  ]
 }
