@@ -116,7 +116,8 @@
        that change nothing here: an F:name pair wraps a part a site without
        feature "name" drops; an IFNOT:name comment holds markup only a site
        WITHOUT that feature shows; T:key and H:key pairs hold wording each site
-       replaces; NAV:SIDE and NAV:PHONE wrap the tabs each site rebuilds.
+       replaces; NAV:SIDE and NAV:PHONE wrap the tabs each site rebuilds;
+       LOGO becomes the site's logo image when its settings name one.
        Keep every pair balanced (python3 tools/siteapp.py --check). -->
   <a class="skip-link" href="#main">Skip to content</a>
 
@@ -164,7 +165,7 @@
   <!-- Desktop-only sidebar (hidden below 960px). The masthead actions are
        moved into #sidebar-foot by js/app.js at the desktop breakpoint. -->
   <aside class="sidebar" id="sidebar">
-    <div class="sidebar-head">
+    <div class="sidebar-head"><!--LOGO-->
       <p class="wordmark"><!--T:name-->Paramedic Papers<!--/T--></p>
       <p class="kicker"><!--T:kicker-->Prehospital research scan<!--/T--></p>
     </div>

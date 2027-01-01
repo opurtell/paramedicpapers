@@ -11,6 +11,7 @@ One copy, used by:
 Each site describes itself with a site.json-shaped dict (paramedicpapers.com:
 /site.json here; Journal Club: sites/<slug>/site.json on greg). The frame reads:
   name, kicker                      masthead and sidebar wording
+  logo                              optional: logo image above the sidebar name
   features.pd / .podcast / .cpd     which tabs the site has
   features.support                  Support link in sidebar, heart in masthead
   frame.side_links                  extra sidebar links under the tabs
@@ -86,9 +87,11 @@ def top(site, label, current=None, sub=None, support_page=False):
         side_support = f'\n  <a class="pp-side-support" href="/support.html"{sup}>{icon("heart")}Support the site</a>'
         heart = (f'\n    <a class="pp-ib pp-heart" href="/support.html"{sup} aria-label="Support {name}" '
                  f'title="Support {name}">{icon("heart")}</a>')
+    logo = site.get("logo")
+    mark = f'<img class="pp-logo" src="{esc(logo)}" alt="" width="40" height="40">' if logo else ""
     nl = "\n"
     return f"""<aside class="pp-side" aria-label="{name}">
-  <a class="pp-side-head" href="/"><span class="pp-word">{name_t}</span><span class="pp-kick">{text(site["kicker"])}</span></a>
+  <a class="pp-side-head" href="/">{mark}<span class="pp-word">{name_t}</span><span class="pp-kick">{text(site["kicker"])}</span></a>
   <nav class="pp-side-nav" aria-label="App">
 {nl.join(nav)}
   </nav>{side_support}
