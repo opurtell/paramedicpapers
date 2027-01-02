@@ -1,6 +1,17 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "posts": [
+  {
+   "date": "2027-01-02",
+   "type": "reel",
+   "key": "2027-01-02-reel",
+   "hook": "Breathless patient. Hospital calls it heart failure. Crews recognise it 1 in 4 times.",
+   "permalink": "https://www.instagram.com/reel/DhrM07qpb52/",
+   "cover": "https://social.paramedicpapers.com/covers/2027-01-02-reel.jpg",
+   "papers": [
+    "43258972"
+   ]
+  },
   {
    "date": "2027-01-01",
    "hook": "Only one in four heart failures gets spotted before hospital",
@@ -304,17 +315,6 @@
     "43166672",
     "43159012",
     "43167821"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "type": "reel",
-   "key": "2026-12-12-reel",
-   "hook": "Infant CPR: two thumbs, one baby. Does it matter where you kneel?",
-   "permalink": "https://www.instagram.com/reel/Dg1IIp1ijxC/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-12-12-reel.jpg",
-   "papers": [
-    "10.1016/j.resplu.2026.101580"
    ]
   }
  ]
