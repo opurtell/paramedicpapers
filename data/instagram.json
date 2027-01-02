@@ -3,6 +3,15 @@
  "posts": [
   {
    "date": "2027-01-02",
+   "hook": "Ambulance antibiotics gave no survival benefit in sepsis · from the archive",
+   "permalink": "https://www.instagram.com/p/Dhr2Cv1k3qn/",
+   "cover": "https://social.paramedicpapers.com/covers/2027-01-02.jpg",
+   "papers": [
+    "43076168"
+   ]
+  },
+  {
+   "date": "2027-01-02",
    "type": "reel",
    "key": "2027-01-02-reel",
    "hook": "Breathless patient. Hospital calls it heart failure. Crews recognise it 1 in 4 times.",
@@ -303,18 +312,6 @@
    "cover": "https://social.paramedicpapers.com/covers/2026-12-13.jpg",
    "papers": [
     "43175551"
-   ]
-  },
-  {
-   "date": "2026-12-12",
-   "hook": "When the recovery position replaces CPR",
-   "permalink": "https://www.instagram.com/p/Dg1xX9rE1JJ/",
-   "cover": "https://social.paramedicpapers.com/covers/2026-12-12.jpg",
-   "papers": [
-    "43167601",
-    "43166672",
-    "43159012",
-    "43167821"
    ]
   }
  ]

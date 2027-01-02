@@ -1,22 +1,16 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "latest": [
   {
-   "key": "43258972",
-   "title": "Spotting heart failure early linked to better survival",
-   "topic": "Cardiac (non-arrest)",
-   "finding": "Heart failure was recognised prehospital in 25%; recognition was associated with lower in-hospital mortality (OR 0.77), lower 30-day mortality (HR 0.78) and shorter length of stay, and GTN was associated with lower mortality and shorter hospital stay"
-  },
-  {
-   "key": "43257859",
-   "title": "Shame memories track with PTSD in paramedics",
-   "topic": "Workforce & wellbeing",
-   "finding": "PTSD was negatively correlated with self-compassion and positively correlated with internalised shame and distress (DASS); the centrality of shame memories at work and in life correlated with PTSD and negatively with state self-compassion"
+   "key": "43076168",
+   "title": "Ambulance antibiotics gave no survival benefit in sepsis",
+   "topic": "Sepsis & infection",
+   "finding": "Hospital mortality 18.0% with ambulance IM ceftriaxone versus 18.4% with placebo, RR 0.97 (95% CI 0.81–1.17); all 17 secondary outcomes similar."
   }
  ],
  "episode": {
-  "date": "2027-01-01",
-  "title": "Spotting heart failure early linked to better survival · 1 Jan",
-  "page": "/episodes/2027-01-01/"
+  "date": "2027-01-02",
+  "title": "From the archive: Prehospital Antibiotics for Patients With Suspected Sepsis: The PITSTOP-Antibiotics… · 2 Jan",
+  "page": "/episodes/2027-01-02/"
  }
 }
