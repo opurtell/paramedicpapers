@@ -60,6 +60,8 @@ PAGES = {
     # Owner-only stats: also reads the podcast download counts from OP3, and
     # the API on localhost when run locally.
     "stats.html": {"connect-src": ["https://op3.dev", "http://localhost:8787"]},
+    # Owner inbox: greg's notices from the API (localhost when run locally).
+    "inbox.html": {"connect-src": ["http://localhost:8787"]},
 }
 
 SCRIPT = re.compile(r"<script(?P<attrs>[^>]*)>(?P<body>.*?)</script>", re.S)

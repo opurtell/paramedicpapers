@@ -2,7 +2,7 @@
 """App frame for the hand-written static pages.
 
 Writes the dashboard's masthead, phone tab bar, desktop sidebar and footer into
-about.html, support.html, privacy.html, 404.html and stats.html, between
+about.html, support.html, privacy.html, 404.html, stats.html and inbox.html, between
 the PP-FRAME markers. Styles: css/static.css "app frame"; behaviour:
 js/shell.js; icons: /icons.svg.
 
@@ -31,6 +31,7 @@ PAGES = {
     "privacy.html": ("Privacy", None, False),
     "404.html": ("Page not found", None, False),
     "stats.html": ("Site stats", None, False),
+    "inbox.html": ("Inbox", None, False),
 }
 
 
@@ -55,7 +56,7 @@ def block(name, html):
 
 def apply(page, text, label, current, support):
     blocks = [("TOP", top(label, current, support)), ("TABS", tabs(current))]
-    if page != "stats.html":  # owner-only page keeps its own data note
+    if page not in ("stats.html", "inbox.html"):  # owner-only pages keep their own data note
         blocks.append(("FOOT", foot(page)))
     for name, html in blocks:
         pat = re.compile(rf"<!-- PP-FRAME:{name}:START -->.*?<!-- PP-FRAME:{name}:END -->", re.S)

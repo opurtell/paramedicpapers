@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-adh5bTGOWphKt+D5i3dXD0nT2qcEN4ShhPNw7yFxGqY=' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://social.paramedicpapers.com; font-src 'self'; connect-src 'self' https://api.paramedicpapers.com https://audio.paramedicpapers.com https://cloudflareinsights.com https://static.cloudflareinsights.com http://localhost:8787; media-src 'self' https://audio.paramedicpapers.com https://op3.dev; frame-src https://join.paramedicpapers.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; require-trusted-types-for 'script'; trusted-types pp">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="text-scale" content="scale">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#FBFAF8" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121417" media="(prefers-color-scheme: dark)">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Inbox · Paramedic Papers</title>
+  <link rel="stylesheet" href="/css/fonts.css?v=1">
+  <link rel="stylesheet" href="/css/static.css?v=8">
+  <script src="/js/safe-html.js?v=1"></script>
+  <link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="icon-16.png">
+  <!-- Theme follows the device unless the reader chose Light or Dark
+       (pp:theme). Applied before first paint so there's no flash. -->
+  <script>
+    try {
+      (function (t) {
+        if (t !== 'light' && t !== 'dark') return;
+        document.documentElement.setAttribute('data-theme', t);
+        document.querySelector('meta[name="color-scheme"]').content = t;
+        document.querySelectorAll('meta[name="theme-color"]').forEach(function (m) {
+          m.content = t === 'dark' ? '#121417' : '#FBFAF8';
+        });
+      })(localStorage.getItem('pp:theme'));
+    } catch (e) {}
+  </script>
+  <style>
+    /* Tokens copied from css/style.css; this page stands alone. Owner-only:
+       the API (/api/admin/inbox) checks the signed-in email server-side,
+       so this file holds nothing private. Not linked, not in the sitemap. */
+    :root {
+      --bg: #FBFAF8; --surface: #FFFFFF; --ink: #14171A; --ink-2: #2A2E33; --ink-3: #5A6067;
+      --muted: #646A71; --line: #EAE8E3; --accent: #2F5FA8; --accent-2: #9DB5DC; --warm: #B34E2A; --warm-tint: #FAF0EA;
+      --up: #2E7D4F; --down: #B3412A;
+      --sans: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+      --serif: Newsreader, Georgia, serif;
+    }
+    :root[data-theme="dark"] {
+      --bg: #121417; --surface: #1A1D21; --ink: #ECEDEE; --ink-2: #D3D6D9; --ink-3: #A3A9B0;
+      --muted: #9097A0; --line: #2A2E33; --accent: #7DA2E3; --accent-2: #3E5680; --warm: #E07A52; --warm-tint: #2C1F18;
+      --up: #6CC08F; --down: #E8836A;
+      color-scheme: dark;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #121417; --surface: #1A1D21; --ink: #ECEDEE; --ink-2: #D3D6D9; --ink-3: #A3A9B0;
+        --muted: #9097A0; --line: #2A2E33; --accent: #7DA2E3; --accent-2: #3E5680; --warm: #E07A52; --warm-tint: #2C1F18;
+        --up: #6CC08F; --down: #E8836A;
+        color-scheme: dark;
+      }
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: var(--bg); color: var(--ink); }
+    body { font: 1rem/1.5 var(--sans); -webkit-font-smoothing: antialiased; overflow-wrap: break-word; }
+    main { max-width: 60rem; margin: 0 auto; padding: 32px 16px 64px; }
+    .back { font-size: .875rem; color: var(--accent); text-decoration: none; }
+    .back:hover { text-decoration: underline; }
+    h1 { font: 500 2.25rem/1.15 var(--serif); margin: 20px 0 6px; letter-spacing: -0.01em; }
+    .sub { color: var(--muted); font-size: .875rem; margin: 0 0 20px; }
+    h2 { font: 500 1.25rem/1.3 var(--serif); margin: 0 0 12px; }
+    .bar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 20px; }
+    .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--surface); }
+    .seg button { font: inherit; font-size: .875rem; border: 0; background: none; color: var(--ink-3); padding: 6px 12px; cursor: pointer; }
+    .seg button + button { border-left: 1px solid var(--line); }
+    .seg button[aria-pressed="true"] { background: var(--accent); color: #fff; }
+    .bar .note { color: var(--muted); font-size: .8125rem; margin-left: auto; }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 16px; }
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 16px; min-width: 0; }
+    .kpi .label { color: var(--muted); font-size: .8125rem; }
+    .kpi .value { font: 500 1.875rem/1.2 var(--serif); margin: 4px 0 2px; font-variant-numeric: tabular-nums; }
+    .kpi .delta { font-size: .8125rem; color: var(--muted); }
+    .delta.up { color: var(--up); } .delta.down { color: var(--down); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; margin-top: 12px; }
+    .chart { width: 100%; height: 200px; display: block; }
+    .chart text { fill: var(--muted); font: .6875rem var(--sans); }
+    .legend { display: flex; gap: 16px; font-size: .8125rem; color: var(--ink-3); margin-top: 8px; }
+    .legend i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+    .rows { list-style: none; margin: 0; padding: 0; }
+    .rows li { position: relative; display: flex; justify-content: space-between; gap: 12px; padding: 6px 8px; font-size: .875rem; border-radius: 4px; }
+    .rows li + li { margin-top: 2px; }
+    .rows .fill { position: absolute; inset: 0 auto 0 0; background: var(--accent); opacity: .12; border-radius: 4px; }
+    .rows .k { position: relative; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--ink-2); }
+    .rows .v { position: relative; color: var(--ink-3); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .empty { color: var(--muted); font-size: .875rem; }
+    .msg { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 24px; color: var(--ink-2); }
+    .msg a { color: var(--accent); }
+    .tip { position: fixed; pointer-events: none; background: var(--ink); color: var(--bg); font-size: .75rem; padding: 6px 8px; border-radius: 6px; white-space: nowrap; z-index: 5; }
+    .section-h { font: 500 1.625rem/1.2 var(--serif); margin: 40px 0 4px; }
+    .tbl-wrap { overflow-x: auto; }
+    table.tbl { border-collapse: collapse; width: 100%; font-size: .8125rem; font-variant-numeric: tabular-nums; }
+    .tbl th, .tbl td { padding: 6px 8px; text-align: right; white-space: nowrap; border-bottom: 1px solid var(--line); }
+    .tbl th:first-child, .tbl td:first-child { text-align: left; }
+    .tbl th { color: var(--muted); font-weight: 500; }
+    .tbl td.heat { position: relative; }
+    .tbl td.heat span { position: relative; }
+    .tbl td.heat::before { content: ''; position: absolute; inset: 2px; border-radius: 3px; background: var(--accent); opacity: var(--a, 0); }
+    .card p.sub a, .msg a { color: var(--accent); }
+    footer { margin-top: 32px; color: var(--muted); font-size: .8125rem; }
+    .filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    .chip { font: inherit; font-size: .8125rem; border: 1px solid var(--line); background: var(--surface); color: var(--ink-3); padding: 4px 10px; border-radius: 999px; cursor: pointer; }
+    .chip[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .chip .n { opacity: .75; margin-left: 4px; }
+    .notice { background: var(--surface); border: 1px solid var(--line); border-left: 4px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; }
+    .notice.unread { box-shadow: 0 0 0 1px var(--accent-2); }
+    .notice.warn { border-left-color: #C98A1B; }
+    .notice.alert { border-left-color: var(--down); }
+    .notice .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; font-size: .75rem; color: var(--muted); margin-bottom: 6px; }
+    .notice .src { font-weight: 600; color: var(--ink-3); text-transform: uppercase; letter-spacing: .04em; }
+    .notice .tag { border: 1px solid var(--line); border-radius: 4px; padding: 0 5px; }
+    .notice .text { white-space: pre-wrap; font-size: .875rem; color: var(--ink-2); margin: 0; }
+    .notice a { color: var(--accent); font-size: .8125rem; }
+    .more { font: inherit; font-size: .875rem; border: 1px solid var(--line); background: var(--surface); color: var(--accent); padding: 6px 14px; border-radius: 8px; cursor: pointer; }
+  </style>
+</head>
+<body class="pp-shell">
+<a class="skip-link" href="#main">Skip to content</a>
+<!-- PP-FRAME:TOP:START -->
+<aside class="pp-side" aria-label="Paramedic Papers">
+  <a class="pp-side-head" href="/"><span class="pp-word">Paramedic Papers</span><span class="pp-kick">Prehospital research scan</span></a>
+  <nav class="pp-side-nav" aria-label="App">
+    <a href="/"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-home"/></svg>Today</a>
+    <a href="/#feed"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-feed"/></svg>Papers</a>
+    <a href="/#weekly"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-weekly"/></svg>PD</a>
+    <a href="/#podcast"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-podcast"/></svg>Podcast</a>
+    <a href="/#saved"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-saved"/></svg>Saved</a>
+  </nav>
+  <a class="pp-side-support" href="/support.html"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-heart"/></svg>Support the site</a>
+</aside>
+<header class="pp-mast">
+  <a class="pp-ib" href="/" data-pp-back aria-label="Back" title="Back"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-chev-left"/></svg></a>
+  <div class="pp-mast-t"><p class="pp-word">Paramedic Papers</p><p class="pp-kick">Inbox</p></div>
+  <div class="pp-mast-act">
+    <a class="pp-ib pp-heart" href="/support.html" aria-label="Support Paramedic Papers" title="Support Paramedic Papers"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-heart"/></svg></a>
+    <button class="pp-ib" type="button" data-pp-theme aria-label="Switch to dark mode" title="Switch to dark mode" hidden><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-moon"/></svg></button>
+  </div>
+</header>
+<!-- PP-FRAME:TOP:END -->
+<main id="main">
+  <h1>Inbox</h1>
+  <p class="sub" id="sub">Checking your sign-in…</p>
+  <div class="bar"><div class="filters" id="filters" role="group" aria-label="Filter by source"></div>
+    <span class="note"><button type="button" class="chip" id="markall" hidden>Mark all read</button></span></div>
+  <div id="root"></div>
+  <footer>Notices from greg's Paramedic Papers jobs. Items marked "also on Telegram" were urgent enough to message you as well. Kept 180 days. Times in Canberra time.</footer>
+</main>
+<script src="/js/inbox.js?v=1"></script>
+<!-- PP-FRAME:TABS:START -->
+<nav class="pp-tabs" aria-label="App">
+  <a href="/"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-home"/></svg>Today</a>
+  <a href="/#feed"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-feed"/></svg>Papers</a>
+  <a href="/#weekly"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-weekly"/></svg>PD</a>
+  <a href="/#podcast"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-podcast"/></svg>Podcast</a>
+  <a href="/#more"><svg class="hi" aria-hidden="true"><use href="/icons.svg#hi-menu"/></svg>More</a>
+</nav>
+<script defer src="/js/shell.js?v=1"></script>
+<!-- PP-FRAME:TABS:END -->
+</body>
+</html>
